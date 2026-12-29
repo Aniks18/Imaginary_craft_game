@@ -2,18 +2,30 @@
 
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { TYPE } from '../game/draw.ts';
+import { LOOKS } from '../game/fighters.ts';
 import { Sound } from '../game/sounds.ts';
 import { type Demo, Stage } from '../game/stage.ts';
+import { WORLD_COUNT } from '../game/worlds.ts';
+import { editionOf, newCode, type Note, pairOf, readNote, spellOf, turnOf } from '../lib/duel.ts';
 import { createImaginer, fit } from '../lib/imagine.ts';
 import { acting, advance, menu, open, play } from '../lib/match.ts';
 import { asGuard, botPick, RULES } from '../lib/rules.ts';
+import type { Line } from '../lib/online.ts';
 import type { Side, Spell, World } from '../lib/types.ts';
 import Loadout, { FRESH, type Setup } from './Loadout.tsx';
+import Sheet from './Sheet.tsx';
 
 type Caption = Parameters<Stage['onCaption']>[0];
 
 const SAVED = 'imaginary-craft';
 const MUTED = 'imaginary-craft-muted';
+/** Seconds each player may stop an online match in total, so nobody can keep the other one waiting for ever. */
+const PAUSES = 60;
+
+/** An online match: which side is mine, and what both players agreed on. */
+type Duel = { side: Side; looks: [number, number]; arena: number };
+/** What the window over the game says while there is no opponent, or no longer one. */
+type News = { title: string; text?: string; code?: string; busy?: boolean };
 
 /** How much of the picture the controls hide, in pixels: at the bottom, and at each side when a phone is held sideways. */
 function covered(panel: HTMLElement | null): [number, number] {
@@ -28,12 +40,24 @@ export default function Game({ world }: { world: World }) {
   const [match, setMatch] = useState(menu);
   const [setup, setSetup] = useState<Setup>(FRESH);
   const [demo, setDemo] = useState<Demo | null>(null);
-  const { bot, looks, arena } = setup;
+  const [duel, setDuel] = useState<Duel | null>(null);
+  const [news, setNews] = useState<News | null>(null);
+  const [held, setHeld] = useState({ me: false, them: false });
+  const [again, setAgain] = useState({ me: false, them: false });
+  const bot = !duel && setup.mode === 'bot';
+  const { looks, arena } = duel ?? setup;
+  const [gone, setGone] = useState(false); // the opponent left after the last blow
+  const paused = held.me || held.them || (!!news && match.phase !== 'menu');
   const [typed, setTyped] = useState('');
   const [chosen, setChosen] = useState(-1);
   const [botIdea, setBotIdea] = useState<Spell | null>(null);
   const [caption, setCaption] = useState<Caption>(null);
   const [error, setError] = useState('');
+  const line = useRef<Line | null>(null);
+  const seeking = useRef<AbortController | null>(null);
+  const early = useRef(new Map<number, string | null>()); // words from the other side, by turn
+  const [arrived, setArrived] = useState(0);
+  const spent = useRef({ me: 0, them: 0 }); // seconds of pause used up online
   const [revived, setRevived] = useState(0);
 
   const canvas = useRef<HTMLCanvasElement>(null);
@@ -83,14 +107,15 @@ export default function Game({ world }: { world: World }) {
 
   const side = acting(match);
   const botTurn = bot && side === 1;
+  const theirTurn = botTurn || (!!duel && side !== null && side !== duel.side);
   const power = side === null ? 0 : match.power[side];
 
   /* An empty box offers the loadout; typing offers the idea itself, then close library names. */
   const found = useMemo(() => {
-    if (side === null || botTurn) return [];
+    if (side === null || theirTurn) return [];
     const list = typed.trim() ? options(typed) : setup.moves[side].map(imagine).filter((s) => s !== null);
     return list.map((full) => ({ full, spell: fit(match.phase === 'defend' ? asGuard(full) : full, power) }));
-  }, [options, imagine, typed, side, botTurn, power, match.phase, setup.moves]);
+  }, [options, imagine, typed, side, theirTurn, power, match.phase, setup.moves]);
   const pick: Spell | null = found[Math.min(chosen, found.length - 1)]?.spell ?? null;
   const preview = botTurn ? (botIdea?.concept ?? null) : (pick?.concept ?? null);
 
@@ -130,12 +155,16 @@ export default function Game({ world }: { world: World }) {
   }, [library, sound, revived]);
 
   useEffect(() => stage.current?.show({ ...match, looks, preview, demo, arena }), [match, looks, preview, demo, arena]);
+  useEffect(() => {
+    if (stage.current) stage.current.paused = paused;
+    sound.paused = paused;
+  }, [paused, match, sound]);
 
   /* the loadout is remembered on this device */
   useEffect(() => {
     try {
-      const old = JSON.parse(localStorage.getItem(SAVED) ?? 'null') as Setup | null;
-      if (old?.looks?.length === 2 && old.moves?.every((m) => m.length === 3)) setSetup({ ...FRESH, ...old });
+      const old = JSON.parse(localStorage.getItem(SAVED) ?? 'null') as (Omit<Setup, 'mode'> & { mode?: Setup['mode']; bot?: boolean }) | null;
+      if (old?.looks?.length === 2 && old.moves?.every((m) => m.length === 3)) setSetup({ ...FRESH, mode: old.bot ? 'bot' : 'duo', ...old });
     } catch { /* a broken or blocked store only means starting fresh */ }
   }, []);
   const change = useCallback((next: Setup) => {
@@ -150,35 +179,53 @@ export default function Game({ world }: { world: World }) {
     setBotIdea(null);
   }, []);
 
-  /* The clock. It stops while the tab is hidden. When it runs out, whatever is chosen gets cast. */
-  const current = useRef<Spell | null>(null);
+  /** My own cast. Online, the words go to the other side first, and both make the spell from the same words. */
+  const submit = (spell: Spell | null) => {
+    if (paused) return;
+    if (!duel) return cast(spell);
+    const said = spell && (spell.said ?? spell.concept.name);
+    line.current?.send({ t: 'cast', turn: turnOf(match), said } satisfies Note);
+    cast(spellOf(imagine, said, match, power));
+  };
+
+  /* The clock. It stops during a pause, and while the tab is hidden unless somebody elsewhere is waiting. When it runs out, whatever is chosen gets cast. */
+  const now = useRef({ paused, online: false, end: () => {} });
   useEffect(() => {
-    current.current = botTurn ? botIdea : pick;
+    now.current = {
+      paused, online: !!duel,
+      end: () => (botTurn ? cast(botIdea) : submit(pick)),
+    };
   });
+  const remote = !!duel && theirTurn;
+  const lose = useRef<(why: string) => void>(() => {});
   useEffect(() => {
     if (side === null) return;
     const limit = match.phase === 'attack' ? RULES.attackSeconds : RULES.defendSeconds;
     let left = limit;
     let last = performance.now();
     const tick = () => {
-      const now = performance.now();
-      if (!document.hidden) left -= Math.min(1, (now - last) / 1000);
-      last = now;
+      const time = performance.now(), { paused, online, end } = now.current;
+      if (!paused && (online || !document.hidden)) left -= online ? (time - last) / 1000 : Math.min(1, (time - last) / 1000);
+      last = time;
       if (stage.current) stage.current.timeLeft = Math.max(0, left / limit);
       if (seconds.current) seconds.current.textContent = String(Math.max(0, Math.ceil(left)));
-      if (left <= 0) {
+      /* the other side has a clock of its own; its words may take a while to get here */
+      if (left <= (remote ? -30 : 0)) {
         clearInterval(timer);
-        cast(current.current);
+        if (remote) lose.current('Your opponent stopped answering.');
+        else end();
       }
     };
     const timer = setInterval(tick, 100);
     tick();
     input.current?.focus();
     return () => clearInterval(timer);
-  }, [side, match.phase, match.round, cast]);
+  }, [side, match.phase, match.round, remote]);
+  /* after a pause the typing goes on */
+  useEffect(() => { if (!paused) input.current?.focus(); }, [paused]);
 
   useEffect(() => {
-    if (!botTurn) return;
+    if (!botTurn || paused) return;
     const own = match.phase === 'attack' && Math.random() < 0.5 ? imagine(setup.moves[1][Math.floor(Math.random() * 3)]) : null;
     const idea = own ? fit(own, power) : botPick(library, power, match.phase === 'defend' ? match.attack!.concept : null);
     const think = setTimeout(() => setBotIdea(idea && match.phase === 'defend' ? asGuard(idea) : idea), 900);
@@ -187,12 +234,156 @@ export default function Game({ world }: { world: World }) {
       clearTimeout(think);
       clearTimeout(act);
     };
-  }, [botTurn, match.phase, match.round, match.attack, library, power, cast, imagine, setup.moves]);
+  }, [botTurn, paused, match.phase, match.round, match.attack, library, power, cast, imagine, setup.moves]);
 
   const begin = () => {
     cast(null);
     setMatch(open(Math.random() < 0.5 ? 0 : 1));
   };
+
+  /* ---- online ---- */
+  const edition = useMemo(() => editionOf(world), [world]);
+  const hangUp = useCallback(() => {
+    seeking.current?.abort();
+    seeking.current = null;
+    line.current?.close();
+    line.current = null;
+  }, []);
+  /** Starts a match both sides know about; also a second one. */
+  const meet = (mine: Side, { first, looks, arena }: Extract<Note, { t: 'start' }>) => {
+    early.current.clear();
+    spent.current = { me: 0, them: 0 };
+    setAgain({ me: false, them: false });
+    setHeld({ me: false, them: false });
+    setNews(null);
+    setGone(false);
+    setDuel({ side: mine, looks, arena });
+    cast(null);
+    setMatch(open(first));
+  };
+  const invite = (looks: [number, number], arena: number) => {
+    const start = { t: 'start' as const, first: (Math.random() < 0.5 ? 0 : 1) as Side, looks, arena };
+    line.current?.send(start);
+    meet(0, start);
+  };
+  const quit = () => {
+    hangUp();
+    setNews(null);
+    setGone(false);
+    setDuel(null);
+    setHeld({ me: false, them: false });
+    setTyped('');
+    setMatch(menu);
+  };
+  const lost = (text: string) => {
+    hangUp();
+    setHeld({ me: false, them: false });
+    if (duel && match.hp.some((hp) => hp <= 0)) return setGone(true); // decided already; let the winner enjoy it
+    setNews({ title: 'Match ended', text });
+  };
+  const hear = (data: unknown) => {
+    const note = readNote(data, LOOKS.length, WORLD_COUNT), mine = line.current?.side;
+    if (!note || mine === undefined) return;
+    if (note.t === 'hello' && mine === 0 && !duel) invite(pairOf(setup.looks[0], note.look, LOOKS.length), setup.arena);
+    else if (note.t === 'start' && mine === 1 && (!duel || match.phase === 'over')) meet(1, note);
+    else if (note.t === 'cast' && early.current.size < 4 && note.turn >= turnOf(match) && !early.current.has(note.turn)) {
+      early.current.set(note.turn, note.said);
+      setArrived((n) => n + 1);
+    } else if (note.t === 'pause') setHeld((h) => ({ ...h, them: note.on && spent.current.them < PAUSES + 5 }));
+    else if (note.t === 'again' && duel) setAgain((a) => ({ ...a, them: true }));
+    else if (note.t === 'bye') lost('Your opponent left.');
+  };
+  const live = useRef({ hear, lost });
+  useEffect(() => {
+    live.current = { hear, lost };
+    lose.current = lost;
+  });
+  useEffect(() => {
+    addEventListener('pagehide', hangUp);
+    return () => {
+      removeEventListener('pagehide', hangUp);
+      hangUp();
+    };
+  }, [hangUp]);
+
+  /** With 'any' a stranger, with a code a friend's game, with neither a new code for a friend. */
+  const seek = async (whom?: string) => {
+    quit();
+    const call = (seeking.current = new AbortController()), { signal } = call;
+    const code = whom ? undefined : newCode();
+    setNews({ title: whom === 'any' ? 'Finding a match' : whom ? 'Joining' : 'Your code', text: code ? 'Your friend picks Online, types this code and presses Join.' : whom === 'any' ? 'Waiting for another player...' : undefined, code, busy: true });
+    /* the part that talks to other browsers is only loaded when somebody wants it */
+    const online = await import('../lib/online.ts').catch(() => null);
+    try {
+      if (!online) throw new Error('offline');
+      const found = await (whom === 'any' ? online.findAnyone(edition, signal) : whom ? online.join(edition, whom, signal) : online.host(edition, code!, signal));
+      if (signal.aborted) return found.close();
+      seeking.current = null; // the search is over; aborting it later would cut the connection before the goodbye
+      line.current = found;
+      found.onEnd = () => { if (line.current === found) live.current.lost('The connection to your opponent was lost.'); };
+      found.onData = (data) => { if (line.current === found) live.current.hear(data); };
+      if (found.side === 1) found.send({ t: 'hello', look: setup.looks[0], arena: setup.arena } satisfies Note);
+    } catch (e) {
+      if (!signal.aborted) setNews({ title: 'No match', text: online ? online.reasonOf(e) : 'Online play could not be loaded. Check your internet and try again.' });
+    }
+  };
+
+  /* their words wait here until it is their turn in my film too */
+  useEffect(() => {
+    if (!remote || paused) return;
+    const said = early.current.get(turnOf(match));
+    if (said === undefined) return;
+    early.current.delete(turnOf(match));
+    cast(spellOf(imagine, said, match, power));
+  }, [remote, paused, arrived, match, power, imagine, cast]);
+
+  /* a second match starts when both want it */
+  useEffect(() => {
+    if (duel && again.me && again.them && line.current?.side === 0) invite(duel.looks, duel.arena);
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [again]);
+
+  /* ---- pause ---- */
+  const playing = match.phase !== 'menu' && match.phase !== 'over' && !news;
+  const hold = (on: boolean) => {
+    if (on && (!playing || (duel && spent.current.me >= PAUSES))) return;
+    setHeld((h) => ({ ...h, me: on }));
+    if (duel) line.current?.send({ t: 'pause', on } satisfies Note);
+  };
+  const press = useRef(hold);
+  useEffect(() => { press.current = hold; });
+  useEffect(() => {
+    if (!playing) return;
+    const key = (e: KeyboardEvent) => {
+      if (e.key !== 'Escape' || e.repeat) return;
+      e.preventDefault();
+      press.current(!held.me);
+    };
+    /* leaving the page stops a match at home; online the other player goes on */
+    const away = () => { if (document.hidden && !duel) press.current(true); };
+    addEventListener('keydown', key);
+    document.addEventListener('visibilitychange', away);
+    return () => {
+      removeEventListener('keydown', key);
+      document.removeEventListener('visibilitychange', away);
+    };
+  }, [playing, held.me, duel]);
+  const [rest, setRest] = useState(PAUSES);
+  useEffect(() => {
+    if (!duel || !paused) return;
+    setRest(Math.max(0, PAUSES - spent.current[held.me ? 'me' : 'them']));
+    let last = performance.now();
+    const timer = setInterval(() => {
+      const time = performance.now(), by = (time - last) / 1000;
+      last = time;
+      if (held.me) spent.current.me += by;
+      if (held.them) spent.current.them += by;
+      setRest(Math.max(0, Math.ceil(PAUSES - spent.current[held.me ? 'me' : 'them'])));
+      if (held.me && spent.current.me >= PAUSES) press.current(false);
+      if (held.them && spent.current.them >= PAUSES + 5) setHeld((h) => ({ ...h, them: false }));
+    }, 250);
+    return () => clearInterval(timer);
+  }, [duel, paused, held.me, held.them]);
   const choose = (text: string) => {
     setTyped(text + ' ');
     setChosen(0);
@@ -221,6 +412,11 @@ export default function Game({ world }: { world: World }) {
           {muted ? <path d="M16.5 9.5l5 5m0-5l-5 5" /> : <path d="M16 9a4.2 4.2 0 0 1 0 6M18.8 6.2a8.2 8.2 0 0 1 0 11.6" />}
         </svg>
       </button>
+      {playing && (
+        <button className="sound stop" aria-label="Pause" title="Pause (Esc)" onClick={() => hold(true)}>
+          <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true"><path d="M5.500 4h4.500v16H5.500zM14 4h4.500v16H14z" /></svg>
+        </button>
+      )}
       {error && <p className="error" role="alert">{error}</p>}
 
       {match.phase !== 'menu' && (
@@ -234,19 +430,30 @@ export default function Game({ world }: { world: World }) {
 
       <div className="panel" ref={panel}>
         {match.phase === 'menu' ? (
-          <Loadout setup={setup} change={change} imagine={imagine} demo={setDemo} fight={begin} />
+          <Loadout setup={setup} change={change} imagine={imagine} demo={setDemo} fight={setup.mode === 'online' ? () => seek('any') : begin} friend={seek} />
         ) : match.phase === 'over' ? (
           <div className="choices">
-            <button className="go" onClick={begin}>Again</button>
-            <button className="go quiet" onClick={() => setMatch(menu)}>Loadout</button>
+            <button
+              className="go" disabled={again.me && !gone}
+              onClick={() => {
+                if (!duel) return begin();
+                if (gone) return void seek('any');
+                line.current?.send({ t: 'again' } satisfies Note);
+                setAgain((a) => ({ ...a, me: true }));
+              }}
+            >{gone ? 'Find match' : again.me ? 'Waiting...' : again.them ? 'Accept rematch' : 'Again'}</button>
+            <button className="go quiet" onClick={quit}>Loadout</button>
+            {gone && <p className="left">Your opponent left.</p>}
           </div>
         ) : (
+          <>
+          {duel && (match.phase === 'intro' || theirTurn) && <p className="aside">{theirTurn ? 'Your opponent is thinking...' : `You are ${LOOKS[looks[duel.side]].name}, on the ${duel.side ? 'right' : 'left'}`}</p>}
           <form
             autoComplete="off"
-            className={side === null || botTurn ? 'idle' : ''}
+            className={side === null || theirTurn ? 'idle' : ''}
             onSubmit={(e) => {
               e.preventDefault();
-              if (pick) cast(pick);
+              if (pick) submit(pick);
             }}
           >
             <div className="ideas" role="group" aria-label="Suggestions">
@@ -265,8 +472,8 @@ export default function Game({ world }: { world: World }) {
                 spellCheck={false}
                 autoCapitalize="none"
                 enterKeyHint="go"
-                disabled={side === null || botTurn}
-                placeholder={match.phase === 'defend' ? 'defend with anything...' : 'attack with anything...'}
+                disabled={side === null || theirTurn || paused}
+                placeholder={!duel && !bot && side !== null ? `${LOOKS[looks[side]].name} ${match.phase === 'defend' ? 'defends' : 'attacks'} with...` : match.phase === 'defend' ? 'defend with anything...' : 'attack with anything...'}
                 aria-label={match.phase === 'defend' ? 'Imagine your defense' : 'Imagine your attack'}
                 onChange={(e) => {
                   sound.scene('key');
@@ -287,8 +494,24 @@ export default function Game({ world }: { world: World }) {
               <button className="go" disabled={!pick}>Cast</button>
             </div>
           </form>
+          </>
         )}
       </div>
+
+      {news ? (
+        <Sheet title={news.title} text={news.text} code={news.code} busy={news.busy}>
+          {!news.busy && setup.mode === 'online' && <button className="go" onClick={() => seek('any')}>Find match</button>}
+          <button className="go quiet" onClick={quit}>{news.busy ? 'Cancel' : 'Loadout'}</button>
+        </Sheet>
+      ) : paused && (
+        <Sheet
+          title={held.me ? 'Paused' : 'Your opponent paused'}
+          text={duel ? `Goes on by itself in ${rest} s` : undefined}
+        >
+          {held.me && <button className="go" onClick={() => hold(false)}>Resume</button>}
+          <button className="go quiet" onClick={quit}>{duel ? 'Leave match' : 'Loadout'}</button>
+        </Sheet>
+      )}
     </main>
   );
 }

@@ -2,9 +2,9 @@
 
 Imagine your way to victory.
 
-A turn-based duel for two players on one screen, or against the computer. Type anything you can imagine to attack, and anything else to defend: `black hole`, `goku`, `shiva`, `giant angry banana`. The game compares the two ideas and decides how much gets through.
+A turn-based duel for two players on one device, against the computer, or online. Type anything you can imagine to attack, and anything else to defend: `black hole`, `goku`, `shiva`, `giant angry banana`. The game compares the two ideas and decides how much gets through.
 
-Everything is drawn and every sound is made in code while you play. There are no images, no sound files, no database and no server.
+Everything is drawn and every sound is made in code while you play. There are no image or sound files to load, no database and no server of its own.
 
 ## Run it
 
@@ -22,12 +22,18 @@ npm run build      # the finished site
 
 Import the repository on [Vercel](https://vercel.com/new). It recognises Next.js by itself; no settings and no environment variables are needed. The whole game is built into static pages.
 
+## Online play
+
+Two browsers connect directly to each other over WebRTC. The free public [PeerJS](https://peerjs.com) service only introduces them: quick match uses a shared waiting seat, a friend's game a five-letter code. Only the typed words are sent; both browsers work out the same result from them. Players with different versions of the library never meet, so nobody has to worry about an old open tab.
+
+Things to know: the other player's browser learns your IP address, as with any direct connection; strangers see the words you cast; and some strict company or mobile networks block direct connections.
+
 ## Where things are
 
 | Folder | What it holds |
 | --- | --- |
 | `data/` | All ideas, characters and gods as [TOON](https://github.com/toon-format/toon) files. Add one line to add one. |
-| `lib/` | Rules, turning typed words into spells, search |
+| `lib/` | Rules, turning typed words into spells, search, online play |
 | `game/` | Drawing, animation and sound |
 | `components/`, `app/` | Page, menu and controls |
 | `scripts/` | `npm run library` rebuilds `data/library.toon` from `data/concepts.txt` |

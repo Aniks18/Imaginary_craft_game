@@ -383,6 +383,14 @@ export class Sound {
     if (this.ac && this.main) this.main.gain.setTargetAtTime(value ? 0 : 0.9, this.ac.currentTime, 0.02);
   }
 
+  private held = false;
+  /** Stops in the middle of a sound and goes on from there. */
+  set paused(value: boolean) {
+    if (value === this.held) return;
+    this.held = value;
+    if (this.ac) void (value ? this.ac.suspend() : this.ac.resume()).catch(() => {});
+  }
+
   /** Call from a click or key press. */
   wake() {
     if (!this.ac) {
@@ -394,7 +402,7 @@ export class Sound {
       for (const name of Object.keys(SCENE) as (keyof typeof SCENE)[]) void this.make(sceneRecipe(name));
       for (const kind of Object.keys(REACT) as Reaction[]) void this.make(reactRecipe(kind));
     }
-    if (this.ac.state === 'suspended') void this.ac.resume();
+    if (this.ac.state === 'suspended' && !this.held) void this.ac.resume();
   }
   close() {
     void this.ac?.close();
@@ -422,7 +430,7 @@ export class Sound {
 
   private async emit(r: Recipe, { len = r.len, level = 1, from = 0, to = from, solo }: Play) {
     const { ac, main, room } = this;
-    if (!ac || !main || !room || this.off) return;
+    if (!ac || !main || !room || this.off || this.held) return;
     const asked = performance.now();
     const slot: { gain: GainNode | null } = { gain: null };
     if (solo) {
@@ -430,7 +438,7 @@ export class Sound {
       this.solo.set(solo, slot);
     }
     const buffer = await this.make(r);
-    if (ac.state === 'suspended') await ac.resume().catch(() => {}); /* the very first click */
+    if (ac.state === 'suspended' && !this.held) await ac.resume().catch(() => {}); /* the very first click */
     const late = (performance.now() - asked) / 1000;
     if (this.ac !== ac || this.off || ac.state !== 'running' || late > 0.6 || (solo && this.solo.get(solo) !== slot)) return;
     const t = ac.currentTime;

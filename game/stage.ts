@@ -66,6 +66,9 @@ export class Stage {
   private second = 0;
   private calm = matchMedia('(prefers-reduced-motion: reduce)');
   private watcher: ResizeObserver;
+  /** While true, time stands still. */
+  paused = false;
+  private still = false; // the standing picture has been painted
 
   constructor(canvas: HTMLCanvasElement, font: string, private covered: () => [bottom: number, side: number], private idleText: string, private sound: Sound) {
     this.mosaic = new Mosaic(canvas, font);
@@ -78,13 +81,19 @@ export class Stage {
       if (step < 24) return;
       this.last = ms;
       /* a slow computer gets a softer picture instead of a stuttering one */
+      if (this.paused) {
+        if (!this.still && this.view) this.paint();
+        this.still = true;
+        return;
+      }
+      this.still = false;
       if (!document.hidden) this.slow = step > 48 && step < 400 ? this.slow + 1 : max(0, this.slow - 1);
       if (this.slow > 24 && this.mosaic.quality > 0.5) {
         this.mosaic.quality *= 0.75;
         this.mosaic.resize();
         this.slow = 0;
       }
-      this.now += min(100, step) / 1000; /* a hidden tab pauses the film */
+      this.now += min(400, step) / 1000; // keeps real time on slow devices too, so that two online players stay together; a hidden tab pauses the film
       if (this.view) this.paint();
     };
     this.frame = requestAnimationFrame(loop);
@@ -104,6 +113,7 @@ export class Stage {
       if (view.phase === 'attack' || view.phase === 'defend') this.forming = { name: '', grow: 0 };
     }
     this.view = view;
+    this.still = false;
     const a = view.attack?.concept ?? (view.phase === 'attack' ? view.preview : view.phase === 'menu' ? (view.demo?.concept ?? null) : null);
     const d = view.defense?.concept ?? (view.phase === 'defend' ? view.preview : null);
     /* an idea nobody has written about yet is woven between the names of the known ones */
