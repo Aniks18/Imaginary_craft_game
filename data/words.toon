@@ -1,0 +1,46 @@
+note: Everyday words a player may type and what they look and feel like. Edit freely.
+groups[44]{element,effect,cost,words}:
+  fire,flame,4,flaming burning blazing fiery hot heat burn scorching ember embers bonfire torch dragonfire inferno hellfire spicy chilli chili pepper
+  fire,nova,6,explosive exploding explode bomb grenade tnt boom blast kaboom detonation
+  fire,volcano,6,magma eruption erupting volcanic
+  ice,ice,4,frozen icy cold frost freezing freeze chill frosty glacial winter snowy arctic snowball snowstorm
+  water,wave,4,wet watery liquid splash sea tide aquatic soup juice milk tea coffee drink flooding soggy
+  water,whirl,4,vortex maelstrom swirl swirling bath soap bubbles
+  wind,twister,4,windy air breeze gust hurricane cyclone typhoon breath blow fan fart sneeze whirlwind
+  bolt,bolt,4,electric shocking thunderous voltage spark sparks shock zap battery charged energy electro
+  earth,quake,5,stone rocky ground soil mud sand dirt clay earthy landslide boulders
+  earth,wall,3,brick bricks bunker barricade fort gate door fence house building tower barrier roof castle
+  earth,meteor,6,boulder falling dropping piano anvil
+  metal,blades,4,iron golden gold silver metal metallic sharp blade blades dagger axe scissors needle needles nail nails saw lance halberd scythe claws weapon weapons knight soldier warrior gladiator pirate
+  metal,shield,4,helmet plate kevlar vest protection defence defense protect block guard safe
+  metal,cage,4,prison jail net trap chain chains rope lock handcuffs
+  metal,meteor,6,rocket rockets artillery torpedo nuke warhead
+  life,vines,3,plant plants roots root leaf leaves grass jungle flower flowers rose roses thorn garden seed bamboo ivy moss
+  life,smoke,4,toxic poisonous venom stink stinky smell gas perfume plague sick disease rotten
+  life,swarm,3,bugs insects mosquitoes mosquito wasps hornets flies army crowd horde hundred thousand million
+  beast,jaws,5,monster beast creature teeth fangs bite biting hungry eating hound dinosaur wolves bear lions werewolf predator
+  beast,bird,4,wings winged hawk falcon owl crow feathers
+  beast,tentacles,6,squid tentacle tentacles serpent python cobra worm worms leviathan
+  beast,dragon,7,dragons drake wyrm
+  void,hole,6,abyss oblivion null nowhere nothingness singularity
+  void,smoke,4,dark black shadowy shadows evil cursed haunted night midnight fear spooky mist
+  void,aura,6,curse hatred rage anger angry wrath hate villain demonic
+  star,nova,7,solar stellar starlight cosmic celestial astral sunlight sunshine
+  star,meteor,6,meteors shooting asteroids comets satellite
+  light,beam,4,holy bright shining shiny glowing radiant divine lazer lasers ray rays flashlight lamp glow
+  light,mirror,4,glass reflection reflecting reflective window crystals sparkle glitter
+  light,aura,6,god gods goddess hero heroic power powerful hope faith courage love miracle blessing friendship super
+  sound,rings,3,loud noise noisy song sing singing scream screaming shout yell guitar drum drums bass opera piano whistle music karaoke
+  mind,eye,5,psychic telepathic mind brain illusion hypnotic confusion genius thoughts thinking math maths logic exam homework
+  mind,smoke,3,sleep sleepy boredom sadness sad depression loneliness lazy
+  mind,seal,5,magic magical spell wizard witch rune runes ritual mystic enchanted summon summoning jutsu
+  mind,clones,4,copy copies clones twins duplicate ninja ninjas imaginary
+  time,clock,5,ancient past future slow freeze-time stopping rewind history clock monday deadline forever
+  beast,rush,4,punch punches kick kicks fist fists slap headbutt uppercut elbow boxing karate kungfu combo wrestling
+  metal,slash,5,slash slashes slice cut cutting samurai swordsman ninjutsu
+  star,energy,6,energyball blaster cannonball laserbeam superbeam megabeam
+  light,spirit,8,spirit souls soul prayer prayers wishes wish dreams
+  void,domain,8,realm domain world kingdom void-realm void
+  wind,spiral,4,spinning spiral rotating drill spin
+  mind,word,3,word words poem insult joke story lie lies truth argument question
+  time,seal,5,seal sealing contract law prophecy

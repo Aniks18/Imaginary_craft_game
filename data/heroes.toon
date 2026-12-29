@@ -1,0 +1,264 @@
+source: "Fictional characters. Descriptions and colours were written for this game, the characters belong to their creators."
+heroes[262]{name,aliases,move,guard,look,about}:
+  Goku,"son goku, kakarot",Kamehameha,Ultra Instinct,spiky - 14101c ffcfa3 14101c ff7a1c 2a50c0 ff7a1c 2a50c0,"A cheerful fighter from another planet who trains, eats and fights somebody stronger."
+  Vegeta,prince vegeta,Final Flash,Super Saiyan,spiky - 14101c f4c8a0 14101c 2a4ac0 ffffff 2a4ac0 ffffff,"A proud prince who refuses to be second, least of all to his rival."
+  Gohan,son gohan,Kamehameha,Super Saiyan,short - 14101c ffcfa3 14101c 7a3aa0 ff5a3a 7a3aa0 5a3a2a,A gentle student with more hidden power than anybody else in the family.
+  Piccolo,"",Hollow Purple,Regeneration,bald ears 5aa040 6ab84a 14101c 6a3aa0 ffffff 6a3aa0 a86a3a,A green warrior in a white cape who trains children by throwing them at mountains.
+  Frieza,freeza,Death Ball,Destructo Disc,bald horns a060d0 f0e8f8 d02040 f0e8f8 a060d0 f0e8f8 a060d0,A polite tyrant who can end a planet with one finger.
+  Broly,"",Ki blast,Super Saiyan,spiky - 70d850 f0c090 ffffff f0c090 e02a3a ffffff c0a040,A quiet giant whose rage has no upper limit.
+  Naruto,naruto uzumaki,Rasenshuriken,Shadow Clones,spiky band ffd23f ffcfa3 2a80ff ff7a1c 2a4ac0 ff7a1c 2a2a4a,A loud ninja with a fox inside and a promise he never takes back.
+  Sasuke,sasuke uchiha,Chidori,Armoured Spirit,spiky band 1a1c30 f4d8c4 d01020 e8e8f4 5a4a9a 3a3a5a 2a2a3a,"The last of his clan, fast as lightning and always about to leave."
+  Sakura,sakura haruno,Detroit Smash,Regeneration,short band ff9ac8 ffdcc8 40c080 e03a50 ffffff f4e4e8 2a2a4a,A healer whose fists crack the ground open.
+  Kakashi,kakashi hatake,Chidori,Sharingan,spiky band+mask c8d0e0 ffd8bc d01020 3a7a50 2a3a60 2a3a60 1c2a48,"A teacher who is late, reads novels and has copied a thousand moves."
+  Itachi,itachi uchiha,Tsukuyomi,Armoured Spirit,long band 1c1a28 f0d0bc d01020 14101c d01028 14101c 14101c,A quiet man with red eyes who carried the blame for everybody.
+  Madara,madara uchiha,Planetary Devastation,Armoured Spirit,long - 14101c f0d0bc d01020 b01c2c 5a2028 2a2a44 14101c,A legend of war who drops meteors as an opening move.
+  Gaara,"",Dust storm,Fortification,short - c03a24 f4dcc4 60d0b0 8a1c24 e0b878 5a1c24 3a2a2a,A boy whose sand protects him before he can think.
+  Jiraiya,"",Rasengan,Magic Circle,long band e8ecf4 f0c8a0 14101c 5a7a4a c03030 5a7a4a a86a3a,"A wandering toad sage, writer and teacher of future leaders."
+  Nagato,pain akatsuki,Almighty Push,Almighty Push,short band ff7a30 f0d0bc a080e0 14101c d01028 14101c 14101c,A man who wants to teach the world peace by letting it feel pain.
+  Luffy,"monkey d luffy, straw hat luffy",Gear Fifth,Haki,short straw 14101c ffcfa3 14101c e02a30 ffd23f 3a6ad0 c89040,A rubber pirate in a straw hat who will be king and would like some meat first.
+  Zoro,roronoa zoro,Three Sword Style,Perfect Parry,short sword 3aa050 e8b888 14101c 2a7a48 d03040 1c2a24 14101c,"A swordsman with three blades, no sense of direction and no fear."
+  Nami,"",Thunderstorm,Tornado,long - ff8a2a ffd8b8 8a5020 3a90e0 ffffff 2a60c0 c07030,"A navigator who reads weather, maps and purses."
+  Sanji,"",Flame,Afterimage,short - ffe070 ffd8b8 2a60c0 14141f ffb040 14141f 14101c,A cook who never fights with his hands and kicks until they burn.
+  Ace,"portgas d ace, fire fist ace",Red Hawk,Flame,short straw 1c1420 ffd0a8 14101c ffcfa3 ff5a1c 2a2a3a 14101c,A pirate who is fire itself and proud of his little brother.
+  Shanks,red haired shanks,Haki,Haki,short sword d0282c ffd0a8 14101c f4f4f4 14101c 8a6a4a a86a3a,A calm captain whose look alone makes armies fall over.
+  Whitebeard,edward newgate,Earthquake,Haki,bald beard f4f4f4 e8b088 14101c e8b088 f4f4f4 3a4a8a 14101c,"The strongest man of the sea, who cracks the air like glass."
+  Ichigo,ichigo kurosaki,Getsuga Tensho,Bankai,spiky sword ff8a2a ffcfa3 8a5020 14101c f4f4f4 14101c d8d8e0,A student who sees ghosts and carries a sword as large as himself.
+  Rukia,rukia kuchiki,Blizzard,Ice,short sword 14101c f8dccc 6a4ac0 14101c f4f4f4 14101c d8d8e0,A soul reaper with the whitest and coldest sword there is.
+  Aizen,sosuke aizen,Hypnosis,Hypnosis,short - 6a4028 f4d0b4 8a5020 f4f4f8 7a4ac0 f4f4f8 14101c,"He planned this, and also your answer to it."
+  Kenpachi,kenpachi zaraki,Dismantle,Armoured Spirit,spiky sword 14101c e8c0a0 ffd84d 14101c f4f4f4 14101c 14101c,A captain who wears an eyepatch to make his fights last longer.
+  Light Yagami,"yagami, kira",Death Note,Geass,short - a8683a ffd8b8 a02020 b88a5a c02030 b88a5a 3a2a2a,A brilliant student who found a notebook and decided to become a god.
+  L,"l lawliet, ryuzaki, lawliet",Deduction,Deduction,short - 14101c f8e4dc 14101c f8f8fc c0c8e0 3a5aa0 f8e4dc,"The best detective of the world, who sits oddly, eats cake and is almost always right."
+  Ryuk,"shinigami, death god",Death,Ghost,spiky horns 14101c c8d0e0 ffd020 14141f 6a6a80 14141f 14101c,A bored god of death who dropped his notebook for fun and would like an apple.
+  Misa,misa amane,Death Note,Hypnosis,buns - ffe070 ffe4d4 2a80ff 14101c c02030 14101c 14101c,A famous model with the eyes of a death god and one very bad crush.
+  Near,nate river,Deduction,Labyrinth,short - f0f4fc f8e8e4 5a5a70 f8f8fc d0d8f0 f8f8fc f8f8fc,A white-haired detective who solves cases on the floor between his toys.
+  Gojo,"gojo satoru, satoru gojo",Hollow Purple,Limitless,spiky blindfold f4f8ff ffe0cc 60d0ff 1c1c38 3a3a6a 1c1c38 14101c,"The strongest sorcerer, who knows it and brought sweets."
+  Sukuna,ryomen sukuna,Malevolent Shrine,Dismantle,spiky marks ff9aa0 ffd4b8 e02030 f4f0f0 2a2a44 f4f0f0 14101c,"The king of curses, who cuts first and does not ask later."
+  Yuji,"yuji itadori, itadori",Black Flash,Cursed Energy,short hood ff9aa8 ffd4b8 8a5020 1c2448 d02838 1c2448 d02838,A kind boy with inhuman strength who swallowed something he should not have.
+  Megumi,megumi fushiguro,Shadow,Shadow,spiky - 14182c f8dcc8 2a50a0 1c2448 3a4a80 1c2448 14101c,A serious sorcerer whose shadow is full of animals.
+  Tanjiro,tanjiro kamado,Water Breathing,Sun Breathing,short marks+sword 7a2020 ffd0b0 a02828 2a8a60 14101c 3a2a3a f4f4f4,"A boy who sells coal, smells kindness and fights demons for his sister."
+  Nezuko,nezuko kamado,Fire,Regeneration,long mask 2a1a20 ffe0d0 ff6aa0 ff9ac0 4a3040 ff9ac0 f4f4f4,A demon who sleeps in a box and never hurts a human.
+  Zenitsu,zenitsu agatsuma,Thunder Breathing,Afterimage,short sword ffd840 ffd8b8 c08a20 ffb52e ffffff 8a5a28 f4f4f4,A boy who is afraid of everything and unbeatable while asleep.
+  Inosuke,"",Dismantle,Perfect Parry,short horns 3a4a8a ffd8bc 40b080 8a98b0 6a5040 2a3a60 6a5040,"Raised by boars, armed with two saws, charging straight ahead."
+  Rengoku,kyojuro rengoku,Flame Breathing,Flame Breathing,spiky sword ffc030 ffd8b8 ff6a20 f8f8f8 ff5a1c 2a2a3a f4f4f4,A burning heart in a cloak of flames who finds everything delicious.
+  Saitama,"caped baldy, one punch hero",Serious Punch,Force field,bald cape ffd8b8 ffd8b8 14101c ffd83a ffffff ffd83a e02a30,A hero for fun who wins with one punch and is late for the supermarket sale.
+  Genos,"",Solar flare,Robot,spiky - ffe070 ffe0c8 ffd020 3a3a4a a8b8d0 3a4a7a 2a2a3a,A cyborg student who burns everything down and takes notes.
+  Tatsumaki,terrible tornado,Psychokinesis,Force field,short - 3ae080 ffe4d4 40e080 14141f 40e080 ffe4d4 14101c,A very small esper who lifts very large buildings.
+  Eren,"eren yeager, eren jaeger",The Rumbling,Titans,short cape 3a2418 ffd0b0 40a080 a87a4a 2a6a48 f0ece4 5a3420,He kept moving forward until the ground shook.
+  Mikasa,mikasa ackerman,Katana,Perfect Parry,short cape 14101c ffe0d0 4a4a5a a87a4a c02838 f0ece4 5a3420,A soldier in a red scarf who has never missed.
+  Levi,"captain levi, levi ackerman",Dismantle,Afterimage,short cape 14101c f8dccc 4a5a80 a87a4a 2a6a48 f0ece4 5a3420,"The strongest soldier of mankind, and the tidiest."
+  Deku,"izuku midoriya, midoriya",Detroit Smash,Super Saiyan,short - 2a6a48 ffd8bc 40b070 28a878 e02838 28a878 e02838,A boy who inherited too much power and takes notes about it.
+  All Might,toshinori,Detroit Smash,Serious Punch,short horns ffe050 f8c898 2a60e0 2a50c0 e02838 2a50c0 ffd84d,"The symbol of peace, always smiling, always already here."
+  Bakugo,katsuki bakugo,Explosion,Explosion,spiky - ffe8a0 ffd8bc e02020 14141f ff7a1c 14141f 5a8a3a,He sweats dynamite and has never spoken quietly.
+  Todoroki,shoto todoroki,Glacier,Flame,short - e84040 ffe0d0 60c0e0 2a4a9a c0c8d8 2a4a9a e8e8f0,"Half ice, half fire, and slowly making peace with both."
+  Jotaro,jotaro kujo,Star Platinum,The World,short cap 14101c f0c8a8 40a0a0 2a2a5a ffd84d 2a2a5a 14101c,A man of few words with a spirit of many fists.
+  Dio,dio brando,The World,Vampire,short - ffe050 ffe0c4 e02020 ffc030 3aa050 ffc030 3aa050,A vampire who stopped time to throw knives and gloat.
+  Giorno,giorno giovanna,Forest,Regeneration,pony - ffe050 ffe0c4 40a080 3a3a9a ffd84d 3a3a9a ffd84d,"He has a dream, and gives life to whatever he touches."
+  Edward Elric,"fullmetal alchemist, edward",Alchemy,Wall,pony - ffd84d ffd8b8 e0b020 d02838 14101c 14101c 14101c,A short alchemist with a metal arm who is not short.
+  Roy Mustang,flame alchemist,Firestorm,Fire,short - 14101c ffd8bc 14101c 2a4aa0 ffd84d 2a4aa0 14101c,"A colonel who snaps his fingers and burns down the horizon, unless it rains."
+  Gon,gon freecss,Black Flash,Super Saiyan,spiky - 14281c ffd0a8 a86a20 3aa050 ff8a2a 3aa050 3aa050,"A sunny boy who puts everything he has into rock, paper or scissors."
+  Killua,killua zoldyck,Lightning,Afterimage,spiky - f0f4fc ffe4d8 3a80e0 7a8ac0 ffffff 5a6aa0 6a4ac0,A retired assassin at twelve who moves at the speed of lightning.
+  Hisoka,hisoka morow,Arrow,Spider web,short - ff5a50 ffe4d8 ffd040 ff9ac0 40c0a0 f4f4f4 ff9ac0,A smiling magician who sticks to his victims like gum.
+  Meliodas,"",Firestorm,Regeneration,short sword ffe050 ffd8b8 40b060 f4f4f4 2a3a5a f4f4f4 14101c,A cheerful bar owner with a broken sword and a demon mark.
+  Natsu,natsu dragneel,Dragon,Fire,spiky - ff8aa0 ffd0a8 4a5a3a 2a2a3a f4f0e0 f4f0e0 14101c,A dragon slayer who eats fire and gets sick on trains.
+  Asta,"",Excalibur,Perfect Parry,short band+sword c8ccd8 ffd0a8 40a060 2a2a3a d02838 3a4a8a 5a3420,"A boy without magic, with a sword that eats it, shouting."
+  Ainz,"ainz ooal gown, momonga",Black hole,Death,bald hood+crown f0ecdc f0ecdc ff3020 2a1a48 ffd84d 2a1a48 2a1a48,A skeleton king who has no idea what he is doing and is feared for it.
+  Rimuru,rimuru tempest,Whirlpool,Force field,long - 90d8ff ffe8dc ffd040 2a3a6a ffffff 14141f 14101c,A slime who eats dragons and founds friendly nations.
+  Megumin,crimson demon,Explosion Magic,Magic Circle,short wizard 3a2418 ffe4d4 e02020 c02838 ffd84d 14101c 14101c,"A small wizard with one spell a day, and it is the biggest one."
+  Frieren,"",Zoltraak,Barrier Field,pony ears f4f8ff ffe8dc 40b0a0 f8f8fc ffd84d f8f8fc 7a5030,A thousand-year-old elf who has all the time in the world for small spells.
+  Lelouch,"lelouch lamperouge, zero geass",Geass,Barrier Field,short cape 14101c ffe4d8 c030a0 2a1a48 ffd84d f4f4f8 14101c,An exiled prince who gives an order that nobody can refuse.
+  Spike Spiegel,cowboy bebop,Bullet,Afterimage,afro - 2a4a3a ffd8b8 8a4a28 2a3a7a ffd84d 2a3a7a 14101c,A tired bounty hunter who fights like water.
+  Denji,chainsaw man,Chainsaw,Chainsaw,short - ffd850 ffe0c8 c05020 f4f4f8 14101c 14141f 14101c,A boy with a cord in his chest and very simple dreams.
+  Makima,"",Hypnosis,Regeneration,pony - ff8a78 ffe8dc ffc030 f4f4f8 14101c 14141f 5a3420,"She is very polite, and you have already agreed."
+  Power the Blood Fiend,"blood fiend, blood devil",Spear,Regeneration,long horns ffd898 ffe0cc ffc020 3a5aa0 f4f4f8 14141f f4f4f8,"The greatest, cleverest and least honest fiend of all."
+  Anya,anya forger,Telepathy,Telepathy,buns - ffa8c0 ffe8dc 40c080 14141f ffd84d 14141f 14101c,A little girl who reads minds and likes peanuts.
+  Loid Forger,twilight spy,Bullet,Invisibility,short - ffe08a ffe0c8 3a80c0 5aa080 c02838 5aa080 5a3420,A spy with a hundred faces and one accidental family.
+  Sailor Moon,"usagi, usagi tsukino",Moon Tiara,Barrier Field,buns crown ffe050 ffe4d4 3a80ff f8f8fc 3a5ad0 f8f8fc e02848,A crybaby who fights for love and justice in the name of the moon.
+  Ash Ketchum,"ash, satoshi",Thunderbolt,Force field,spiky cap 14101c ffd0a8 8a5020 3a70d0 ffffff 3a5a9a e02838,A ten-year-old trainer whose small yellow friend does the talking.
+  Astro Boy,"",Robot,Robot,spiky - 14101c ffdcc4 14101c ffdcc4 40c060 14101c e02838,A robot boy with rockets in his boots and a hundred thousand horsepower.
+  Superman,"clark kent, kal el",Heat Vision,Force field,short cape 14101c ffd0a8 2a80ff 2a5ae0 e02838 2a5ae0 e02838,A farm boy from another planet who can hear you from orbit.
+  Batman,bruce wayne,Batarang,Smoke,bald batcowl 1c1c2c ffd8bc ffffff 4a4a5a ffd040 4a4a5a 1c1c2c,A man without powers who has prepared for exactly this.
+  Wonder Woman,diana prince,Excalibur,Shield,long crown 14101c f0c8a0 2a60c0 d02838 ffd84d 2a4ac0 d02838,A princess of warriors with a rope of truth and a very good shield.
+  Flash,"barry allen, the flash",Afterimage,Afterimage,bald cowl e02828 ffd8bc ffffff e02828 ffd84d e02828 ffd84d,"He already hit you, went for coffee and came back."
+  Joker,the joker,Poison,Nightmare,short - 40c050 f8f8fc 40b050 7a3ab0 ff8a2a 7a3ab0 14101c,A clown who thinks that all of this is very funny.
+  Spider-Man,"spiderman, peter parker, spidey, spider man",Spider web,Afterimage,bald webmask e02838 e02838 ffffff e02838 2a50c0 2a50c0 e02838,A friendly neighbour who sticks to walls and talks too much.
+  Iron Man,"tony stark, ironman",Repulsor Ray,Force field,bald helm d02828 ffc840 a0f0ff d02828 ffc840 ffc840 d02828,A genius in a flying suit he built in a cave.
+  Hulk,"bruce banner, the hulk",Hulk Smash,Regeneration,short - 1c281c 5ac040 14101c 5ac040 5ac040 6a3ab0 5ac040,You would not like him when he is angry.
+  Thor,god of thunder,Mjolnir,Thunder,long cape+beard ffe090 ffd8b8 3a90ff 3a4a6a e02838 2a3448 c8b880,"A god with a hammer, a cape and strong opinions about breakfast."
+  Captain America,steve rogers,Shield,Shield,bald cowl 2a50c0 ffd8bc 3a80ff 2a50c0 ffffff 2a50c0 d02838,A soldier from another time who carries a round shield and can do this all day.
+  Thanos,mad titan,Infinity Gauntlet,Pocket universe,bald - a070c0 a070c0 2a60ff 3a4a8a ffc840 3a4a8a ffc840,A titan who wants balance and has the glove for it.
+  Wolverine,logan,Dismantle,Regeneration,spiky beard 14101c ffd0a8 14101c ffd030 2a50c0 2a50c0 2a50c0,"Claws, bad temper and wounds that close before he notices them."
+  Deadpool,wade wilson,Katana,Regeneration,bald webmask c02028 c02028 ffffff c02028 14101c c02028 14101c,He knows that he is in a game and would like a word with whoever wrote it.
+  Doctor Strange,stephen strange,Wormhole,Magic Circle,short beard+cape 14101c ffd8bc 40c0c0 2a4a9a e02838 2a3a6a 5a3420,A surgeon who lost his hands and learned to open doors in the air.
+  Black Panther,tchalla,Shock wave,Titanium,bald catcowl 1a1a28 1a1a28 ffffff 1a1a28 a060ff 1a1a28 1a1a28,A king in a suit that saves up each blow and returns it.
+  Darth Vader,"vader, anakin",Lightsaber,Psychokinesis,bald vader 14141c 14141c ff3020 14141c c0c8d8 14141c 14141c,He breathes loudly and finds lack of faith disturbing.
+  Luke Skywalker,"luke, jedi",Lightsaber,Lightsaber,short - e0b060 ffd8b8 3a80e0 f4ecd8 a87a4a e0d0a8 7a5030,A farm boy who trusts a feeling over his targeting computer.
+  Yoda,master yoda,Psychokinesis,Psychokinesis,bald ears 80b060 80b060 6a5020 d8c8a0 8a6a40 d8c8a0 80b060,"Small he is. Judge him by it, you should not."
+  Harry Potter,"potter, hogwarts",Disarming Charm,Force field,short glasses+marks 14101c ffe0cc 40b060 14141f d02838 3a3a4a 14101c,"A boy with a scar, a wand and one favourite spell."
+  Voldemort,"tom riddle, lord voldemort",Disarming Charm,Snake,bald hood e8ece8 e8ece8 e02020 14181c 2a6a40 14181c 14181c,"He who should not be named, but was typed anyway."
+  Dumbledore,albus dumbledore,Firestorm,Phoenix,long beard+wizard f0f4fc ffe0cc 3a80e0 7a4ab0 ffd84d 7a4ab0 5a3420,A headmaster who likes lemon sweets and was once the best at duels.
+  Gandalf,"gandalf the grey, mithrandir",Light,Barrier Field,long beard+wizard d8dce4 ffe0cc 3a70b0 8a92a4 e0e4ec 8a92a4 5a4a3a,"Nobody passes this wizard, least of all a demon on a bridge."
+  Sauron,dark lord,Evil eye,Fortification,bald vader+crown 2a2a34 2a2a34 ff7a1c 2a2a34 8a5a28 2a2a34 2a2a34,A great eye that never sleeps and one missing ring.
+  Mario,super mario,Fireball,Wall,short cap+beard 5a3018 ffd0a8 3a80ff e02828 ffffff 2a50d0 7a4a20,A plumber who jumps first and finds the princess in another castle.
+  Luigi,"",Thunder,Ghost,short cap+beard 5a3018 ffd0a8 3a80ff 2a9a40 ffffff 2a3ab0 7a4a20,"The taller brother, afraid of ghosts and good at hunting them."
+  Link,"hero of hyrule, zelda",Excalibur,Shield,short wizard+sword ffe080 ffd8b8 3a80e0 3aa050 ffd84d f4ecd8 7a5030,A silent hero who breaks pots and saves kingdoms.
+  Sonic,sonic the hedgehog,Spin Dash,Afterimage,spiky - 2a6aff 2a6aff 40c060 2a6aff ffd0a8 2a6aff e02838,"The fastest thing alive, and he is waiting, tapping his foot."
+  Ryu,street fighter,Hadouken,Perfect Parry,short band 3a2018 f0c090 5a3420 f8f8fc d02838 f8f8fc f0c090,A barefoot wanderer looking for the next good fight.
+  Ken,ken masters,Shoryuken,Shoryuken,long - ffe060 ffd0a8 3a80e0 e02828 14101c e02828 ffd0a8,His punches climb like dragons and burn like them too.
+  Sub-Zero,sub zero,Icicle,Ice,bald mask+hood 1c2a48 f0d0b8 a0e8ff 2a70d0 14181c 14181c 2a70d0,A masked warrior who freezes first and asks nothing.
+  Scorpion,"hanzo hasashi, get over here",Spear,Fire,bald mask+hood 1c1810 f0d0b8 ffffff f0b020 14181c 14181c f0b020,A burning ghost with a rope and an invitation to come over here.
+  Kratos,god of war,Dismantle,Shield,bald beard+marks 5a3420 e8e0dc 8a5020 a86a48 d02828 7a4a30 5a3420,"A god who is trying to be a better father, boy."
+  Cloud Strife,"cloud strife, final fantasy",Bankai,Perfect Parry,spiky sword ffe880 ffe0cc 40c0ff 2a2a4a a8b0c0 2a2a4a 5a3420,A mercenary with a sword as wide as a door.
+  Sephiroth,one winged angel,Supernova,Katana,long sword e8ecf8 ffe4d8 60e0a0 14141f c8d0e0 14141f 14141f,A silver-haired soldier with one black wing and a sword that never ends.
+  Master Chief,spartan,Bullet,Force field,bald helm 4a6a3a ffb030 ffb030 4a6a3a 8a9a6a 3a4a30 4a6a3a,A soldier in green armour who needs a weapon.
+  Geralt,"geralt of rivia, witcher",Excalibur,Magic Circle,long beard+sword f0f4fc f0d8c8 ffc030 2a2a34 a8b0c0 2a2a34 3a2a20,"A monster hunter who grunts, bathes and expects to be paid."
+  Aang,"avatar aang, last airbender",Tornado,Barrier Field,bald marks 80c0ff ffd8b8 5a5a6a ffb030 e06a20 ffb030 a86a3a,A boy who slept for a hundred years and has to master everything by summer.
+  Zuko,prince zuko,Fire,Flame,short marks 14101c ffe0cc d0a020 a02028 ffd84d 6a1c20 3a2a2a,A banished prince looking for his honour.
+  Katara,"",Tsunami,Ice,long - 5a3018 b87848 3a90e0 2a60c0 f4f4fc 2a4a8a 5a3420,A waterbender who heals friends and freezes pirates.
+  Toph,toph beifong,Earthquake,Mountain,buns - 14101c ffe0cc a0c0b0 6a8a3a ffe08a e0d8a8 ffe0cc,She sees with her feet and invented bending metal.
+  Elsa,ice queen,Absolute zero,Ice,pony - f4f0d0 ffe8dc 3a90e0 80d0ff ffffff 80d0ff c0f0ff,"A queen who let it go, and now it is winter."
+  Shrek,"",Minotaur,Forest,bald ears 90c040 90c040 6a4020 f0e8d0 8a5a30 a04a30 6a4020,"An ogre with layers, a swamp and no wish for visitors."
+  Sherlock Holmes,sherlock,Deduction,Deduction,short cap 3a2418 ffe0cc 4a80a0 6a5a4a a87a4a 4a3a30 3a2a20,He knew that you would type this from the mud on your shoes.
+  Dracula,count dracula,Vampire,Ghost,short cape 14101c e8e0f0 e02020 14141f c01c30 14141f 14101c,A count with excellent manners who does not drink wine.
+  Kaneki,"ken kaneki, tokyo ghoul",Kraken,Regeneration,short mask f4f8ff ffe4d8 e02020 14141f c02838 14141f 14101c,"Half human, half ghoul, counting down from a thousand by sevens."
+  Mob,shigeo kageyama,Psychokinesis,Force field,short - 14101c ffe4d8 14101c 1c2444 ffd84d 1c2444 14101c,A shy boy who is at ninety-nine percent.
+  Escanor,lion sin of pride,Sun,Sun,short beard ff9a40 f0c098 3a80c0 8a98b0 ffd84d 3a4a6a 8a98b0,Who decided that anybody could stand above him at noon?
+  Yugi,"yami yugi, exodia, yugioh",Dragon,Forbidden Seal,spiky - 5a2a90 ffe0cc a040c0 2a3ab0 ffd84d 2a3ab0 14101c,He believes in the heart of the cards and always draws the right one.
+  Doraemon,"",Wormhole,Afterimage,bald cap 2a90e0 f8f8fc 14101c 2a90e0 e02838 2a90e0 f8f8fc,A blue robot cat with a pocket full of the future.
+  Kirby,"",Vacuum,Star,bald - ff9ac0 ff9ac0 2a50c0 ff9ac0 ff9ac0 ff9ac0 e02848,"Round, pink, polite, and has eaten gods."
+  Trunks,future trunks,Sword,Super Saiyan,short sword b8a0e0 ffd8b8 4080e0 3a4a8a 8a90a0 3a3a48 d8a040,A swordsman from a ruined future who came back to change it.
+  Krillin,kuririn,Destructo Disc,Afterimage,bald - 14101c ffd0a8 14101c ff7a1c 2a50c0 ff7a1c 2a50c0,The bravest ordinary human in a group that is anything but ordinary.
+  Beerus,"lord beerus, god of destruction",Death Ball,Ultra Instinct,bald catcowl 8a60b0 a070c0 ffd040 1c2a5a ffc53d 2a3a7a ffc53d,A god of destruction with a cat's patience and a great love of pudding.
+  Whis,angel whis,Time travel,Ultra Instinct,spiky halo f0f0ff 90b8e8 a080e0 7a2a4a ffd84d 14101c 14101c,A calm angel who trains gods and never has to raise his voice.
+  Jiren,jiren the gray,Serious Punch,Haki,bald - a0a0a8 b0a8b0 14101c d02828 14101c 14101c f4f0f0,A silent warrior who moves only as much as he must.
+  Perfect Cell,cell,Kamehameha,Regeneration,bald horns 3a7a3a e8e0d0 c050a0 4a9a4a 14101c 4a9a4a e0a030,Made from the cells of the strongest and very pleased with the result.
+  Majin Buu,"buu, kid buu",Vacuum,Regeneration,bald - ff9ac0 ff9ac0 14101c 5a2a80 ffd040 f4f0f0 ffd040,"Pink, ancient and fond of turning people into sweets."
+  Android 18,"18",Ki blast,Force field,short - ffe080 ffe4d4 60a0e0 3a4a7a 14101c 3a4a7a 6a4a30,A cool fighter with endless energy and no time for nonsense.
+  Master Roshi,"muten roshi, turtle hermit",Kamehameha,Turtle,bald beard+glasses f4f4f8 ffd0a8 14101c ff7a1c ffffff 3a70c0 6a4a30,"An old master with a turtle shell, sunglasses and the original energy wave."
+  Minato,"minato namikaze, yellow flash, fourth hokage",Rasengan,Afterimage,spiky band+cape ffe040 ffdcc0 40a0f0 f8f8ff e04020 2a3a7a 2a3a7a,"The fastest ninja of his time, who arrives before the thought of him."
+  Hinata,hinata hyuga,Hundred Crack Fist,Force field,long - 28204a ffece4 d8d0ff b8a8d8 ffffff 2a3a6a 2a3a6a,A gentle fighter with pale eyes who sees everything and gives up nothing.
+  Rock Lee,"",Eight Gates,Afterimage,short band 14101c ffd8b8 14101c 2a8a3a e06a20 2a8a3a e06a20,He has no magic at all and beats those who do through work.
+  Might Guy,"night guy, guy sensei",Eight Gates,Perfect Parry,short band 14101c f0c098 14101c 2a8a3a d02828 2a8a3a e06a20,"A teacher of youth and hard work, who can kick space crooked."
+  Obito,"obito uchiha, tobi",Wormhole,Afterimage,short marks 14101c f0d8c8 d02028 28183a d02028 14101c 14101c,A lost friend who came back from another dimension wearing a mask.
+  Kaguya,kaguya otsutsuki,Absolute zero,Wormhole,long horns+thirdeye e8e8f8 fff4f8 f0f0ff f8f8ff c04060 f8f8ff f8f8ff,A princess who ate a forbidden fruit and rules several dimensions.
+  Tsunade,"lady tsunade, fifth hokage",Detroit Smash,Regeneration,pony thirdeye ffe090 ffdcc0 a86a30 3a7a50 e8e0d0 4a5a7a 14101c,Healer and leader who can break a mountain and then set its bones.
+  Orochimaru,snake sannin,Snake,Basilisk,long marks 14101c f4f0f0 ffd020 d8c8a0 7a4aa0 3a3a48 14101c,A pale genius with too many snakes and no conscience.
+  Hashirama,"hashirama senju, first hokage",Forest,Golem,long band 3a2018 e8b890 3a2018 c03028 c0c8d8 3a2a20 3a2a20,"The first leader of the village, who grows forests with his hands."
+  Shikamaru,shikamaru nara,Shadow,Deduction,pony - 14101c e8c098 14101c 5a7a4a 3a3a4a 3a3a4a 3a3a4a,A lazy genius who has already won and would like to lie down now.
+  Deidara,"",Explosion,Eagle,pony band+cape ffe070 ffdcc0 40a0e0 14101c d02838 14101c 14101c,An artist whose every work ends in an explosion.
+  Boruto,boruto uzumaki,Rasengan,Shadow Clones,spiky band ffe040 ffdcc0 50b0f0 1c1c28 ff4a90 1c1c28 1c1c28,"The next generation, louder and in a black jacket."
+  Trafalgar Law,"law, trafalgar d water law",Dismantle,Pocket universe,short cap+sword 14101c e0a880 d8a020 f0f0f8 ffd040 3a4a7a 14101c,A pirate surgeon who rearranges everything inside his circle.
+  Nico Robin,"",Octopus,Force field,long - 14101c e0a880 3a80c0 6a3a9a ffd040 6a3a9a 14101c,An archaeologist who can grow hands wherever she needs one.
+  Usopp,sogeking,Cannon,Hologram,afro band 14101c a8703c 14101c c8a050 ffd040 6a4a30 6a4a30,A sniper with a slingshot and stories that sometimes turn true.
+  Chopper,tony tony chopper,Regeneration,Armour,short wizard+horns 8a5a30 a8703c 14101c e83a70 ffffff 8a3a2a 5a3420,A small reindeer and an excellent doctor who does not like compliments at all.
+  Brook,soul king,Music,Ghost,afro crown 14101c f4f0e8 14101c 1c1424 ffc040 3a5aa0 14101c,"A skeleton with a violin, a sword and an excellent joke about it."
+  Franky,cyborg franky,Repulsor Ray,Robot,spiky glasses 40a8f0 e8b088 14101c e04a30 ffd040 3a5a9a 14101c,A cyborg shipbuilder who runs on cola and strikes a pose for everything.
+  Jinbe,jimbei,Shark,Water,long beard 14101c 5a80c0 14101c c08a30 e0c080 5a3a6a 14101c,A calm fish-man who strikes with the water itself.
+  Boa Hancock,"hancock, snake princess",Medusa,Snake,long - 14101c ffe4d4 3a50a0 b02850 ffd040 6a3a8a c02040,"An empress whose beauty turns people to stone, literally."
+  Kaido,king of beasts,Chinese dragon,Regeneration,long horns+beard 14101c e0a880 ffd040 5a2a6a c08a30 3a2a4a 14101c,A pirate emperor who turns into a dragon and has never found a height that hurts.
+  Big Mom,charlotte linlin,Thunderstorm,Armour,long crown ff80b0 f0c8a8 14101c e8508a ffe080 8a3a6a 14101c,An emperor of the sea with a storm for a hat and a terrible sweet tooth.
+  Blackbeard,marshall d teach,Black hole,Earthquake,long beard+wizard 14101c c89068 14101c 28203a ffc040 c8a040 14101c,A patient pirate who holds the dark in one hand and the quake in the other.
+  Mihawk,"dracule mihawk, hawk eyes",Getsuga Tensho,Perfect Parry,short beard+wizard+sword 14101c f0d0b0 ffd020 28182c c02838 f0e8f0 14101c,The greatest swordsman in the world and quite bored about it.
+  Doflamingo,donquixote doflamingo,Spider web,Shadow Clones,short glasses+cape ffe070 e0a070 c02040 ff80c0 ffffff f0e0c0 14101c,"A smiling villain in pink feathers who pulls strings, most of them real."
+  Sabo,"",Red Hawk,Fire,short wizard ffe080 ffdcc0 14101c 2a4a9a f0f0f8 80a0d0 14101c,"A nobleman turned revolutionary, brother to two famous pirates."
+  Yamato,oden yamato,Ice,Haki,long horns f0f8ff ffdcc8 ffb040 f0f0f8 e03040 e03040 8a6a40,Child of an emperor who wanted freedom and carries a very large club.
+  Enel,eneru,Divine Thunderbolt,Lightning,bald halo ffe080 f0c090 3080d0 f0c090 ffd040 ff9a30 f0c090,"He called himself god of the sky, and the lightning agreed."
+  Akainu,sakazuki,Lava,Volcano,short cap 14101c d8a078 14101c a02028 ffffff a02028 14101c,An admiral of absolute justice and molten rock.
+  Byakuya,byakuya kuchiki,Knife,Perfect Parry,long - 14101c ffe8dc 5a5a80 f8f8ff 80c0b0 1c1c28 14101c,A noble captain whose sword scatters into a thousand petals.
+  Toshiro Hitsugaya,"hitsugaya, toshiro",Blizzard,Ice,spiky sword f4f8ff ffe4d0 30c0b0 f8f8ff 3aa080 1c1c28 14101c,A very young captain with a dragon of ice.
+  Yoruichi,yoruichi shihoin,Lightning,Afterimage,pony - 5a3a90 8a5a3a ffd040 1c1c28 ff8a20 1c1c28 14101c,"Goddess of the flash step, sometimes a black cat."
+  Kisuke Urahara,urahara,Magic Circle,Barrier Field,short wizard d8c890 ffe0c8 8a8a70 3a5a3a f0f0e0 4a5a3a 8a6a40,A shopkeeper in a striped hat with a plan behind every plan.
+  Ulquiorra,"",Cero,Regeneration,short horns 14101c f4f8f8 30c060 f8f8ff 14101c f8f8ff 14101c,He does not understand hearts and becomes curious about one.
+  Grimmjow,"",Cero,Tiger,spiky marks 60c0f0 ffdcc0 40a0e0 f8f8ff 14101c f8f8ff 14101c,A panther in human shape who only wants a proper fight.
+  Yamamoto,"genryusai yamamoto, head captain",Sun,Firestorm,bald beard+marks f0f0f4 e8c0a0 14101c f8f8ff 6a4a80 1c1c28 14101c,"The old head captain, whose sword is as hot as the sun."
+  Toji,"toji fushiguro, sorcerer killer",Katana,Afterimage,short - 14101c f0d0b8 3a8a5a 1c1c28 8a80a0 d8d0c0 14101c,"He has no magic at all, which makes him impossible to notice in time."
+  Kento Nanami,nanami,Dismantle,Perfect Parry,short glasses ffe090 ffdcc0 5a7a60 d8c8a8 e0b030 d8c8a8 5a3a20,A sorcerer who dislikes overtime and hits exactly at seven to three.
+  Nobara,nobara kugisaki,Black Flash,Fear,short - c86a30 ffdcc0 b06030 1c2448 d8a040 1c2448 6a4020,"A sorcerer with a hammer, nails and complete confidence."
+  Aoi Todo,"todo, best friend",Black Flash,Afterimage,pony marks 14101c c88a60 14101c c88a60 14101c 1c2448 14101c,"He claps once, everybody has changed places, and he asks about your taste."
+  Yuta,yuta okkotsu,Katana,Ghost,short sword 14101c fff0e4 3a5a8a f8f8ff 14101c 1c2448 14101c,A shy student protected by the strongest love there is.
+  Maki Zenin,maki,Spear,Perfect Parry,pony glasses+sword 2a5a3a ffdcc0 c08030 1c2448 d8a040 1c2448 14101c,She was told she could never be a sorcerer and took that personally.
+  Mahito,"",Shadow,Regeneration,long marks a8b8d8 e8ecf4 4080c0 28283a 8090b0 28283a 14101c,A curse born from human hatred who reshapes souls for fun.
+  Geto,suguru geto,Demon,Swarm behaviour,pony - 14101c ffdcc0 5a3a6a d8a030 14101c 14101c f0f0f0,A former friend who collects curses and lost his faith in people.
+  Jogo,"",Volcano,Lava,bald - 6a7080 a8b0c0 ff5020 e0b040 3a3a4a 3a3a4a a8b0c0,A short curse with a volcano for a head and a temper to match.
+  Giyu,"giyu tomioka, tomioka",Water Breathing,Waterfall,pony sword 14101c ffe4d4 3060b0 a03038 e0c040 1c1c28 f0f0f0,A quiet swordsman who insists that nobody dislikes him.
+  Shinobu,shinobu kocho,Poison,Swarm behaviour,short sword 3a2050 ffe8e0 9060d0 e8fff4 c080e0 1c1c28 f0f0f0,"The smallest of the great swordsmen, with a smile and a needle of poison."
+  Muzan,"muzan kibutsuji, demon king",Vampire,Regeneration,short - 14101c f8f0f4 ff2040 14101c f0f0f8 f0f0f8 14101c,"The first demon, a thousand years old and afraid only of the sun."
+  Akaza,"",Hundred Crack Fist,Regeneration,short marks ff70a0 f0e8f4 ffd040 b03070 ffd8a0 f0f0f8 f0e8f4,A demon martial artist who respects only strength and offers you eternity.
+  Kokushibo,"",Moon,Getsuga Tensho,pony sword+marks 14101c f0e0e8 ffd040 5a3a7a c02040 14101c 14101c,A swordsman of the moon who gave up everything to stand level with his brother.
+  Mitsuri,mitsuri kanroji,Katana,Afterimage,long sword ff90c0 ffe4d4 60c060 1c1c28 a0e060 f8f8ff 80d060,"The swordsman of love, as strong as eight people and hungry like nine."
+  Tengen Uzui,"tengen, uzui",Explosion,Sound,pony band+sword f4f4ff f0c8a8 d03060 1c1c28 ffd040 1c1c28 1c1c28,"Former ninja and god of festivals, in his own flashy opinion."
+  Muichiro,muichiro tokito,Fog,Fog,long sword 14101c fff0e8 60c0b0 28283a 60d0c0 28283a f0f0f0,He forgets nearly everything except how to win.
+  Gyomei,gyomei himejima,Rock,Mountain,short marks 14101c d8a078 f0f0f0 5a7a4a c03030 1c1c28 f0f0f0,"The strongest of the swordsmen, blind, gentle and often in tears."
+  Garou,"hero hunter, cosmic garou",Hundred Crack Fist,Perfect Parry,spiky - f0f0f8 f0d0b0 ffd040 1c1c28 a02030 f0f0f0 1c1c28,"A human who decided to become the monster, and nearly did."
+  Boros,lord boros,Hypernova,Regeneration,spiky - ff80b0 80c0e8 ffe040 3a4a8a ffd040 3a4a8a 3a4a8a,A bored conqueror who crossed the universe for one good fight.
+  Fubuki,blizzard of hell,Psychokinesis,Force field,short - 1c3a2a ffe8dc 60d080 1c4a34 f0f0f8 1c3a2a 14101c,A psychic with a large group of followers and a larger sister.
+  Armin,armin arlert,Nuclear explosion,Deduction,short - ffe080 ffe0c8 50a0e0 b88a5a 3a7a4a f0f0f0 5a3420,He dreams of the ocean and thinks three steps ahead.
+  Reiner,"reiner braun, armoured titan",Titans,Armour,short beard ffe090 f0c8a0 a88040 b88a5a 3a7a4a f0f0f0 5a3420,"A soldier, or a warrior, and very tired of being both."
+  Annie,"annie leonhart, female titan",Shoryuken,Crystal,short hood ffe8a0 ffe4d4 70b0e0 f0f0f8 b88a5a f0f0f0 5a3420,A quiet fighter who sealed herself in crystal rather than answer questions.
+  Endeavor,enji todoroki,Firestorm,Fire,short beard+marks ff5a20 e8b088 40c0e0 1c2a5a ff9a20 1c2a5a ffffff,The hero with the hottest flames and a long list of things to apologise for.
+  Shigaraki,tomura shigaraki,Entropy,Entropy,long marks a8c0d8 f0e0d8 d02030 1c1c28 a03040 1c1c28 c02030,Whatever his five fingers touch turns to dust.
+  Ochaco,"ochaco uraraka, uravity",Gravity,Gravity,short - 9a5a30 ffe0cc 8a4a28 ff90c0 1c1c28 1c1c28 ff90c0,A cheerful hero who switches gravity off with a touch.
+  Dabi,toya todoroki,Amaterasu,Fire,spiky marks 14101c c8a0a8 40d0f0 28304a 60b0f0 1c1c28 1c1c28,Blue flames and a family secret he cannot wait to tell on television.
+  Wing Hero Hawks,"keigo takami, mha hawks",Knife,Afterimage,short glasses f0c060 ffdcc0 d8a030 d8b070 e03030 3a3028 3a3028,A hero fast enough to dream of a world where he has nothing to do.
+  Joseph Joestar,joseph,Sun Breathing,Deduction,short band 5a3420 f0c098 40a0a0 e0a040 50b050 5a4a80 8a5a30,He tells you your next line before you say it.
+  Josuke,josuke higashikata,Star Platinum,Regeneration,afro - 14101c f0c8a8 4080d0 3a3a9a ffd040 3a3a9a 14101c,He can repair anything and forgives everything except remarks about his hair.
+  Yoshikage Kira,killer queen,Explosion,Hypnosis,short - ffe890 ffe0cc 6080a0 8a6ac0 a0e060 8a6ac0 5a3420,"He only wants a quiet life, which is bad news for everybody else."
+  Diavolo,king crimson,Time travel,Causality,long marks ff70b0 e8b090 60d060 5a2a6a ffd040 5a2a6a 14101c,He deletes the moment in which you would have won.
+  Enrico Pucci,"pucci, made in heaven",Time,Time dilation,short - f4f4f8 6a4028 8a4ac0 28203a ffd040 28203a 14101c,A priest who speeds up time itself to reach his heaven.
+  Kurapika,"",Spider web,Deduction,short - ffe080 ffe4d4 e02838 3a70c0 ffa040 f0f0f8 3a3a4a,"The last of his clan, with scarlet eyes and chains that judge."
+  Netero,"isaac netero, chairman netero",Hundred Crack Fist,Meditation,pony beard f4f4f8 f0c8a8 14101c f0f0f8 d03030 f0f0f8 8a6a40,He thanked his fist ten thousand times a day until it was faster than sound.
+  Meruem,chimera ant king,Plasma,Armour,bald horns 5a8a50 a8c890 a050c0 5a7a50 d8c060 5a7a50 a8c890,A newborn king who learned humanity over a board game.
+  Chrollo,chrollo lucilfer,Magic Circle,Wormhole,short thirdeye+cape 14101c ffe4d4 3a3a5a 28183a f0f0f8 14101c 14101c,Leader of thieves with a book full of other people's powers.
+  Alphonse Elric,"alphonse, al elric",Alchemy,Armour,bald helm+cape a8b0c0 a8b0c0 ff6040 a8b0c0 8a90a8 8a90a8 6a7088,A kind boy whose soul lives in a very large suit of armour.
+  Saber,"artoria, artoria pendragon, king arthur",Excalibur,Barrier Field,buns sword ffe070 ffe8dc 40b080 3a5ac0 ffd040 c8d0e0 c8d0e0,The king who pulled the sword from the stone and kept every promise since.
+  Gilgamesh,king of heroes,Reality Marble,Armour,spiky - ffe050 ffe0c8 e02838 ffc53d c02838 ffc53d ffc53d,"The oldest king of legend, who owns the original of every treasure."
+  Shirou Emiya,"emiya, archer emiya",Reality Marble,Perfect Parry,short cape f0f0f4 b87848 8a90a0 c02838 14101c 14101c 14101c,He copies swords by heart until the whole horizon is full of them.
+  Yuno,"",Tornado,Wind,short cape 14101c ffe0c8 ffb030 1c4a4a ffd040 e8e0d0 6a4a30,A calm rival with the wind on his side and a four-leaf book in his hand.
+  Yami Sukehiro,captain yami,Darkness,Perfect Parry,short beard+sword+cape 14101c e0a880 14101c 1c1c28 c8d0e0 3a3a4a 14101c,"A captain who tells everybody to surpass their limits, right now."
+  Ban,fox sin of greed,Vampire,Regeneration,spiky - c0e0f8 ffe0cc e02838 c02838 ffd040 c02838 14101c,An immortal bandit who would trade forever for one person.
+  Touka,touka kirishima,Crystal,Raven,short - 3a3a7a ffe8e0 8050c0 7080b0 e04060 3a3a5a 14101c,"A waitress by day, a pair of burning wings by night."
+  Emilia,puck,Blizzard,Ice,long laurel e8e0ff fff0e8 9060d0 f8f8ff a070d0 f8f8ff f0f0f8,A half-elf with a spirit cat and more kindness than caution.
+  Rem,re zero rem,Icicle,Water,short band 70b0f0 ffe8e0 5090e0 1c1c30 ffffff 1c1c30 14101c,A devoted maid with ice magic and a spiked iron ball.
+  Kirito,"black swordsman, kazuto",Katana,Perfect Parry,short sword 14101c ffe0cc 3a3a4a 1c1c28 60a0f0 1c1c28 14101c,A player in black with two swords who refuses to log out before everybody is free.
+  Asuna,asuna yuuki,Star,Perfect Parry,long sword d88a40 ffe4d4 c07030 f8f8ff e03040 e03040 f8f8ff,"The flash of the front line, faster than the eye with a thin sword."
+  Sung Jinwoo,"jinwoo, jin woo, shadow monarch, solo leveling",Shadow Army,Shadow Army,short cape 14101c ffe8dc 8060ff 1c1c30 6040e0 14101c 14101c,"Once the weakest hunter of all, now the monarch whose fallen enemies stand up for him."
+  Aki Hayakawa,aki,Fenrir,Fear,pony sword 14101c ffdcc0 3060a0 1c1c28 f0f0f8 1c1c28 14101c,A serious devil hunter who paid for his power with years of his life.
+  Reze,"bomb girl, bomb devil",Explosion,Fireworks,short - 3a2a5a ffe8e0 40b080 f0f0f8 14101c 3a3a4a 14101c,"She works at a cafe, likes swimming at night and has a pin in her collar."
+  Pochita,chainsaw devil,Chainsaw,Regeneration,bald ears ff9a30 ffa040 14101c ff9a30 ffb060 ff9a30 ffa040,A small orange devil who asked only for a hug and a dream.
+  Shinji,shinji ikari,Giant Mecha,Barrier Field,short - 3a2418 ffe4d4 3a5a90 f0f0f8 3a70c0 1c1c28 f0f0f8,"He was told to get in the robot, and he must not run away."
+  Rei Ayanami,"rei, ayanami",Spear,Barrier Field,short - a0d0f8 fff4f4 e02838 f8f8ff 14101c f8f8ff f8f8ff,"A quiet pilot who may be replaced, and slowly learns that she should not be."
+  Asuka,asuka langley,Giant Mecha,Perfect Parry,long horns e06a28 ffe0cc 4090e0 e02828 ff8a20 e02828 e02828,A brilliant pilot who will tell you so herself.
+  Vash,"vash the stampede, trigun",Bullet,Afterimage,spiky glasses+cape ffe880 ffe0cc 40b0c0 e02828 c8a050 1c1c28 3a2a20,"The most wanted man on the planet, who has never wanted to hurt anybody."
+  Inuyasha,"",Wind,Regeneration,long ears f0f0f8 ffdcc0 ffb020 e02828 f0f0f8 e02828 ffdcc0,"Half demon, loud, loyal, and sits when he is told."
+  Sesshomaru,"",Poison,Tiger,long marks+cape f0f0fc ffece4 ffc030 f8f8ff c03050 f8f8ff 14101c,"A proud demon lord with one soft spot, who is about eight years old."
+  Yusuke,yusuke urameshi,Ki blast,Haki,short - 14101c ffd8b8 6a3a20 2a8a4a ffd040 2a8a4a 14101c,"A street fighter who died, returned and now shoots from his finger."
+  Hiei,"",Amaterasu,Afterimage,spiky thirdeye+sword 14101c ffe0c8 e02838 1c1c28 f0f0f8 1c1c28 14101c,"Small, fast and in charge of a dragon of black flame."
+  Yoko Kurama,shuichi minamino,Vine,Regeneration,long - d03040 ffe4d4 30a060 c03080 ffd040 c03080 14101c,"An ancient fox in a polite student, armed with a rose."
+  Kenshiro,fist of the north star,Hundred Crack Fist,Haki,short - 3a2418 e0a880 14101c 2a4a8a c03030 3a3a4a 6a4020,"He touches you, turns around, and you are already finished."
+  Guts,"black swordsman of berserk, berserk guts",Dragon,Armour,short cape+sword 14101c d8a888 5a3a2a 1c1c28 8a90a0 1c1c28 3a3a4a,A lone swordsman whose blade is closer to a slab of iron.
+  Griffith,femto,Eclipse,Darkness,long - f4f4ff fff0e8 60a0e0 f0f4ff a0b0d0 f0f4ff c8d0e0,"A white knight with a dream, and a price that others paid."
+  Alucard,hellsing,Vampire,Regeneration,long glasses+cape 14101c f8f0f0 e02020 c02028 f0f0f0 14101c 3a1c18,"The oldest vampire in the service of humanity, and far too happy at work."
+  Thorfinn,"",Knife,Afterimage,short beard ffe090 f0d0b0 8a5a30 5a4a3a a08860 4a4a4a 5a3420,A young warrior who learns that he has no enemies.
+  Senku,senku ishigami,Dynamite,Deduction,spiky marks f0fff0 ffe4d0 d02838 e0d8c0 60c080 e0d8c0 8a6a40,"He rebuilds all of science from stone, ten billion percent sure."
+  Erza,erza scarlet,Sword,Armour,long sword d02838 ffe4d4 6a3a20 c8d0e0 ffd040 3a4a8a 14101c,She changes armour in a blink and has one for every situation.
+  Gray Fullbuster,"",Ice,Ice,short - 1c2a4a ffdcc0 3a4a7a f0f0f8 8090b0 3a3a4a 14101c,An ice wizard who keeps losing his shirt.
+  Lucy Heartfilia,"",Lion,Star,pony - ffe070 ffe0cc 8a5a30 3a80d0 f0f0f8 3a4a8a 5a3420,She opens golden gates and the stars themselves come out to help.
+  Milim,milim nava,Supernova,Force field,long horns ff90c0 ffe4d8 50a0f0 1c1c30 ff60a0 1c1c30 14101c,"One of the oldest demon lords, bribed easily with honey."
+  Goddess Aqua,useless goddess,Water,Regeneration,long halo 60b0ff ffe8e0 4080e0 3060d0 ffffff 3060d0 3060d0,A goddess of water with a talent for party tricks and debt.
+  Himmel,himmel the hero,Sword,Perfect Parry,short cape+sword 80c0f0 ffe4d4 4080d0 f0f0f8 60a0e0 f0f0f8 6a4a30,A hero who beat the demon king and left a statue in every village.
+  Okarun,"ken takakura, turbo granny",Spin Dash,Ghost,short glasses 14101c ffe4d4 e02838 1c1c30 8090b0 1c1c30 14101c,A shy boy who borrowed the speed of a ghost.
+  Maka,maka albarn,Death,Perfect Parry,pony - d8c890 ffe4d4 50a060 f0f0e8 d0a040 c03040 14101c,A student whose partner turns into a scythe.
+  Death the Kid,shinigami kid,Bullet,Ghost,short crown 14101c ffece4 ffc030 1c1c28 f8f8ff 1c1c28 14101c,"Son of death, who demands perfect symmetry from the world."
+  Yato,"god of fortune yato, noragami",Katana,Afterimage,short - 4a3060 ffe4d4 40c0f0 28305a c0c8d8 28305a 5a3a2a,A small god without a shrine who takes any job for five yen.
+  Gintoki,"gintama, gin san",Sword,Perfect Parry,afro sword f0f4ff ffe0cc a04040 f8f8ff 60a0e0 14101c 14101c,"A samurai with a wooden sword, silver curls and unpaid rent."
+  Kenshin,"kenshin himura, battousai",Katana,Perfect Parry,pony marks+sword d04a28 ffe4d4 8060b0 d03048 f0f0f8 f0f0f8 8a6a40,A wanderer whose sword is sharp only on the wrong side.
+  Saiki,"saiki k, kusuo saiki",Psychokinesis,Telepathy,short glasses+band ff80b0 ffe8dc 8050a0 2a7a5a f0f0f8 2a7a5a 14101c,He can do absolutely everything and would like some coffee jelly.
+  Mash,mash burnedead,Serious Punch,Perfect Parry,short marks 14101c ffe0cc ffc030 1c1c30 ffd040 1c1c30 14101c,"He has no magic, so he solves magic with muscles and cream puffs."
+  Osamu Dazai,dazai,Silence,Vacuum,short - 4a2a1c ffe8dc 6a4028 c8a878 4080a0 f0f0e8 3a2a20,A detective whose touch cancels every power.
+  Chuuya,chuuya nakahara,Gravity,Gravity,short wizard e07030 ffe4d4 4080c0 1c1c28 a02838 1c1c28 14101c,"Small, well dressed and in complete command of gravity."
+  Yujiro Hanma,"yujiro, the ogre",Serious Punch,Haki,long - b03020 e0a078 ffb030 14101c 5a2a2a 14101c 14101c,"The strongest creature on earth, according to every army."
+  Baki,baki hanma,Hundred Crack Fist,Perfect Parry,short marks b05028 f0b890 6a3a20 f0b890 e02828 e02828 f0b890,"He trains against a giant praying mantis he only imagines, which fits this game well."
+  Kafka Hibino,"kafka, kaiju no 8",Godzilla,Armour,short beard 14101c ffdcc0 14101c 28384a 40c0e0 28384a 14101c,A cleaner of dead monsters who became one and still reports for work.
+  Hatsune Miku,miku,Music,Sound,pony band 30d0c8 fff0ec 30c0c0 a0a8b8 30d0c8 28303a 28303a,A singer made of software whose concerts are always sold out.
+  Pikachu,"",Thunderbolt,Afterimage,bald pika ffd830 ffd830 14101c ffd830 a86a28 ffd830 ffd830,"A small electric mouse, cheerful until the cheeks begin to spark."
+  Mewtwo,"",Psychokinesis,Barrier Field,bald horns d0c8e0 d8d0e8 9040d0 d8d0e8 8a50b0 8a50b0 d8d0e8,"A mind stronger than those who made it, with a few questions for them."
+  King the Strongest Man,king opm,Fear,Hologram,short marks ffe890 ffe0cc 4a6a9a 1c1c28 8a90a0 3a4a7a 14101c,"The strongest man alive, as far as anybody has been told."

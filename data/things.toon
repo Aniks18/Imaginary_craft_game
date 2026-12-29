@@ -1,0 +1,1145 @@
+source: "Words from emojilib and unicode-emoji-json, both MIT"
+things[1143]{picture,element,name,words}:
+  😀,mind,grinning face,face / smile / happy / joy / grin / smiley
+  😃,mind,grinning face with big eyes,face / happy / joy / haha / smile / funny / mouth
+  😄,mind,grinning face with smiling eyes,face / happy / joy / funny / haha / laugh / like
+  😁,mind,beaming face with smiling eyes,face / happy / smile / joy / kawaii / eye / grin
+  😆,mind,grinning squinting face,happy / joy / lol / satisfied / haha / face / glad
+  😅,mind,grinning face with sweat,face / hot / happy / laugh / sweat / smile / relief
+  🤣,mind,rolling on the floor laughing,face / rolling / floor / laughing / lol / haha / rofl
+  😂,mind,face with tears of joy,face / cry / tears / weep / happy / happytears / haha
+  🙂,light,slightly smiling face,face / smile / fine / happy / this
+  🙃,mind,upsidedown face,face / flipped / silly / smile / sarcasm
+  🫠,mind,melting face,hot / heat / disappear / dissolve / dread / liquid / melt
+  😉,mind,winking face,face / happy / mischievous / secret / smile / eye / flirt
+  😊,mind,smiling face with smiling eyes,face / smile / happy / flushed / crush / embarrassed / shy
+  😇,mind,smiling face with halo,face / angel / heaven / halo / innocent / fairy / fantasy
+  🥰,mind,smiling face with hearts,face / love / like / affection / valentines / infatuation / crush
+  😍,mind,smiling face with hearteyes,face / love / like / affection / valentines / infatuation / crush
+  🤩,star,starstruck,face / smile / starry / eyes / grinning / excited / eyed
+  😘,mind,face blowing a kiss,face / love / like / affection / valentines / infatuation / kiss
+  😗,mind,kissing face,love / like / face / valentines / infatuation / kiss / duck
+  ☺️,mind,smiling face,face / blush / massage / happiness / happy / outlined / pleased
+  😚,mind,kissing face with closed eyes,face / love / like / affection / valentines / infatuation / kiss
+  😙,mind,kissing face with smiling eyes,face / affection / valentines / infatuation / kiss / eye / kissy
+  🥲,mind,smiling face with tear,sad / cry / pretend / grateful / happy / proud / relieved
+  😋,mind,face savoring food,happy / joy / tongue / smile / face / silly / yummy
+  😛,mind,face with tongue,face / prank / childish / playful / mischievous / smile / tongue
+  😜,mind,winking face with tongue,face / prank / childish / playful / mischievous / smile / wink
+  🤪,mind,zany face,face / goofy / crazy / excited / eye / eyes / grinning
+  😝,mind,squinting face with tongue,face / prank / playful / mischievous / smile / tongue / closed
+  🤑,mind,moneymouth face,face / rich / dollar / money / eyes / sign
+  🤗,mind,smiling face with open hands,face / smile / hug / hands / hugs / open / smiling
+  🤭,mind,face with hand over mouth,face / whoops / shock / surprise / blushing / covering / eyes
+  🫢,mind,face with open eyes and hand over mouth,silence / secret / shock / surprise / amazement / awe / disbelief
+  🫣,mind,face with peeking eye,scared / frightening / embarrassing / shy / captivated / peep / stare
+  🤫,mind,shushing face,face / quiet / shhh / closed / covering / finger / hush
+  🤔,mind,thinking face,face / hmmm / think / consider / chin / shade / thinker
+  🫡,mind,saluting face,respect / salute / sunny / troops / yes
+  🤐,mind,zippermouth face,face / sealed / zipper / secret / hush / lips / silence
+  🤨,mind,face with raised eyebrow,face / distrust / scepticism / disapproval / disbelief / surprise / suspicious
+  😐,mind,neutral face,indifference / meh / neutral / deadpan / faced / mouth / straight
+  😑,mind,expressionless face,face / indifferent / meh / deadpan / inexpressive / mouth / straight
+  😶,mind,face without mouth,face / blank / mouthless / mute / quiet / silence / silent
+  🫥,mind,dotted line face,invisible / lonely / isolation / depression / depressed / disappear / hide
+  😏,mind,smirking face,face / smile / mean / prank / smug / sarcasm / flirting
+  😒,mind,unamused face,indifference / bored / straight face / serious / sarcasm / unimpressed / skeptical
+  🙄,mind,face with rolling eyes,face / eyeroll / frustrated / eye / roll
+  😬,mind,grimacing face,face / grimace / teeth / awkward / eek / nervous
+  🤥,mind,lying face,face / lie / pinocchio / liar / long / nose
+  😌,mind,relieved face,face / relaxed / phew / massage / happiness / content / pleased
+  😔,mind,pensive face,face / sad / depressed / upset / dejected / sadface / sorrowful
+  😪,mind,sleepy face,face / tired / rest / nap / bubble / side / sleep
+  🤤,mind,drooling face,face / drool
+  😴,mind,sleeping face,face / tired / sleepy / night / zzz / sleep / snoring
+  😷,mind,face with medical mask,face / sick / ill / disease / covid / cold / coronavirus
+  🤒,mind,face with thermometer,sick / temperature / thermometer / cold / fever / covid / ill
+  🤕,mind,face with headbandage,injured / clumsy / bandage / hurt / bandaged / injury
+  🤢,mind,nauseated face,face / vomit / gross / green / sick / throw up / ill
+  🤮,mind,face vomiting,face / sick / barf / ill / mouth / open / puke
+  🤧,mind,sneezing face,face / gesundheit / sneeze / sick / allergy / achoo
+  🥵,mind,hot face,face / feverish / heat / red / sweating / overheated / stroke
+  🥶,ice,cold face,face / blue / freezing / frozen / frostbite / icicles / ice
+  🥴,mind,woozy face,face / dizzy / intoxicated / tipsy / wavy / drunk / eyes
+  😵,mind,face with crossedout eyes,spent / unconscious / xox / dizzy / cross / crossed / dead
+  🤯,mind,exploding head,face / shocked / mind / blown / blowing / explosion / mad
+  🤠,mind,cowboy hat face,face / cowgirl / hat
+  🥳,mind,partying face,face / celebration / woohoo / birthday / hat / horn / party
+  🥸,mind,disguised face,pretent / brows / glasses / moustache / disguise / incognito / nose
+  😎,star,smiling face with sunglasses,face / cool / smile / summer / beach / sunglass / best
+  🤓,mind,nerd face,face / nerdy / geek / dork / glasses / smiling
+  🧐,mind,face with monocle,face / stuffy / wealthy / rich / exploration / inspection
+  😕,mind,confused face,face / indifference / huh / weird / hmmm / meh / nonplussed
+  🫤,mind,face with diagonal mouth,skeptic / confuse / frustrated / indifferent / confused / disappointed / meh
+  😟,mind,worried face,face / concern / nervous / sad / sadface
+  🙁,light,slightly frowning face,face / frowning / disappointed / sad / upset / frown / unhappy
+  ☹️,mind,frowning face,face / sad / upset / frown / megafrown / unhappy / white
+  😮,mind,face with open mouth,face / surprise / impressed / wow / whoa / surprised / sympathy
+  😯,mind,hushed face,face / woo / shh / silence / speechless / stunned / surprise
+  😲,mind,astonished face,face / xox / surprised / poisoned / amazed / gasp / gasping
+  😳,mind,flushed face,face / blush / shy / flattered / blushing / dazed / embarrassed
+  🥺,mind,pleading face,face / begging / mercy / cry / tears / sad / grievance
+  🥹,mind,face holding back tears,touched / gratitude / cry / angry / proud / resist / sad
+  😦,mind,frowning face with open mouth,face / what / frown / yawning
+  😧,mind,anguished face,face / stunned / nervous / pained
+  😨,mind,fearful face,face / scared / terrified / nervous / fear / oops / shocked
+  😰,mind,anxious face with sweat,face / nervous / sweat / blue / cold / mouth / open
+  😥,mind,sad but relieved face,face / phew / sweat / nervous / disappointed / eyebrow / whew
+  😢,mind,crying face,face / tears / sad / depressed / upset / cry / tear
+  😭,mind,loudly crying face,sobbing / face / cry / tears / sad / upset / depressed
+  😱,mind,face screaming in fear,face / munch / scared / omg / alone / fearful / home
+  😖,mind,confounded face,face / confused / sick / unwell / oops / mouth / quivering
+  😣,mind,persevering face,face / sick / upset / oops / eyes / helpless / persevere
+  😞,mind,disappointed face,face / sad / upset / depressed / sadface
+  😓,mind,downcast face with sweat,face / hot / sad / tired / exercise / cold / hard
+  😩,mind,weary face,face / tired / sleepy / sad / frustrated / upset / distraught
+  😫,mind,tired face,sick / whine / upset / frustrated / distraught / exhausted / fed
+  🥱,mind,yawning face,tired / sleepy / bored / yawn
+  😤,mind,face with steam from nose,face / gas / phew / proud / pride / triumph / airing
+  😡,mind,enraged face,angry / mad / hate / despise / enraged / grumpy / pout
+  😠,mind,angry face,mad / face / annoyed / frustrated / anger / grumpy
+  🤬,mind,face with symbols on mouth,face / swearing / cursing / cussing / profanity / expletive / covering
+  😈,mind,smiling face with horns,devil / horns / evil / fairy / fantasy / happy / imp
+  👿,mind,angry face with horns,devil / angry / horns / demon / evil / fairy / fantasy
+  💀,void,skull,dead / skeleton / creepy / death / body / danger / face
+  ☠️,void,skull and crossbones,poison / danger / deadly / scary / death / pirate / evil
+  💩,mind,pile of poo,hankey / shitface / fail / turd / shit / comic / crap
+  🤡,mind,clown face,= clown / face / mock
+  👹,mind,ogre,monster / red / mask / halloween / scary / creepy / devil
+  👺,mind,goblin,red / evil / mask / monster / scary / creepy / japanese goblin
+  👻,void,ghost,halloween / spooky / scary / creature / disappear / face / fairy
+  👽,mind,alien,ufo / paul / weird / outer space / creature / extraterrestrial / face
+  👾,mind,alien monster,game / arcade / play / creature / extraterrestrial / face / fairy
+  🤖,bolt,robot,computer / machine / bot / face / monster
+  😺,mind,grinning cat,animal / cats / happy / smile / face / mouth / open
+  😸,mind,grinning cat with smiling eyes,animal / cats / smile / eye / face / grin / happy
+  😹,mind,cat with tears of joy,animal / cats / haha / happy / tears / face / laughing
+  😻,mind,smiling cat with hearteyes,animal / love / like / affection / cats / valentines / heart
+  😼,mind,cat with wry smile,animal / cats / smirk / face / ironic / smirking
+  😽,mind,kissing cat,animal / cats / kiss / closed / eye / eyes / face
+  🙀,mind,weary cat,animal / cats / munch / scared / scream / face / fear
+  😿,mind,crying cat,animal / tears / weep / sad / cats / upset / cry
+  😾,mind,pouting cat,animal / cats / face / grumpy
+  🙈,mind,seenoevil monkey,monkey / animal / nature / haha / blind / covering / eyes
+  🙉,mind,hearnoevil monkey,animal / monkey / nature / covering / deaf / ears / face
+  🙊,mind,speaknoevil monkey,monkey / animal / nature / omg / covering / face / forbidden
+  💌,mind,love letter,email / like / affection / envelope / valentines / heart / mail
+  💘,mind,heart with arrow,love / like / heart / affection / valentines / cupid / lovestruck
+  💝,mind,heart with ribbon,love / valentines / box / chocolate / chocolates / gift / valentine
+  💖,mind,sparkling heart,love / like / affection / valentines / excited / sparkle / sparkly
+  💗,mind,growing heart,like / love / affection / valentines / pink / excited / heartpulse
+  💓,mind,beating heart,love / like / affection / valentines / pink / heart / alarm
+  💞,mind,revolving hearts,love / like / affection / valentines / heart / two
+  💕,mind,two hearts,love / like / affection / valentines / heart / pink / small
+  💟,mind,heart decoration,love / like
+  ❣️,mind,heart exclamation,decoration / love / above / dot / heavy / mark / ornament
+  💔,mind,broken heart,sad / sorry / break / heart / heartbreak / breaking / brokenhearted
+  ❤️,mind,red heart,love / like / valentines / black / heavy
+  🧡,mind,orange heart,love / like / affection / valentines
+  💛,mind,yellow heart,love / like / affection / valentines / gold / snapchat
+  💚,mind,green heart,love / like / affection / valentines / nct
+  💙,mind,blue heart,love / like / affection / valentines / brand / neutral
+  💜,mind,purple heart,love / like / affection / valentines / bts / emoji
+  🤎,mind,brown heart,coffee
+  🖤,mind,black heart,evil / dark / wicked
+  🤍,mind,white heart,pure
+  💋,mind,kiss mark,face / lips / love / like / affection / valentines / heart
+  💯,mind,hundred points,score / perfect / numbers / century / exam / quiz / test
+  💢,mind,anger symbol,angry / mad / comic / pop / sign / vein
+  💥,mind,collision,bomb / explode / explosion / blown / bang / boom / comic
+  💫,mind,dizzy,star / sparkle / shoot / magic / circle / comic / symbol
+  💦,water,sweat droplets,water / drip / oops / comic / drops / plewds / splashing
+  💨,mind,dashing away,wind / air / fast / shoo / fart / smoke / puff
+  🕳️,void,hole,embarrassing
+  💬,wind,speech balloon,bubble / words / message / talk / chatting / chat / comic
+  🗨️,mind,left speech bubble,words / message / talk / chatting / dialog
+  🗯️,mind,right anger bubble,caption / speech / thinking / mad / angry / balloon / zag
+  💭,wind,thought balloon,bubble / cloud / speech / thinking / dream / comic
+  💤,mind,zzz,sleepy / tired / dream / bedtime / boring / comic / sign
+  👋,mind,waving hand,wave / hands / gesture / goodbye / solong / farewell / hello
+  🤚,mind,raised back of hand,fingers / raised / backhand / body
+  🖐️,mind,hand with fingers splayed,hand / fingers / palm / body / finger / five / raised
+  ✋,mind,raised hand,fingers / stop / highfive / palm / ban / body / five
+  🖖,mind,vulcan salute,hand / fingers / spock / star trek / between / body / finger
+  🫱,mind,rightwards hand,palm / offer / right / rightward
+  🫲,mind,leftwards hand,palm / offer / left / leftward
+  🫳,mind,palm down hand,palm / drop / dismiss / shoo
+  🫴,mind,palm up hand,lift / offer / demand / beckon / catch / come
+  👌,mind,ok hand,fingers / limbs / perfect / okay / body / sign
+  🤌,mind,pinched fingers,size / tiny / small / che / finger / gesture / hand
+  🤏,mind,pinching hand,tiny / small / size / amount / body / little
+  ✌️,mind,victory hand,fingers / ohyeah / hand / peace / victory / two / air
+  🤞,mind,crossed fingers,good / lucky / body / cross / finger / hand / hopeful
+  🫰,mind,hand with index finger and thumb crossed,heart / love / money / expensive / snap
+  🤟,mind,loveyou gesture,hand / fingers / gesture / body / ily / sign
+  🤘,mind,sign of the horns,hand / fingers / evil eye / sign of horns / rock on / body / devil
+  🤙,mind,call me hand,hands / gesture / shaka / body / phone / sign
+  👈,mind,backhand index pointing left,direction / fingers / hand / left / body / finger / point
+  👉,mind,backhand index pointing right,fingers / hand / direction / right / body / finger / point
+  👆,mind,backhand index pointing up,fingers / hand / direction / body / finger / middle / point
+  🖕,mind,middle finger,hand / fingers / rude / middle / flipping / bird / body
+  👇,mind,backhand index pointing down,fingers / hand / direction / down / body / finger / point
+  ☝️,mind,index pointing up,hand / fingers / direction / body / finger / point / secret
+  🫵,mind,index pointing at the viewer,you / recruit / point
+  👍,mind,thumbs up,thumbsup / yes / awesome / good / agree / accept / cool
+  👎,mind,thumbs down,thumbsdown / dislike / hand / bad / body / bury / disapprove
+  ✊,mind,raised fist,fingers / hand / grasp / body / clenched / power / pump
+  👊,mind,oncoming fist,angry / violence / fist / hit / attack / hand / body
+  🤛,mind,leftfacing fist,hand / fistbump / body / bump / leftwards
+  🤜,mind,rightfacing fist,hand / fistbump / body / bump / rightwards
+  👏,mind,clapping hands,hands / praise / applause / congrats / yay / body / clap
+  🙌,mind,raising hands,gesture / hooray / yea / celebration / hands / air / arms
+  🫶,mind,heart hands,love / appreciation / support
+  👐,mind,open hands,fingers / butterfly / hands / open / body / hand / hug
+  🤲,mind,palms up together,hands / gesture / cupped / prayer / body / dua / facing
+  🤝,mind,handshake,agreement / shake / deal / hand / hands / meeting / shaking
+  🙏,mind,folded hands,please / hope / wish / namaste / highfive / pray / thank you
+  ✍️,mind,writing hand,lower left ballpoint pen / stationery / write / compose / body
+  💅,mind,nail polish,nail care / beauty / manicure / finger / fashion / nail / slay
+  🤳,mind,selfie,camera / phone / arm / hand
+  💪,ice,flexed biceps,arm / flex / hand / summer / strong / biceps / bicep
+  🦾,mind,mechanical arm,accessibility / body / prosthetic
+  🦿,mind,mechanical leg,accessibility / body / prosthetic
+  🦵,mind,leg,kick / limb / body
+  🦶,mind,foot,kick / stomp / body
+  👂,mind,ear,face / hear / sound / listen / body / ears / hearing
+  🦻,mind,ear with hearing aid,accessibility / body / hard
+  👃,mind,nose,smell / sniff / body / smelling / sniffing / stinky
+  🧠,mind,brain,smart / intelligent / body / organ
+  🫀,mind,anatomical heart,health / heartbeat / cardiology / organ / pulse
+  🫁,mind,lungs,breathe / breath / exhalation / inhalation / organ / respiration
+  🦷,mind,tooth,teeth / dentist / body
+  🦴,mind,bone,skeleton / body
+  👀,mind,eyes,look / watch / stalk / peek / see / body / eye
+  👁️,mind,eye,face / look / see / watch / stare / body / single
+  👅,mind,tongue,mouth / playful / body / out / taste
+  👄,mind,mouth,kiss / body / kissing / lips
+  🫦,mind,biting lip,flirt / sexy / pain / worry / anxious / fear / flirting
+  👶,mind,baby,child / boy / girl / toddler / newborn / young
+  🧒,mind,child,young / boy / gender / girl / inclusive / neutral / person
+  👦,mind,boy,man / male / guy / teenager / child / young
+  👧,mind,girl,female / woman / teenager / child / maiden / virgin / virgo
+  🧑,mind,person,adult / female / gender / inclusive / male / man / men
+  👱,mind,person blond hair,hairstyle / blonde / haired / man
+  👨,mind,man,mustache / father / dad / guy / classy / sir / moustache
+  🧔,mind,person beard,person / bewhiskered / bearded
+  👩,mind,woman,= mum / = mom / = mother / female / girls / lady / adult
+  🧓,mind,older person,human / elder / senior / adult / female / gender / male
+  👴,mind,old man,human / male / men / old / elder / senior / adult
+  👵,mind,old woman,human / female / women / lady / old / elder / senior
+  🙍,mind,person frowning,worried / frown / gesture / sad / woman
+  🙎,mind,person pouting,upset / blank / face / fed / gesture / look
+  🙅,mind,person gesturing no,decline / arms / deal / denied / face / forbidden / gesture
+  🙆,mind,person gesturing ok,agree / ballerina / face / gesture / hand / hands / head
+  💁,mind,person tipping hand,information / attendant / bellhop / concierge / desk / female / flick
+  🙋,mind,person raising hand,question / answering / gesture / happy / one / raised
+  🧏,mind,deaf person,accessibility / ear / hear
+  🙇,mind,person bowing,respectiful / apology / bow / boy / cute / deeply / dogeza
+  🤦,mind,person facepalming,disappointed / disbelief / exasperation / face / facepalm / head / hitting
+  🤷,mind,person shrugging,regardless / doubt / ignorance / indifference / shrug / shruggie
+  👮,ice,police officer,= police / cop / law / policeman / policewoman
+  🕵️,mind,detective,human / spy / eye / private / sleuth
+  💂,mind,guard,protect / british / guardsman
+  🥷,mind,ninja,ninjutsu / skills / japanese / fighter / hidden / stealth
+  👷,mind,construction worker,labor / build / builder / face / hard / hat / helmet
+  🫅,mind,person with crown,royalty / power / monarch / noble / regal
+  🤴,mind,prince,boy / man / male / crown / royal / king / fairy
+  👸,mind,princess,girl / woman / female / blond / crown / royal / queen
+  👳,mind,person wearing turban,headdress / arab / man / muslim / sikh
+  👲,void,person with skullcap,male / boy / chinese / asian / cap / gua / hat
+  🧕,mind,woman with headscarf,female / hijab / mantilla / tichel
+  🤵,mind,person in tuxedo,couple / marriage / wedding / groom / male / men / person
+  👰,mind,person with veil,couple / marriage / wedding / woman / bride / person
+  🤰,mind,pregnant woman,baby / female / pregnancy / women
+  🫃,mind,pregnant man,baby / belly / bloated / full
+  🫄,mind,pregnant person,baby / belly / bloated / full
+  🤱,mind,breastfeeding,nursing / baby / child / female / infant / milk / mother
+  👼,mind,baby angel,heaven / wings / halo / cherub / cupid / face / fairy
+  🎅,mind,santa claus,festival / man / male / xmas / father christmas / activity / celebration
+  🤶,mind,mrs claus,woman / female / xmas / mother christmas / activity / celebration / santa
+  🦸,mind,superhero,marvel / fantasy / good / hero / heroine / superpower / superpowers
+  🦹,mind,supervillain,marvel / bad / criminal / evil / fantasy / superpower / superpowers
+  🧙,mind,mage,magic / fantasy / sorcerer / sorceress / witch / wizard
+  🧚,mind,fairy,wings / magical / fantasy / oberon / puck / titania
+  🧛,mind,vampire,blood / twilight / dracula / fantasy / undead
+  🧜,mind,merperson,sea / fantasy / merboy / mergirl / mermaid / merman / merwoman
+  🧝,mind,elf,magical / ears / fantasy / legolas / pointed
+  🧞,mind,genie,magical / wishes / djinn / djinni / fantasy / jinni
+  🧟,mind,zombie,dead / fantasy / undead / walking
+  🧌,mind,troll,mystical / monster / fairy / fantasy / tale / shrek
+  💆,mind,person getting massage,relax / face / head / massaging / salon / spa
+  💇,mind,person getting haircut,hairstyle / barber / beauty / cutting / hair / hairdresser / parlor
+  🚶,mind,person walking,move / hike / pedestrian / walk / walker
+  🧍,mind,person standing,still / stand
+  🧎,mind,person kneeling,pray / respectful / kneel
+  🏃,mind,person running,move / exercise / jogging / marathon / run / runner / workout
+  💃,mind,woman dancing,female / girl / woman / fun / dance / dancer / dress
+  🕺,mind,man dancing,male / boy / fun / dancer / dance / disco / men
+  🕴️,mind,person in suit levitating,suit / business / levitate / hover / jump / boy / hovering
+  👯,mind,people with bunny ears,perform / costume / dancer / dancing / ear / partying / wearing
+  🧖,mind,person in steamy room,relax / spa / hamam / sauna / steam / steambath
+  🧗,mind,person climbing,sport / bouldering / climber / rock
+  🤺,mind,person fencing,sports / fencing / sword / fencer
+  🏇,mind,horse racing,animal / betting / competition / gambling / luck / jockey / race
+  ⛷️,mind,skier,sports / winter / snow / ski
+  🏂,ice,snowboarder,sports / winter / ski / snow / snowboard / snowboarding
+  🏌️,mind,person golfing,sports / business / ball / club / golf / golfer
+  🏄,mind,person surfing,sport / sea / surf / surfer
+  🚣,water,person rowing boat,sport / move / paddles / rowboat / vehicle
+  🏊,mind,person swimming,sport / pool / swim / swimmer
+  ⛹️,mind,person bouncing ball,sports / human / basketball / player
+  🏋️,mind,person lifting weights,sports / training / exercise / bodybuilder / gym / lifter / weight
+  🚴,mind,person biking,bicycle / bike / cyclist / sport / move / bicyclist
+  🚵,earth,person mountain biking,bicycle / bike / cyclist / sport / move / bicyclist / biker
+  🤸,mind,person cartwheeling,sport / gymnastic / cartwheel / doing / gymnast / gymnastics
+  🤼,mind,people wrestling,sport / wrestle / wrestler / wrestlers
+  🤽,water,person playing water polo,sport
+  🤾,mind,person playing handball,sport / ball
+  🤹,mind,person juggling,performance / balance / juggle / juggler / multitask / skill
+  🧘,mind,person in lotus position,meditate / meditation / serenity / yoga
+  🛀,mind,person taking bath,clean / shower / bathroom / bathing / bathtub / hot
+  🛌,mind,person in bed,bed / rest / accommodation / hotel / sleep / sleeping
+  👭,mind,women holding hands,pair / friendship / couple / love / like / female / people
+  👫,mind,woman and man holding hands,pair / people / human / love / date / dating / like
+  👬,mind,men holding hands,pair / couple / love / like / bromance / friendship / people
+  💏,mind,kiss,pair / valentines / love / like / dating / marriage / couple
+  💑,mind,couple with heart,pair / love / like / affection / human / dating / valentines
+  🗣️,mind,speaking head,user / person / human / sing / say / talk / face
+  👤,mind,bust in silhouette,user / person / human / shadow
+  👥,mind,busts in silhouette,user / person / human / group / team / bust / people
+  🫂,mind,people hugging,care / goodbye / hello / hug / thanks
+  👪,mind,family,home / parents / child / mom / dad / father / mother
+  👣,mind,footprints,feet / tracking / walking / beach / body / clothing / footprint
+  🐵,beast,monkey face,animal / nature / circus / head
+  🐒,beast,monkey,animal / nature / banana / circus / cheeky
+  🦍,beast,gorilla,animal / nature / circus
+  🦧,beast,orangutan,animal / ape
+  🐶,beast,dog face,animal / friend / nature / woof / puppy / pet / faithful
+  🐕,beast,dog,animal / nature / friend / doge / pet / faithful / doggo
+  🦮,beast,guide dog,animal / blind / accessibility / eye / seeing
+  🐩,beast,poodle,dog / animal / nature / pet / miniature / standard / toy
+  🐺,beast,wolf,animal / nature / wild / face
+  🦊,beast,fox,animal / nature / face
+  🦝,beast,raccoon,animal / nature / curious / face / sly
+  🐱,beast,cat face,animal / meow / nature / pet / kitten / kitty
+  🐈,beast,cat,animal / meow / pet / cats / domestic / feline / housecat
+  🦁,beast,lion,animal / nature / face / leo / zodiac
+  🐯,beast,tiger face,animal / cat / danger / wild / nature / roar / cute
+  🐅,beast,tiger,animal / nature / roar / bengal
+  🐆,beast,leopard,animal / nature / african / jaguar
+  🐴,beast,horse face,animal / brown / nature / head
+  🐎,beast,horse,animal / gamble / luck / equestrian / galloping / racehorse / racing
+  🦄,beast,unicorn,animal / nature / mystical / face
+  🦓,beast,zebra,animal / nature / stripes / safari / face / stripe
+  🦌,beast,deer,animal / nature / horns / venison / buck / reindeer / stag
+  🦬,beast,bison,buffalo / herd / wisent
+  🐮,beast,cow face,beef / animal / nature / moo / milk / happy
+  🐂,beast,ox,animal / cow / beef / bull / bullock / oxen / steer
+  🐃,water,water buffalo,animal / nature / cow / domestic
+  🐄,beast,cow,beef / animal / nature / moo / milk / dairy
+  🐷,beast,pig face,animal / oink / nature / head
+  🐖,beast,pig,animal / nature / hog / sow
+  🐗,beast,boar,animal / nature / pig / warthog / wild
+  🐽,beast,pig nose,animal / oink / face / snout
+  🐏,beast,ram,animal / sheep / nature / aries / male / zodiac
+  🐑,beast,ewe,animal / nature / wool / shipit / female / lamb / sheep
+  🐐,beast,goat,animal / nature / capricorn / zodiac
+  🐪,beast,camel,animal / hot / desert / hump / arabian / bump / dromedary
+  🐫,beast,twohump camel,animal / nature / hot / desert / hump / asian / bactrian
+  🦙,beast,llama,animal / nature / alpaca / guanaco / wool
+  🦒,beast,giraffe,animal / nature / spots / safari / face
+  🐘,beast,elephant,animal / nature / nose / circus
+  🦣,beast,mammoth,elephant / tusks / extinct / extinction / large / tusk / woolly
+  🦏,beast,rhinoceros,animal / nature / horn / rhino
+  🦛,beast,hippopotamus,animal / nature / hippo
+  🐭,beast,mouse face,animal / nature / cheese wedge / rodent
+  🐁,beast,mouse,animal / nature / rodent / dormouse / mice
+  🐀,beast,rat,animal / mouse / rodent
+  🐹,beast,hamster,animal / nature / face / pet
+  🐰,beast,rabbit face,animal / nature / pet / spring / magic / bunny / easter
+  🐇,beast,rabbit,animal / nature / pet / magic / spring / bunny
+  🐿️,beast,chipmunk,animal / nature / rodent / squirrel
+  🦫,beast,beaver,animal / rodent / dam
+  🦔,beast,hedgehog,animal / nature / spiny / face
+  🦇,beast,bat,animal / nature / blind / vampire / batman
+  🐻,beast,bear,animal / nature / wild / face / teddy
+  🐨,beast,koala,animal / nature / bear / face / marsupial
+  🐼,beast,panda,animal / nature / face
+  🦥,beast,sloth,animal / lazy / slow
+  🦦,beast,otter,animal / fishing / playful
+  🦨,beast,skunk,animal / smelly / stink
+  🦘,beast,kangaroo,animal / nature / australia / joey / hop / marsupial / jump
+  🦡,beast,badger,animal / nature / honey / pester
+  🐾,beast,paw prints,animal / tracking / footprints / dog / cat / pet / feet
+  🦃,beast,turkey,animal / bird / thanksgiving / wild
+  🐔,beast,chicken,animal / cluck / nature / bird / hen
+  🐓,beast,rooster,animal / nature / chicken / bird / cock / cockerel
+  🐣,beast,hatching chick,animal / chicken / egg / born / baby / bird
+  🐤,beast,baby chick,animal / chicken / bird / yellow
+  🐥,beast,frontfacing baby chick,animal / chicken / baby / bird / hatched / standing
+  🐦,beast,bird,animal / nature / fly / tweet / spring
+  🐧,ice,penguin,animal / nature / bird
+  🕊️,beast,dove,animal / bird / fly / peace
+  🦅,beast,eagle,animal / nature / bird / bald
+  🦆,beast,duck,animal / nature / bird / mallard
+  🦢,beast,swan,animal / nature / bird / cygnet / duckling / ugly
+  🦉,beast,owl,animal / nature / bird / hoot / wise
+  🦤,beast,dodo,animal / bird / extinct / extinction / large / mauritius / obsolete
+  🪶,beast,feather,bird / fly / flight / light / plumage
+  🦩,beast,flamingo,animal / flamboyant / tropical
+  🦚,beast,peacock,animal / nature / peahen / bird / ostentatious / proud
+  🦜,beast,parrot,animal / nature / bird / pirate / talk
+  🐸,beast,frog,animal / nature / croak / toad / face
+  🐊,beast,crocodile,animal / nature / reptile / lizard / alligator / croc
+  🐢,beast,turtle,animal / slow / nature / tortoise / terrapin
+  🦎,beast,lizard,animal / nature / reptile / gecko
+  🐍,beast,snake,animal / evil / nature / hiss / python / bearer / ophiuchus
+  🐲,beast,dragon face,animal / myth / nature / chinese / green / fairy / head
+  🐉,beast,dragon,animal / myth / nature / chinese / green / fairy / tale
+  🦕,beast,sauropod,animal / nature / dinosaur / brachiosaurus / brontosaurus / diplodocus / extinct
+  🦖,beast,trex,animal / nature / dinosaur / tyrannosaurus / extinct
+  🐳,water,spouting whale,animal / nature / sea / ocean / cute / face
+  🐋,water,whale,animal / nature / sea / ocean
+  🐬,water,dolphin,animal / nature / fish / sea / ocean / flipper / fins
+  🦭,beast,seal,animal / creature / sea / lion
+  🐟,water,fish,animal / food / nature / freshwater / pisces / zodiac
+  🐠,water,tropical fish,animal / swim / ocean / beach / nemo / blue / yellow
+  🐡,water,blowfish,animal / nature / food / sea / ocean / fish / fugu
+  🦈,beast,shark,animal / nature / fish / sea / ocean / jaws / fins
+  🐙,water,octopus,animal / creature / ocean / sea / nature / beach
+  🐚,beast,spiral shell,nature / sea / beach / seashell
+  🪸,beast,coral,ocean / sea / reef
+  🦀,water,crab,animal / crustacean / cancer / zodiac
+  🦞,beast,lobster,animal / nature / bisque / claws / seafood
+  🦐,water,shrimp,animal / ocean / nature / seafood / food / prawn / shellfish
+  🦑,beast,squid,animal / nature / ocean / sea / food / molusc
+  🦪,beast,oyster,food / diving / pearl
+  🐌,beast,snail,slow / animal / shell / garden / slug
+  🦋,beast,butterfly,animal / insect / nature / caterpillar / pretty
+  🐛,beast,bug,animal / insect / nature / worm / caterpillar
+  🐜,beast,ant,animal / insect / nature / bug
+  🐝,beast,honeybee,animal / insect / nature / bug / spring / honey / bee
+  🪲,beast,beetle,insect / bug
+  🐞,beast,lady beetle,animal / insect / nature / ladybug / bug / ladybird
+  🦗,beast,cricket,animal / chirp / grasshopper / insect / orthoptera
+  🪳,beast,cockroach,insect / pests / pest / roach
+  🕷️,beast,spider,animal / arachnid / insect
+  🕸️,beast,spider web,animal / insect / arachnid / silk / cobweb / spiderweb
+  🦂,beast,scorpion,animal / arachnid / scorpio / scorpius / zodiac
+  🦟,beast,mosquito,animal / nature / insect / malaria / disease / fever / pest
+  🪰,beast,fly,insect / disease / maggot / pest / rotting
+  🪱,beast,worm,animal / annelid / earthworm / parasite
+  🦠,life,microbe,amoeba / bacteria / germs / virus / covid / cell / coronavirus
+  💐,beast,bouquet,flowers / nature / spring / flower / plant / romance
+  🌸,life,cherry blossom,nature / plant / spring / flower / pink / sakura
+  💮,life,white flower,japanese / spring / blossom / cherry / doily / done / paper
+  🪷,beast,lotus,flower / calm / meditation / buddhism / hinduism / india / purity
+  🏵️,life,rosette,flower / decoration / military / plant
+  🌹,life,rose,flowers / valentines / love / spring / flower / plant / red
+  🥀,life,wilted flower,plant / nature / flower / rose / dead / drooping
+  🌺,beast,hibiscus,plant / vegetable / flowers / beach / flower
+  🌻,star,sunflower,nature / plant / fall / flower / sun / yellow
+  🌼,life,blossom,nature / flowers / yellow / daisy / flower / plant
+  🌷,life,tulip,flowers / plant / nature / summer / spring / flower
+  🌱,life,seedling,plant / nature / grass / lawn / spring / sprout / sprouting
+  🪴,life,potted plant,greenery / house / boring / grow / houseplant / nurturing / useless
+  🌲,life,evergreen tree,plant / nature / fir / pine / wood
+  🌳,life,deciduous tree,plant / nature / rounded / shedding / wood
+  🌴,life,palm tree,plant / vegetable / nature / summer / beach / mojito / tropical
+  🌵,life,cactus,vegetable / plant / nature / desert
+  🌾,ice,sheaf of rice,nature / plant / crop / ear / farming / grain / wheat
+  🌿,life,herb,vegetable / plant / medicine / weed / grass / lawn / crop
+  ☘️,earth,shamrock,vegetable / plant / nature / irish / clover / trefoil
+  🍀,life,four leaf clover,vegetable / plant / nature / lucky / irish / ireland / luck
+  🍁,life,maple leaf,nature / plant / vegetable / fall / canada / canadian / falling
+  🍂,life,fallen leaf,nature / plant / vegetable / leaves / autumn / brown / fall
+  🍃,wind,leaf fluttering in wind,nature / plant / tree / vegetable / grass / lawn / spring
+  🪹,beast,empty nest,bird / nesting
+  🪺,beast,nest with eggs,bird / nesting
+  🍄,life,mushroom,plant / vegetable / fungus / shroom / toadstool
+  🍇,life,grapes,fruit / food / wine / grape / plant
+  🍈,life,melon,fruit / nature / food / cantaloupe / honeydew / muskmelon / plant
+  🍉,water,watermelon,fruit / food / picnic / summer / plant
+  🍊,life,tangerine,food / fruit / nature / orange / mandarin / plant
+  🍋,life,lemon,fruit / nature / citrus / lemonade / plant
+  🍌,life,banana,fruit / food / monkey / plant / plantain
+  🍍,life,pineapple,fruit / nature / food / plant
+  🥭,life,mango,fruit / food / tropical
+  🍎,life,red apple,fruit / mac / school / delicious / plant
+  🍏,life,green apple,fruit / nature / delicious / golden / granny / plant / smith
+  🍐,life,pear,fruit / nature / food / plant
+  🍑,life,peach,fruit / nature / food / bottom / butt / plant
+  🍒,life,cherries,food / fruit / berries / cherry / plant / red / wild
+  🍓,life,strawberry,fruit / food / nature / berry / plant
+  🫐,life,blueberries,fruit / berry / bilberry / blue / blueberry
+  🥝,life,kiwi fruit,fruit / food / chinese / gooseberry / kiwifruit
+  🍅,life,tomato,fruit / vegetable / nature / food / plant
+  🫒,life,olive,fruit / food / olives
+  🥥,life,coconut,fruit / nature / food / palm / cocoanut / colada
+  🥑,life,avocado,fruit / food
+  🍆,life,eggplant,vegetable / nature / food / aubergine / phallic / plant / purple
+  🥔,life,potato,food / tuber / vegatable / starch / baked / idaho / vegetable
+  🥕,life,carrot,vegetable / food / orange
+  🌽,life,ear of corn,food / vegetable / plant / cob / maize / maze
+  🌶️,life,hot pepper,food / spicy / chilli / chili / plant
+  🫑,sound,bell pepper,fruit / plant / capsicum / vegetable
+  🥒,life,cucumber,fruit / food / pickle / gherkin / vegetable
+  🥬,life,leafy green,food / vegetable / plant / bok choy / cabbage / kale / lettuce
+  🥦,life,broccoli,fruit / food / vegetable / cabbage / wild
+  🧄,life,garlic,food / spice / cook / flavoring / plant / vegetable
+  🧅,life,onion,cook / food / spice / flavoring / plant / vegetable
+  🥜,life,peanuts,food / nut / nuts / peanut / vegetable
+  🫘,life,beans,food / kidney / legume
+  🌰,life,chestnut,food / squirrel / acorn / nut / plant
+  🍞,life,bread,food / wheat / breakfast / toast / loaf
+  🥐,life,croissant,food / bread / french / breakfast / crescent / roll
+  🥖,life,baguette bread,food / bread / french / france / bakery
+  🫓,life,flatbread,flour / food / bakery / arepa / bread / flat / lavash
+  🥨,life,pretzel,food / bread / twisted / germany / bakery / soft / twist
+  🥯,life,bagel,food / bread / bakery / schmear / jewish bakery / breakfast / cheese
+  🥞,life,pancakes,food / breakfast / flapjacks / hotcakes / brunch / hotcake / pancake
+  🧇,life,waffle,food / breakfast / brunch / indecisive / iron
+  🧀,life,cheese wedge,= cheese / food / chadder / swiss
+  🍖,life,meat on bone,good / food / drumstick / barbecue / bbq / manga
+  🍗,life,poultry leg,food / meat / drumstick / bird / chicken / turkey / bone
+  🥩,life,cut of meat,food / cow / meat / cut / chop / lambchop / porkchop
+  🥓,life,bacon,food / breakfast / pork / pig / meat / brunch / rashers
+  🍔,life,hamburger,meat / fast food / beef / cheeseburger / mcdonalds / burger king
+  🍟,life,french fries,chips / snack / fast food / potato
+  🍕,life,pizza,food / party / italy / cheese / pepperoni / slice
+  🌭,life,hot dog,food / frankfurter / america / hotdog / redhot / sausage / wiener
+  🥪,life,sandwich,food / lunch / bread / toast / bakery / cheese / deli
+  🌮,life,taco,food / mexican
+  🌯,life,burrito,food / mexican / wrap
+  🫔,life,tamale,food / masa / mexican / tamal / wrapped
+  🥙,life,stuffed flatbread,food / flatbread / stuffed / gyro / mediterranean / doner / falafel
+  🧆,life,falafel,food / mediterranean / chickpea / falfel / meatball
+  🥚,life,egg,food / chicken / breakfast / easter egg
+  🍳,life,cooking,food / breakfast / kitchen / egg / skillet / fried / frying
+  🥘,life,shallow pan of food,food / cooking / casserole / paella / skillet / curry
+  🍲,life,pot of food,food / meat / soup / hot pot / bowl / stew
+  🫕,life,fondue,cheese / pot / food / chocolate / melted / swiss
+  🥣,life,bowl with spoon,food / breakfast / cereal / oatmeal / porridge / congee / tableware
+  🥗,life,green salad,food / healthy / lettuce / vegetable
+  🍿,life,popcorn,food / movie theater / films / snack / drama / corn / popping
+  🧈,life,butter,food / cook / dairy
+  🧂,life,salt,condiment / shaker
+  🥫,life,canned food,food / soup / tomatoes / can / preserve / tin / tinned
+  🍱,life,bento box,food / japanese / box / lunch / assets
+  🍘,ice,rice cracker,food / japanese / snack / senbei
+  🍙,ice,rice ball,food / japanese / onigiri / omusubi
+  🍚,ice,cooked rice,food / asian / boiled / bowl / steamed
+  🍛,ice,curry rice,food / spicy / hot / indian
+  🍜,life,steaming bowl,food / japanese / noodle / chopsticks / ramen / noodles / soup
+  🍝,life,spaghetti,food / italian / pasta / noodle
+  🍠,life,roasted sweet potato,food / nature / plant / goguma / yam
+  🍢,life,oden,skewer / food / japanese / kebab / seafood / stick
+  🍣,life,sushi,food / fish / japanese / rice / sashimi / seafood
+  🍤,water,fried shrimp,food / animal / appetizer / summer / prawn / tempura
+  🍥,water,fish cake with swirl,food / japan / sea / beach / narutomaki / pink / swirl
+  🥮,star,moon cake,food / autumn / dessert / festival / mooncake
+  🍡,life,dango,food / dessert / sweet / japanese / barbecue / meat / balls
+  🥟,life,dumpling,food / empanada / pierogi / potsticker / gyoza / jiaozi
+  🥠,life,fortune cookie,food / prophecy / dessert
+  🥡,life,takeout box,food / leftovers / chinese / container / out / oyster / pail
+  🍦,ice,soft ice cream,food / hot / dessert / summer / icecream / serve / sweet
+  🍧,ice,shaved ice,hot / dessert / summer / cone / snow / sweet
+  🍨,ice,ice cream,food / hot / dessert / bowl / sweet
+  🍩,life,doughnut,food / dessert / snack / sweet / donut / breakfast
+  🍪,life,cookie,food / snack / oreo / chocolate / sweet / dessert / biscuit
+  🎂,life,birthday cake,= cake / food / dessert / cake / candles / celebration / party
+  🍰,life,shortcake,food / dessert / cake / pastry / piece / slice / strawberry
+  🧁,life,cupcake,food / dessert / bakery / sweet / cake / fairy / pastry
+  🥧,life,pie,food / dessert / pastry / filling / sweet
+  🍫,life,chocolate bar,food / snack / dessert / sweet / candy
+  🍬,life,candy,snack / dessert / sweet / lolly
+  🍭,life,lollipop,food / snack / candy / sweet / dessert / lollypop / sucker
+  🍮,star,custard,dessert / food / pudding / flan / caramel / creme / sweet
+  🍯,life,honey pot,bees / sweet / kitchen / honeypot
+  🍼,life,baby bottle,food / container / milk / drink / feeding
+  🥛,life,glass of milk,beverage / drink / cow
+  ☕,life,hot beverage,beverage / caffeine / latte / espresso / coffee / mug / cafe
+  🫖,life,teapot,drink / hot / kettle / pot / tea
+  🍵,life,teacup without handle,drink / bowl / breakfast / green / british / beverage / cup
+  🍶,life,sake,wine / drink / drunk / beverage / japanese / alcohol / booze
+  🍾,life,bottle with popping cork,drink / wine / bottle / celebration / bar / bubbly / champagne
+  🍷,life,wine glass,= wine / drink / beverage / drunk / alcohol / booze / bar
+  🍸,life,cocktail glass,drink / drunk / alcohol / beverage / booze / mojito / bar
+  🍹,life,tropical drink,beverage / cocktail / summer / beach / alcohol / booze / mojito
+  🍺,life,beer mug,= beer / relax / beverage / drink / drunk / party / pub
+  🍻,life,clinking beer mugs,relax / beverage / drink / drunk / party / pub / summer
+  🥂,light,clinking glasses,beverage / drink / party / alcohol / celebrate / cheers / wine
+  🥃,life,tumbler glass,drink / beverage / drunk / alcohol / liquor / booze / bourbon
+  🫗,life,pouring liquid,cup / water / drink / empty / glass / spill
+  🥤,life,cup with straw,drink / soda / juice / malt / milkshake / pop / smoothie
+  🧋,life,bubble tea,taiwan / boba / milk tea / straw / momi / pearl / tapioca
+  🧃,life,beverage box,drink / juice / straw / sweet
+  🧉,life,mate,drink / tea / beverage / bombilla / yerba
+  🧊,ice,ice,water / cold / cube / iceberg
+  🥢,life,chopsticks,food / hashi / jeotgarak / kuaizi
+  🍽️,life,fork and knife with plate,food / eat / meal / lunch / dinner / restaurant / cooking
+  🍴,life,fork and knife,cutlery / kitchen / cooking / silverware / tableware
+  🥄,life,spoon,cutlery / kitchen / tableware
+  🔪,life,kitchen knife,knife / blade / cutlery / kitchen / weapon / butchers / chop
+  🫙,life,jar,container / sauce / condiment / empty / store
+  🏺,life,amphora,vase / jar / aquarius / cooking / drink / jug / tool
+  🌍,metal,globe showing europeafrica,globe / world / earth / international / planet
+  🌎,metal,globe showing americas,globe / world / usa / earth / international / planet
+  🌏,metal,globe showing asiaaustralia,globe / world / east / earth / international / planet
+  🌐,metal,globe with meridians,earth / international / world / internet / interweb / global / web
+  🗺️,metal,world map,location / direction / travel
+  🗾,metal,map of japan,nation / country / japanese / asia / silhouette
+  🧭,metal,compass,magnetic / navigation / orienteering
+  🏔️,ice,snowcapped mountain,photo / nature / environment / winter / cold
+  ⛰️,earth,mountain,photo / nature / environment
+  🌋,fire,volcano,photo / nature / disaster / eruption / mountain / weather
+  🗻,metal,mount fuji,photo / mountain / nature / japanese / capped / san / snow
+  🏕️,earth,camping,photo / outdoors / tent / campsite
+  🏖️,water,beach with umbrella,weather / summer / sunny / sand / mojito
+  🏜️,earth,desert,photo / warm / saharah
+  🏝️,earth,desert island,photo / tropical / mojito
+  🏞️,metal,national park,photo / environment / nature
+  🏟️,earth,stadium,photo / place / sports / concert / venue / grandstand / sport
+  🏛️,earth,classical building,art / culture / history
+  🏗️,earth,building construction,wip / working / progress / crane / architectural
+  🧱,earth,brick,bricks / clay / construction / mortar / wall / infrastructure
+  🪨,earth,rock,stone / boulder / construction / heavy / solid
+  🪵,metal,wood,nature / timber / trunk / construction / log / lumber
+  🛖,metal,hut,house / structure / roundhouse / yurt
+  🏘️,earth,houses,buildings / photo / building / group / house
+  🏚️,earth,derelict house,abandon / evict / broken / building / abandoned / haunted / old
+  🏠,earth,house,building / home
+  🏡,earth,house with garden,home / plant / nature / building / tree
+  🏢,ice,office building,building / bureau / work / city / high / rise
+  🏣,ice,japanese post office,building / envelope / communication / japan / mark / postal
+  🏤,ice,post office,building / email / european
+  🏥,metal,hospital,building / health / surgery / doctor / cross / emergency / medical
+  🏦,earth,bank,building / money / sales / cash / business / enterprise / bakkureru
+  🏨,earth,hotel,building / accomodation / checkin / accommodation
+  🏩,earth,love hotel,like / affection / dating / building / heart / hospital
+  🏪,metal,convenience store,building / shopping / groceries / corner / hour / kwik / mart
+  🏫,earth,school,building / student / education / learn / teach / clock / elementary
+  🏬,metal,department store,building / shopping / mall / center / shops
+  🏭,metal,factory,building / industry / pollution / smoke / industrial / smog
+  🏯,earth,japanese castle,photo / building / fortress
+  🏰,earth,castle,building / royalty / history / european / turrets
+  💒,metal,wedding,love / like / affection / couple / marriage / bride / groom
+  🗼,metal,tokyo tower,photo / japanese / eiffel / red
+  🗽,metal,statue of liberty,american / newyork / new / york
+  ⛪,earth,church,building / religion / christ / christian / cross
+  🕌,metal,mosque,islam / worship / minaret / domed / muslim / religion / roof
+  🛕,metal,hindu temple,religion
+  🕍,metal,synagogue,judaism / worship / temple / jewish / jew / religion / synagog
+  ⛩️,metal,shinto shrine,temple / japan / kyoto / kami / michi / religion
+  🕋,metal,kaaba,mecca / mosque / islam / muslim / religion
+  ⛲,metal,fountain,photo / summer / water / fresh / feature / park
+  ⛺,metal,tent,photo / camping / outdoors
+  🌁,wind,foggy,photo / mountain / bridge / city / fog / karl / under
+  🌃,star,night with stars,evening / city / downtown / star / starry / weather
+  🏙️,metal,cityscape,photo / night life / urban / building / city / skyline
+  🌄,star,sunrise over mountains,view / vacation / photo / morning / mountain / sun / weather
+  🌅,star,sunrise,morning / view / vacation / photo / sun / sunset / weather
+  🌆,metal,cityscape at dusk,photo / evening / sky / buildings / building / city / landscape
+  🌇,star,sunset,photo / good morning / dawn / building / buildings / city / dusk
+  🌉,metal,bridge at night,photo / sanfrancisco / gate / golden / weather
+  ♨️,metal,hot springs,bath / warm / relax / hotsprings / onsen / steam / steaming
+  🎠,metal,carousel horse,photo / carnival / activity / entertainment / fairground / merry / round
+  🛝,metal,playground slide,fun / park / amusement / play
+  🎡,metal,ferris wheel,photo / carnival / londoneye / activity / amusement / big / entertainment
+  🎢,metal,roller coaster,carnival / playground / photo / fun / activity / amusement / entertainment
+  💈,metal,barber pole,hair / salon / style / haircut / hairdresser / shop / stripes
+  🎪,metal,circus tent,festival / carnival / party / activity / big / entertainment / top
+  🚂,metal,locomotive,transportation / vehicle / train / engine / railway / steam
+  🚃,metal,railway car,transportation / vehicle / carriage / electric / railcar / railroad / train
+  🚄,metal,highspeed train,transportation / vehicle / bullettrain / railway / shinkansen / side
+  🚅,metal,bullet train,transportation / vehicle / speed / fast / public / travel / bullettrain
+  🚆,metal,train,transportation / vehicle / diesel / electric / passenger / railway / regular
+  🚇,metal,metro,transportation / mrt / underground / tube / subway / train / vehicle
+  🚈,light,light rail,transportation / vehicle / railway
+  🚉,metal,station,transportation / vehicle / public / platform / railway / train
+  🚊,metal,tram,transportation / vehicle / trolleybus
+  🚝,metal,monorail,transportation / vehicle
+  🚞,earth,mountain railway,transportation / vehicle / car / funicular / train
+  🚋,metal,tram car,transportation / vehicle / carriage / public / travel / train / trolleybus
+  🚌,metal,bus,car / vehicle / transportation / school
+  🚍,metal,oncoming bus,vehicle / transportation / front
+  🚎,metal,trolleybus,bart / transportation / vehicle / bus / tram / trolley
+  🚐,metal,minibus,vehicle / car / transportation / bus / minivan / mover / people
+  🚑,metal,ambulance,health / hospital / vehicle
+  🚒,fire,fire engine,transportation / cars / vehicle / department / truck
+  🚓,ice,police car,vehicle / cars / transportation / law / legal / enforcement / cop
+  🚔,ice,oncoming police car,vehicle / law / legal / enforcement
+  🚕,metal,taxi,uber / vehicle / cars / transportation / new / side / taxicab
+  🚖,metal,oncoming taxi,vehicle / cars / uber / front / taxicab
+  🚗,metal,automobile,= car / red / transportation / vehicle / car / side
+  🚘,metal,oncoming automobile,car / vehicle / transportation / front
+  🚙,metal,sport utility vehicle,transportation / vehicle / blue / campervan / car / motorhome / recreational
+  🛻,metal,pickup truck,car / transportation / vehicle
+  🚚,metal,delivery truck,= truck / cars / transportation / vehicle / resources
+  🚛,metal,articulated lorry,vehicle / cars / transportation / express / green / semi / truck
+  🚜,metal,tractor,vehicle / car / farming / agriculture / farm
+  🏎️,metal,racing car,sports / race / fast / formula / one
+  🏍️,metal,motorcycle,race / sports / fast / motorbike / racing
+  🛵,metal,motor scooter,vehicle / vespa / sasha / bike / cycle
+  🦽,metal,manual wheelchair,accessibility
+  🦼,metal,motorized wheelchair,accessibility
+  🛺,metal,auto rickshaw,move / transportation / tuk
+  🚲,metal,bicycle,= bike / bike / sports / exercise / hipster / push / vehicle
+  🛴,metal,kick scooter,vehicle / kick / razor
+  🛹,metal,skateboard,board / skate
+  🛼,metal,roller skate,footwear / sports / derby / inline
+  🚏,metal,bus stop,transportation / wait / busstop
+  🛣️,metal,motorway,road / cupertino / interstate / highway
+  🛤️,metal,railway track,train / transportation
+  🛢️,sound,oil drum,barrell
+  ⛽,metal,fuel pump,gas station / petroleum / diesel / fuelpump / petrol
+  🛞,metal,wheel,car / transport / circle / tire / turn
+  🚨,ice,police car light,police / ambulance / emergency / alert / error / pinged / law
+  🚥,light,horizontal traffic light,transportation / signal
+  🚦,light,vertical traffic light,transportation / driving / semaphore / signal
+  🛑,metal,stop sign,stop / octagonal
+  🚧,metal,construction,wip / progress / caution / warning / barrier / black / roadwork
+  ⚓,metal,anchor,ship / ferry / sea / boat / admiralty / fisherman / pattern
+  🛟,metal,ring buoy,life saver / life preserver / float / rescue / safety
+  ⛵,water,sailboat,= boat / ship / summer / transportation / water / sailing / boat
+  🛶,metal,canoe,boat / paddle / water / ship
+  🚤,water,speedboat,ship / transportation / vehicle / summer / boat / motorboat / powerboat
+  🛳️,water,passenger ship,yacht / cruise / ferry / vehicle
+  ⛴️,water,ferry,boat / ship / yacht / passenger
+  🛥️,water,motor boat,ship / motorboat / vehicle
+  🚢,water,ship,transportation / titanic / deploy / boat / cruise / passenger / vehicle
+  ✈️,wind,airplane,= plane / vehicle / transportation / flight / fly / aeroplane / plane
+  🛩️,wind,small airplane,flight / transportation / fly / vehicle / aeroplane / plane
+  🛫,wind,airplane departure,airport / flight / landing / aeroplane / departures / off / plane
+  🛬,wind,airplane arrival,airport / flight / boarding / aeroplane / arrivals / arriving / landing
+  🪂,wind,parachute,fly / glide / hang / parasail / skydive
+  💺,metal,seat,sit / airplane / transport / bus / flight / fly / aeroplane
+  🚁,wind,helicopter,transportation / vehicle / fly
+  🚟,metal,suspension railway,vehicle / transportation
+  🚠,earth,mountain cableway,transportation / vehicle / ski / cable / gondola
+  🚡,metal,aerial tramway,transportation / vehicle / ski / cable / car / gondola / ropeway
+  🛰️,metal,satellite,communication / gps / orbit / spaceflight / nasa / iss / artificial
+  🚀,star,rocket,launch / ship / staffmode / nasa / outer space / fly / shuttle
+  🛸,metal,flying saucer,transportation / vehicle / ufo / alien / extraterrestrial / fantasy / space
+  🛎️,sound,bellhop bell,service / hotel
+  🧳,metal,luggage,packing / travel / suitcase
+  ⌛,time,hourglass done,time / clock / oldschool / limit / exam / quiz / test
+  ⏳,time,hourglass not done,oldschool / time / countdown / flowing / sand / timer
+  ⌚,time,watch,time / accessories / apple / clock / timepiece / wrist / wristwatch
+  ⏰,time,alarm clock,time / wake / morning
+  ⏱️,time,stopwatch,time / deadline / clock
+  ⏲️,time,timer clock,alarm
+  🕰️,time,mantelpiece clock,time
+  🕛,time,twelve oclock,time / noon / midnight / midday / late / early / schedule
+  🕧,metal,twelvethirty,time / late / early / schedule / clock / face
+  🕐,time,one oclock,time / late / early / schedule / face / oclock
+  🕜,metal,onethirty,time / late / early / schedule / clock / face
+  🕑,time,two oclock,time / late / early / schedule / face / oclock
+  🕝,metal,twothirty,time / late / early / schedule / clock / face
+  🕒,time,three oclock,time / late / early / schedule / face / oclock
+  🕞,metal,threethirty,time / late / early / schedule / clock / face
+  🕓,time,four oclock,time / late / early / schedule / face / oclock
+  🕟,metal,fourthirty,time / late / early / schedule / clock / face
+  🕔,time,five oclock,time / late / early / schedule / face / oclock
+  🕠,metal,fivethirty,time / late / early / schedule / clock / face
+  🕕,time,six oclock,time / late / early / schedule / dawn / dusk / face
+  🕡,metal,sixthirty,time / late / early / schedule / clock / face
+  🕖,time,seven oclock,time / late / early / schedule / face / oclock
+  🕢,metal,seventhirty,time / late / early / schedule / clock / face
+  🕗,time,eight oclock,time / late / early / schedule / face / oclock
+  🕣,metal,eightthirty,time / late / early / schedule / clock / face
+  🕘,time,nine oclock,time / late / early / schedule / face / oclock
+  🕤,metal,ninethirty,time / late / early / schedule / clock / face
+  🕙,time,ten oclock,time / late / early / schedule / face / oclock
+  🕥,metal,tenthirty,time / late / early / schedule / clock / face
+  🕚,time,eleven oclock,time / late / early / schedule / face / oclock
+  🕦,metal,eleventhirty,time / late / early / schedule / clock / face
+  🌑,star,new moon,nature / twilight / planet / space / night / evening / sleep
+  🌒,star,waxing crescent moon,nature / twilight / planet / space / night / evening / sleep
+  🌓,star,first quarter moon,nature / twilight / planet / space / night / evening / sleep
+  🌔,star,waxing gibbous moon,nature / night / sky / gray / twilight / planet / space
+  🌕,star,full moon,nature / yellow / twilight / planet / space / night / evening
+  🌖,star,waning gibbous moon,nature / twilight / planet / space / night / evening / sleep
+  🌗,star,last quarter moon,nature / twilight / planet / space / night / evening / sleep
+  🌘,star,waning crescent moon,nature / twilight / planet / space / night / evening / sleep
+  🌙,star,crescent moon,night / sleep / sky / evening / magic / space / weather
+  🌚,star,new moon face,nature / twilight / planet / space / night / evening / sleep
+  🌛,star,first quarter moon face,nature / twilight / planet / space / night / evening / sleep
+  🌜,star,last quarter moon face,nature / twilight / planet / space / night / evening / sleep
+  🌡️,metal,thermometer,weather / temperature / hot / cold
+  ☀️,star,sun,weather / nature / brightness / summer / beach / spring / black
+  🌝,star,full moon face,nature / twilight / planet / space / night / evening / sleep
+  🌞,star,sun with face,nature / morning / sky / bright / smiley / smiling / space
+  🪐,star,ringed planet,outerspace / planets / saturn / saturnine / space
+  ⭐,star,star,night / yellow / gold / medium / white
+  🌟,star,glowing star,night / sparkle / awesome / good / magic / glittery / glow
+  🌠,star,shooting star,night / photo / activity / falling / meteoroid / space / stars
+  🌌,metal,milky way,photo / space / stars / galaxy / night / sky / universe
+  ☁️,wind,cloud,weather / sky / cloudy / overcast
+  ⛅,star,sun behind cloud,weather / nature / cloudy / morning / fall / spring / partly
+  ⛈️,light,cloud with lightning and rain,weather / lightning / thunder
+  🌤️,star,sun behind small cloud,weather / white
+  🌥️,star,sun behind large cloud,weather / white
+  🌦️,star,sun behind rain cloud,weather / white
+  🌧️,wind,cloud with rain,weather
+  🌨️,ice,cloud with snow,weather / cold
+  🌩️,light,cloud with lightning,weather / thunder
+  🌪️,wind,tornado,weather / cyclone / twister / cloud / whirlwind
+  🌫️,wind,fog,weather / cloud
+  🌬️,wind,wind face,gust / air / blow / blowing / cloud / mother / nature
+  🌀,metal,cyclone,weather / swirl / blue / cloud / vortex / spiral / whirlpool
+  🌈,metal,rainbow,nature / happy / unicorn face / photo / sky / spring / gay
+  🌂,water,closed umbrella,weather / rain / drizzle / clothing / pink
+  ☂️,water,umbrella,weather / spring / clothing / open / rain
+  ☔,water,umbrella with rain drops,rainy / weather / spring / clothing / drop / raining
+  ⛱️,water,umbrella on ground,weather / summer / beach / parasol / rain / sun
+  ⚡,metal,high voltage,thunder / weather / lightning bolt / fast / zap / danger / electric
+  ❄️,ice,snowflake,winter / season / cold / weather / christmas / xmas / snow
+  ☃️,ice,snowman,winter / season / cold / weather / christmas / xmas / frozen
+  ⛄,ice,snowman without snow,winter / season / cold / weather / christmas / xmas / frozen
+  ☄️,star,comet,space
+  🔥,fire,fire,hot / cook / flame / burn / lit / snapstreak / tool
+  💧,water,droplet,water / drip / faucet / spring / cold / comic / drop
+  🌊,water,water wave,sea / water / wave / nature / tsunami / disaster / beach
+  🎃,mind,jackolantern,halloween / light / pumpkin / creepy / fall / activity / celebration
+  🎄,life,christmas tree,festival / vacation / december / xmas / celebration / activity / entertainment
+  🎆,fire,fireworks,photo / festival / carnival / congratulations / activity / celebration / entertainment
+  🎇,mind,sparkler,stars / night / shine / activity / celebration / entertainment / firework
+  🧨,fire,firecracker,dynamite / boom / explode / explosion / explosive / fireworks
+  ✨,mind,sparkles,stars / shine / shiny / cool / awesome / good / magic
+  🎈,wind,balloon,party / celebration / birthday / circus / activity / entertainment / red
+  🎉,mind,party popper,party / congratulations / birthday / magic / circus / celebration / tada
+  🎊,mind,confetti ball,festival / party / birthday / circus / activity / celebration / entertainment
+  🎋,life,tanabata tree,plant / nature / branch / summer / bamboo / wish / star festival
+  🎍,mind,pine decoration,japanese / plant / nature / vegetable / panda / new years / bamboo
+  🎎,mind,japanese dolls,japanese / toy / kimono / activity / celebration / doll / entertainment
+  🎏,mind,carp streamer,fish / japanese / koinobori / carp / banner / activity / celebration
+  🎐,wind,wind chime,nature / ding / spring / bell / activity / celebration / entertainment
+  🎑,star,moon viewing ceremony,photo / japan / asia / tsukimi / activity / autumn / celebration
+  🧧,mind,red envelope,gift / ang / good / lai / luck / money / packet
+  🎀,mind,ribbon,decoration / pink / girl / bowtie / bow / celebration
+  🎁,mind,wrapped gift,present / birthday / christmas / xmas / box / celebration / entertainment
+  🎗️,mind,reminder ribbon,sports / cause / support / awareness / celebration
+  🎟️,mind,admission tickets,sports / concert / entrance / entertainment / ticket
+  🎫,mind,ticket,event / concert / pass / activity / admission / entertainment / stub
+  🎖️,mind,military medal,award / winning / army / celebration / decoration / medallion
+  🏆,mind,trophy,win / award / contest / place / ftw / ceremony / championship
+  🏅,mind,sports medal,award / winning / gold / winner
+  🥇,mind,1st place medal,award / winning / first / gold
+  🥈,mind,2nd place medal,award / second / silver
+  🥉,mind,3rd place medal,award / third / bronze
+  ⚽,mind,soccer ball,= ball / sports / football
+  ⚾,mind,baseball,sports / balls / ball / softball
+  🥎,mind,softball,sports / balls / ball / game / glove / sport / underarm
+  🏀,mind,basketball,sports / balls / nba / ball / hoop / orange
+  🏐,mind,volleyball,sports / balls / ball / game
+  🏈,mind,american football,= football / sports / balls / nfl / ball / gridiron / superbowl
+  🏉,mind,rugby football,sports / team / ball / league / union
+  🎾,mind,tennis,sports / balls / green / ball / racket / racquet
+  🥏,mind,flying disc,sports / frisbee / ultimate / game / golf / sport
+  🎳,mind,bowling,sports / fun / play / ball / game / pin / pins
+  🏏,mind,cricket game,sports / ball / bat / field
+  🏑,mind,field hockey,sports / ball / game / stick
+  🏒,ice,ice hockey,sports / game / puck / stick
+  🥍,mind,lacrosse,sports / ball / stick / game / goal / sport
+  🏓,mind,ping pong,sports / pingpong / ball / bat / game / paddle / table
+  🏸,mind,badminton,sports / birdie / game / racquet / shuttlecock
+  🥊,mind,boxing glove,sports / fighting
+  🥋,mind,martial arts uniform,judo / karate / taekwondo
+  🥅,mind,goal net,sports / catch
+  ⛳,void,flag in hole,sports / business / flag / hole / summer / golf
+  ⛸️,ice,ice skate,sports / skating
+  🎣,water,fishing pole,food / hobby / summer / entertainment / fish / rod
+  🤿,mind,diving mask,sport / ocean / scuba / snorkeling
+  🎽,mind,running shirt,play / pageant / athletics / marathon / sash / singlet
+  🎿,mind,skis,sports / winter / cold / snow / boot / ski / skiing
+  🛷,mind,sled,sleigh / luge / toboggan / sledge
+  🥌,mind,curling stone,sports / game / rock
+  🎯,mind,bullseye,game / play / bar / target / activity / archery / bull
+  🪀,mind,yoyo,toy / fluctuate
+  🪁,wind,kite,wind / fly / soar / toy
+  🔫,water,water pistol,= gun / violence / weapon / revolver / gun / handgun / shoot
+  🎱,mind,pool 8 ball,pool / hobby / game / luck / magic / billiard / billiards
+  🔮,mind,crystal ball,disco / party / magic / circus / fortune teller / clairvoyant / fairy
+  🪄,mind,magic wand,supernature / power / witch / wizard
+  🎮,mind,video game,play / console / controller / entertainment / gamepad / playstation / wii
+  🕹️,mind,joystick,game / play / entertainment / video
+  🎰,mind,slot machine,bet / gamble / vegas / fruit machine / luck / casino / activity
+  🎲,mind,game die,dice / random / tabletop / play / luck / entertainment / gambling
+  🧩,mind,puzzle piece,interlocking / puzzle / piece / clue / jigsaw
+  🧸,mind,teddy bear,plush / stuffed / plaything / toy
+  🪅,mind,piata,mexico / candy / celebration / party
+  🪩,mind,mirror ball,disco / dance / party / glitter
+  🪆,mind,nesting dolls,matryoshka / toy / doll / russia / russian
+  ♠️,mind,spade suit,poker / cards / suits / magic / black / card / game
+  ♥️,mind,heart suit,poker / cards / magic / suits / black / card / game
+  ♦️,mind,diamond suit,poker / cards / magic / suits / black / card / diamonds
+  ♣️,mind,club suit,poker / cards / magic / suits / black / card / clubs
+  ♟️,mind,chess pawn,expendable / black / dupe / game / piece
+  🃏,mind,joker,poker / cards / game / play / magic / black / card
+  🀄,mind,mahjong red dragon,game / play / chinese / kanji / tile
+  🎴,life,flower playing cards,game / sunset / red / activity / card / deck / entertainment
+  🎭,mind,performing arts,acting / theater / drama / activity / art / comedy / entertainment
+  🖼️,mind,framed picture,photography / art / frame / museum / painting
+  🎨,mind,artist palette,design / paint / draw / colors / activity / art / entertainment
+  🧵,mind,thread,needle / sewing / spool / string / crafts
+  🪡,mind,sewing needle,stitches / embroidery / sutures / tailoring
+  🧶,mind,yarn,ball / crochet / knit / crafts
+  🪢,mind,knot,rope / scout / tangled / tie / twine / twist
+  👓,light,glasses,fashion / accessories / eyesight / nerdy / dork / geek / clothing
+  🕶️,star,sunglasses,face / cool / accessories / dark / eye / eyewear / glasses
+  🥽,metal,goggles,eyes / protection / safety / clothing / eye / swimming / welding
+  🥼,metal,lab coat,doctor / experiment / scientist / chemist / clothing
+  🦺,metal,safety vest,protection / emergency
+  👔,metal,necktie,shirt / suitup / formal / fashion / cloth / business / clothing
+  👕,metal,tshirt,fashion / cloth / casual / shirt / tee / clothing / polo
+  👖,metal,jeans,fashion / shopping / clothing / denim / pants / trousers
+  🧣,metal,scarf,neck / winter / clothes / clothing
+  🧤,metal,gloves,hands / winter / clothes / clothing / hand
+  🧥,metal,coat,jacket / clothing
+  🧦,metal,socks,stockings / clothes / clothing / pair / stocking
+  👗,metal,dress,clothes / fashion / shopping / clothing / gown / skirt
+  👘,metal,kimono,dress / fashion / women / female / japanese / clothing / dressing
+  🥻,metal,sari,dress / clothing / saree / shari
+  🩱,metal,onepiece swimsuit,fashion / bathing / clothing / suit / swim
+  🩲,metal,briefs,clothing / bathing / brief / suit / swim / swimsuit / underwear
+  🩳,metal,shorts,clothing / bathing / pants / suit / swim / swimsuit / underwear
+  👙,metal,bikini,swimming / female / woman / girl / fashion / beach / summer
+  👚,metal,womans clothes,fashion / shopping bags / female / blouse / clothing / pink / shirt
+  👛,metal,purse,fashion / accessories / money / sales / shopping / clothing / coin
+  👜,metal,handbag,fashion / accessory / accessories / shopping / bag / clothing / purse
+  👝,metal,clutch bag,bag / accessories / shopping / clothing / pouch / small
+  🛍️,metal,shopping bags,mall / buy / purchase / bag / hotel
+  🎒,metal,backpack,student / education / bag / activity / rucksack / satchel / school
+  🩴,metal,thong sandal,footwear / summer / beach / flip / flops / jandals / sandals
+  👞,metal,mans shoe,fashion / male / brown / clothing / dress / mans
+  👟,metal,running shoe,= shoe / shoes / sports / sneakers / athletic / clothing / runner
+  🥾,metal,hiking boot,backpacking / camping / hiking / clothing
+  🥿,metal,flat shoe,ballet / slipper / clothing
+  👠,metal,highheeled shoe,fashion / shoes / female / pumps / stiletto / clothing / heel
+  👡,metal,womans sandal,shoes / fashion / flip flops / clothing / heeled / sandals / shoe
+  🩰,metal,ballet shoes,dance / clothing / pointe / shoe
+  👢,metal,womans boot,shoes / fashion / boots / clothing / cowgirl / heeled / high
+  👑,metal,crown,king / kod / leader / royalty / lord / clothing / queen
+  👒,metal,womans hat,fashion / accessories / female / lady / spring / bow / clothing
+  🎩,metal,top hat,magic / gentleman / classy / circus / activity / clothing / entertainment
+  🎓,metal,graduation cap,school / college / degree / university / graduation / cap / hat
+  🧢,metal,billed cap,cap / baseball / clothing / hat
+  🪖,metal,military helmet,army / protection / soldier / warrior
+  ⛑️,metal,rescue workers helmet,construction / build / aid / cross / face / hat / white
+  📿,metal,prayer beads,dhikr / religious / clothing / necklace / religion / rosary
+  💄,metal,lipstick,female / girl / fashion / woman / cosmetics / gloss / lip
+  💍,metal,ring,wedding / propose / marriage / valentines / diamond / fashion / jewelry
+  💎,metal,gem stone,blue / ruby / diamond / jewelry / gemstone / jewel / romance
+  🔇,sound,muted speaker,sound / volume / silence / quiet / cancellation / mute / off
+  🔈,sound,speaker low volume,sound / volume / silence / broadcast / soft
+  🔉,sound,speaker medium volume,volume / speaker / broadcast / low / one / reduce / sound
+  🔊,sound,speaker high volume,volume / noise / noisy / speaker / broadcast / entertainment / increase
+  📢,sound,loudspeaker,volume / sound / address / announcement / bullhorn / communication / loud
+  📣,bolt,megaphone,sound / speaker / volume / bullhorn / cheering / communication / mega
+  📯,metal,postal horn,instrument / music / bugle / communication / entertainment / french / post
+  🔔,sound,bell,sound / notification / christmas / xmas / chime / liberty / ringer
+  🔕,sound,bell with slash,sound / volume / mute / quiet / silent / cancellation / disabled
+  🎼,sound,musical score,treble / clef / compose / activity / entertainment / music / sheet
+  🎵,sound,musical note,score / tone / sound / activity / beamed / eighth / entertainment
+  🎶,sound,musical notes,music / score / activity / entertainment / multiple / note / singing
+  🎙️,bolt,studio microphone,sing / recording / artist / talkshow / mic / music / podcast
+  🎚️,metal,level slider,scale / music
+  🎛️,metal,control knobs,dial / music
+  🎤,bolt,microphone,sound / music / sing / talkshow / activity / entertainment / karaoke
+  🎧,bolt,headphone,music / score / gadgets / activity / earbud / earphone / earphones
+  📻,sound,radio,communication / music / podcast / program / digital / entertainment / video
+  🎷,bolt,saxophone,music / instrument / jazz / blues / activity / entertainment / sax
+  🎺,sound,trumpet,music / brass / activity / entertainment / horn / instrument / jazz
+  🪗,sound,accordion,music / accordian / box / concertina / squeeze
+  🎸,sound,guitar,music / instrument / activity / bass / electric / entertainment / rock
+  🎹,sound,musical keyboard,piano / instrument / compose / activity / entertainment / music
+  🎻,sound,violin,music / instrument / orchestra / symphony / activity / entertainment / quartet
+  🪕,sound,banjo,music / instructment / activity / entertainment / instrument / stringed
+  🥁,sound,drum,music / instrument / drumsticks / snare
+  🪘,sound,long drum,music / beat / conga / djembe / rhythm
+  📱,bolt,mobile phone,= phone / technology / apple / gadgets / dial / cell / communication
+  📲,bolt,mobile phone with arrow,iphone / incoming / call / calling / cell / communication / left
+  ☎️,bolt,telephone,technology / communication / dial / black / phone / rotary
+  📞,bolt,telephone receiver,technology / communication / dial / call / handset / phone
+  📟,metal,pager,bbcall / oldschool / beeper / bleeper / communication
+  📠,metal,fax machine,communication / technology / facsimile
+  🔋,bolt,battery,power / energy / sustain / phone
+  🪫,bolt,low battery,drained / dead / electronic / energy / red
+  🔌,bolt,electric plug,charger / power / adaptor / cable / electricity
+  💻,metal,laptop,= computer / technology / screen / display / monitor / computer / desktop
+  🖥️,bolt,desktop computer,technology / computing / screen / imac
+  🖨️,metal,printer,paper / ink / computer
+  ⌨️,metal,keyboard,technology / computer / type / input / text
+  🖱️,bolt,computer mouse,click / button / three
+  🖲️,metal,trackball,technology / trackpad / computer
+  💽,bolt,computer disk,technology / record / data / disk / entertainment / minidisc / minidisk
+  💾,metal,floppy disk,oldschool / technology / save / computer
+  💿,metal,optical disk,technology / dvd / disk / disc / compact / computer / rom
+  📀,metal,dvd,disk / disc / computer / entertainment / optical / rom / video
+  🧮,metal,abacus,calculation / count / counting / frame / math
+  🎥,light,movie camera,film / record / activity / cinema / entertainment / hollywood / video
+  🎞️,metal,film frames,movie / cinema / entertainment / strip
+  📽️,metal,film projector,video / tape / record / movie / cinema / entertainment
+  🎬,metal,clapper board,movie / film / record / activity / clapboard / director / entertainment
+  📺,bolt,television,technology / program / oldschool / show / entertainment / video
+  📷,light,camera,gadgets / photography / digital / entertainment / photo / video
+  📸,light,camera with flash,photography / gadgets / photo / video / snapshots
+  📹,light,video camera,film / record / camcorder / entertainment
+  📼,metal,videocassette,record / video / oldschool / entertainment / tape / vcr / vhs
+  🔍,metal,magnifying glass tilted left,search / zoom / find / detective / icon / mag / magnifier
+  🔎,metal,magnifying glass tilted right,search / zoom / find / detective / icon / mag / magnifier
+  🕯️,light,candle,fire / wax / light
+  💡,light,light bulb,light / electricity / idea / comic / electric
+  🔦,light,flashlight,dark / camping / sight / night / electric / light / tool
+  🏮,metal,red paper lantern,light / paper / halloween / spooky / asian / bar / izakaya
+  🪔,light,diya lamp,lighting / oil
+  📔,metal,notebook with decorative cover,classroom / notes / record / paper / study / book / decorated
+  📕,metal,closed book,read / library / knowledge / textbook / learn / red
+  📖,metal,open book,= book / book / read / library / knowledge / literature / learn
+  📗,metal,green book,read / library / knowledge / study / textbook
+  📘,metal,blue book,read / library / knowledge / learn / study / textbook
+  📙,metal,orange book,read / library / knowledge / textbook / study
+  📚,metal,books,literature / library / study / book / pile / stack
+  📓,metal,notebook,stationery / record / notes / paper / study / black / book
+  📒,metal,ledger,notes / paper / binder / book / bound / notebook / spiral
+  📃,metal,page with curl,documents / office / paper / curled / document / license
+  📜,metal,scroll,documents / ancient / history / paper / degree / document / parchment
+  📄,metal,page facing up,documents / office / paper / information / document / printed
+  📰,metal,newspaper,press / headline / communication / news / paper
+  🗞️,metal,rolledup newspaper,press / headline / delivery / news / paper / roll
+  📑,metal,bookmark tabs,favorite / save / order / tidy / mark / marker
+  🔖,metal,bookmark,favorite / label / save / mark / price / tag
+  🏷️,metal,label,sale / tag
+  🪙,metal,coin,money / currency / gold / metal / silver / treasure
+  💰,metal,money bag,= money / dollar / payment / coins / sale / cream / moneybag
+  💴,earth,yen banknote,money / sales / japanese / dollar / currency / bank / banknotes
+  💵,earth,dollar banknote,money / sales / bill / currency / american / bank / banknotes
+  💶,earth,euro banknote,money / sales / dollar / currency / bank / banknotes / bill
+  💷,earth,pound banknote,british / sterling / money / sales / bills / england / currency
+  💸,metal,money with wings,dollar / bills / payment / sale / bank / banknote / bill
+  💳,metal,credit card,money / sales / dollar / bill / payment / shopping / amex
+  🧾,metal,receipt,accounting / expenses / bookkeeping / evidence / proof
+  💹,metal,chart increasing with yen,graph / presentation / stats / bank / currency / exchange / growth
+  ✉️,metal,envelope,letter / postal / inbox / communication / email
+  📧,metal,email,communication / inbox / letter / symbol
+  📨,metal,incoming envelope,email / inbox / communication / fast / letter / lines / mail
+  📩,metal,envelope with arrow,email / communication / above / down / downwards / insert / letter
+  📤,metal,outbox tray,inbox / email / box / communication / letter / mail / sent
+  📥,metal,inbox tray,email / documents / box / communication / letter / mail / receive
+  📦,metal,package,mail / gift / cardboard / box / moving / communication / parcel
+  📫,metal,closed mailbox with raised flag,email / inbox / communication / mail / postbox
+  📪,metal,closed mailbox with lowered flag,email / communication / inbox / mail / postbox
+  📬,metal,open mailbox with raised flag,email / inbox / communication / mail / postbox
+  📭,metal,open mailbox with lowered flag,email / inbox / communication / mail / postbox
+  📮,metal,postbox,email / letter / envelope / communication / mail / mailbox
+  🗳️,metal,ballot box with ballot,election / vote / voting
+  ✏️,metal,pencil,stationery / write / paper / writing / school / study / lead
+  ✒️,metal,black nib,pen / stationery / writing / write / fountain
+  🖋️,metal,fountain pen,stationery / writing / write / communication / left / lower
+  🖊️,metal,pen,stationery / writing / write / ballpoint / communication / left / lower
+  🖌️,metal,paintbrush,drawing / creativity / art / brush / communication / left / lower
+  🖍️,metal,crayon,drawing / creativity / communication / left / lower
+  📝,metal,memo,write / documents / stationery / pencil / paper / writing / legal
+  💼,metal,briefcase,business / documents / work / law / legal / job / career
+  📁,metal,file folder,documents / business / office / closed / directory / manilla
+  📂,metal,open file folder,documents / load
+  🗂️,metal,card index dividers,organizing / business / stationery
+  📅,time,calendar,schedule / date / day / emoji / july / world
+  📆,time,tearoff calendar,schedule / date / planning / day / desk
+  🗒️,metal,spiral notepad,memo / stationery / note / pad
+  🗓️,time,spiral calendar,date / schedule / planning / pad
+  📇,metal,card index,business / stationery / rolodex / system
+  📈,metal,chart increasing,graph / presentation / stats / recovery / business / economics / money
+  📉,metal,chart decreasing,graph / presentation / stats / recession / business / economics / money
+  📊,metal,bar chart,graph / presentation / stats / metrics
+  📋,metal,clipboard,stationery / documents
+  📌,metal,pushpin,stationery / mark / here / location / pin / tack / thumb
+  📍,metal,round pushpin,stationery / location / map / here / dropped / pin / red
+  📎,metal,paperclip,documents / stationery / clippy
+  🖇️,metal,linked paperclips,documents / stationery / communication / link / paperclip
+  📏,metal,straight ruler,stationery / calculate / length / math / school / drawing / architect
+  📐,metal,triangular ruler,stationery / math / architect / sketch / set / triangle
+  ✂️,metal,scissors,stationery / cut / black / cutting / tool
+  🗃️,metal,card file box,business / stationery / database
+  🗄️,metal,file cabinet,filing / organizing
+  🗑️,metal,wastebasket,bin / trash / rubbish / garbage / toss / basket / can
+  🔒,metal,locked,security / password / padlock / closed / lock / private / privacy
+  🔓,metal,unlocked,privacy / security / lock / open / padlock / unlock
+  🔏,metal,locked with pen,security / secret / fountain / ink / lock / nib / privacy
+  🔐,metal,locked with key,security / privacy / closed / lock / secure / secret
+  🔑,metal,key,lock / door / password / gold
+  🗝️,metal,old key,lock / door / password / clue
+  🔨,metal,hammer,tools / build / create / claw / handyman / tool
+  🪓,metal,axe,tool / chop / cut / hatchet / split / wood
+  ⛏️,metal,pick,tools / dig / mining / pickaxe / tool
+  ⚒️,metal,hammer and pick,tools / build / create / tool
+  🛠️,metal,hammer and wrench,tools / build / create / spanner / tool
+  🗡️,metal,dagger,weapon / knife
+  ⚔️,metal,crossed swords,weapon
+  💣,metal,bomb,boom / explode / explosion / terrorism / comic
+  🪃,metal,boomerang,weapon / australia / rebound / repercussion
+  🏹,metal,bow and arrow,sports / archer / archery / sagittarius / tool / zodiac
+  🛡️,metal,shield,protection / security / weapon
+  🪚,metal,carpentry saw,cut / chop / carpenter / hand / lumber / tool
+  🔧,metal,wrench,tools / diy / ikea / fix / maintainer / spanner / tool
+  🪛,metal,screwdriver,tools / screw / tool
+  🔩,metal,nut and bolt,handy / tools / fix / screw / tool
+  ⚙️,metal,gear,cog / cogwheel / tool
+  🗜️,light,clamp,tool / compress / compression / table / vice / winzip
+  ⚖️,metal,balance scale,law / fairness / weight / justice / libra / scales / tool
+  🦯,metal,white cane,accessibility / blind / white
+  🔗,metal,link,rings / url / chain / hyperlink / linked / symbol
+  ⛓️,metal,chains,lock / arrest / chain
+  🪝,metal,hook,tools / catch / crook / curve / ensnare / fishing / point
+  🧰,metal,toolbox,tools / diy / fix / maintainer / mechanic / chest / tool
+  🧲,metal,magnet,attraction / magnetic / horseshoe
+  🪜,metal,ladder,tools / climb / rung / step / tool
+  ⚗️,metal,alembic,distilling / science / experiment / chemistry / tool
+  🧪,metal,test tube,chemistry / experiment / lab / science / chemist / test
+  🧫,metal,petri dish,bacteria / biology / culture / lab / biologist
+  🧬,metal,dna,biologist / genetics / life / double / evolution / gene / helix
+  🔬,metal,microscope,laboratory / experiment / zoomin / science / study / investigate / magnify
+  🔭,metal,telescope,stars / space / zoom / science / astronomy / stargazing / tool
+  📡,metal,satellite antenna,communication / future / radio / space / dish / signal
+  💉,metal,syringe,health / hospital / drugs / blood / medicine / needle / doctor
+  🩸,metal,drop of blood,period / hurt / harm / wound / bleed / doctor / donation
+  💊,metal,pill,health / medicine / doctor / pharmacy / drug / capsule / drugs
+  🩹,metal,adhesive bandage,heal / aid / band / doctor / medicine / plaster
+  🩼,metal,crutch,accessibility / assist / aid / cane / disability / hurt / mobility
+  🩺,metal,stethoscope,health / doctor / heart / medicine / healthcheck
+  🩻,metal,xray,skeleton / medicine / bones / doctor / medical / ray
+  🚪,metal,door,house / entry / exit / doorway / front
+  🛗,metal,elevator,lift / accessibility / hoist
+  🪞,metal,mirror,reflection / reflector / speculum
+  🪟,wind,window,scenery / air / frame / fresh / glass / opening / transparent
+  🛏️,metal,bed,sleep / rest / bedroom / hotel
+  🛋️,light,couch and lamp,read / chill / hotel / lounge / settee / sofa
+  🪑,metal,chair,sit / furniture / seat
+  🚽,metal,toilet,restroom / washroom / bathroom / potty / loo
+  🪠,metal,plunger,toilet / cup / force / plumber / suction
+  🚿,metal,shower,clean / water / bathroom / bath / head
+  🛁,metal,bathtub,clean / shower / bathroom / bath / bubble
+  🪤,metal,mouse trap,cheese / bait / mousetrap / rodent / snare
+  🪒,metal,razor,cut / sharp / shave
+  🧴,metal,lotion bottle,moisturizer / sunscreen / shampoo
+  🧷,metal,safety pin,diaper / punk / rock
+  🧹,metal,broom,cleaning / sweeping / witch / brush / sweep
+  🧺,metal,basket,laundry / farming / picnic
+  🧻,metal,roll of paper,roll / toilet / towels
+  🪣,metal,bucket,water / container / cask / pail / vat
+  🧼,metal,soap,bar / bathing / cleaning / lather / soapdish
+  🫧,metal,bubbles,soap / fun / carbonation / sparkling / burp / clean / underwater
+  🪥,metal,toothbrush,hygiene / dental / bathroom / brush / clean / teeth
+  🧽,metal,sponge,absorbing / cleaning / porous
+  🧯,fire,fire extinguisher,quench / extinguish
+  🛒,metal,shopping cart,trolley
+  🚬,metal,cigarette,kills / tobacco / joint / smoke / activity / smoking / symbol
+  ⚰️,void,coffin,vampire / dead / die / death / rip / graveyard / cemetery
+  🪦,void,headstone,death / rip / grave / cemetery / graveyard / halloween / tombstone
+  ⚱️,metal,funeral urn,dead / die / death / rip / ashes / vase
+  🧿,metal,nazar amulet,bead / charm / evil / eye / talisman
+  🪬,metal,hamsa,religion / protection / amulet / fatima / hand / mary / miriam
+  🗿,earth,moai,rock / easter island / carving / face / human / moyai / statue
+  🪧,metal,placard,announcement / demonstration / lawn / picket / post / protest / sign
+  🪪,metal,identification card,document / credentials / license / security

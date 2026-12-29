@@ -1,0 +1,338 @@
+# Wikipedia title | element | effect | power cost | other words that should find it
+# After editing, run: npm run library
+Black hole|void|hole|7|singularity
+Supermassive black hole|void|hole|10|quasar core
+Wormhole|void|hole|6|portal, gate, portal, gateway, dimension, dimensional rift
+Dark matter|void|hole|6|
+Dark energy|void|hole|8|
+Vacuum|void|hole|4|empty space, nothing, emptiness, void
+Galaxy|star|hole|8|milky way, andromeda, galactic
+Universe|star|hole|9|multiverse, cosmos, observable universe
+Outer space|void|hole|5|cosmos, space, space, planets, solar system
+Event horizon|void|hole|7|
+Antimatter|void|nova|9|annihilation
+Gravity|void|hole|5|gravitation, gravitational pull, zero gravity, gravity crush
+Pocket universe|void|hole|7|dimension, bubble universe
+Shadow|void|smoke|2|darkness
+Darkness|void|smoke|3|night
+Smoke|wind|smoke|2|smoke screen
+Fog|water|smoke|2|mist
+Supernova|star|nova|9|exploding star
+Hypernova|star|nova|10|
+Big Bang|star|nova|10|creation
+Sun|star|nova|8|
+Star|star|nova|7|
+Neutron star|star|nova|8|
+Magnetar|star|nova|8|
+Pulsar|star|beam|7|
+Quasar|star|beam|9|
+Gamma-ray burst|star|beam|10|
+Solar flare|star|flame|7|
+Nebula|star|smoke|4|
+Meteorite|star|meteor|6|meteor, falling star
+Asteroid|star|meteor|7|
+Comet|ice|meteor|6|
+Meteor shower|star|meteor|6|
+Nuclear explosion|star|nova|9|atomic bomb, nuke
+Fire|fire|flame|3|
+Flame|fire|flame|2|
+Wildfire|fire|flame|5|forest fire
+Lava|fire|volcano|5|magma
+Volcano|fire|volcano|7|eruption
+Supervolcano|fire|volcano|9|
+Firestorm|fire|flame|6|
+Fire whirl|fire|twister|6|fire tornado
+Fireball (meteor)|fire|meteor|5|fireball
+Explosion|fire|nova|5|bomb, blast
+Dynamite|fire|nova|4|tnt
+Greek fire|fire|flame|4|
+Plasma (physics)|fire|flame|6|plasma
+Thermite|fire|flame|5|
+Fireworks|fire|nova|2|firecracker
+Candle|fire|flame|1|
+Tsunami|water|wave|7|giant wave
+Flood|water|wave|5|
+Rogue wave|water|wave|6|
+Wind wave|water|wave|3|wave, ocean wave
+Ocean|water|wave|7|sea
+Rain|water|wave|2|
+Waterfall|water|wave|4|
+Whirlpool|water|whirl|5|maelstrom, vortex
+Geyser|water|volcano|4|hot spring
+River|water|wave|3|
+Water|water|wave|2|
+Bubble (physics)|water|whirl|1|bubble
+Acid|water|wave|4|corrosive
+Ice|ice|ice|2|
+Glacier|ice|ice|6|
+Iceberg|ice|ice|5|
+Avalanche|ice|ice|6|
+Blizzard|ice|ice|5|snowstorm
+Snow|ice|ice|2|
+Hail|ice|ice|3|
+Icicle|ice|ice|2|ice spike
+Black ice|ice|ice|3|
+Permafrost|ice|ice|4|
+Absolute zero|ice|ice|8|freeze
+Ice age|ice|ice|9|
+Earthquake|earth|quake|7|seismic
+Landslide|earth|quake|5|rockslide
+Mountain|earth|wall|6|
+Rock (geology)|earth|meteor|2|rock, stone, boulder
+Quicksand|earth|quake|4|
+Sinkhole|earth|quake|5|
+Desert|earth|smoke|4|sand
+Diamond|earth|mirror|6|crystal
+Crystal|earth|mirror|4|gem
+Wall|earth|wall|2|brick wall
+Great Wall of China|earth|wall|6|great wall
+Fortification|earth|wall|5|fortress, castle, bunker
+Dam|earth|wall|5|
+Pyramid|earth|wall|5|
+Concrete|earth|wall|3|
+Plate tectonics|earth|quake|8|tectonic
+Tornado|wind|twister|6|cyclone
+Tropical cyclone|wind|twister|8|hurricane, typhoon
+Wind|wind|twister|2|gust, air
+Dust storm|wind|twister|5|sandstorm
+Dust devil|wind|twister|2|
+Jet stream|wind|twister|5|
+Shock wave|sound|rings|6|shockwave
+Lightning|bolt|bolt|6|thunderbolt
+Thunderstorm|bolt|bolt|7|storm
+Ball lightning|bolt|bolt|5|
+Electricity|bolt|bolt|4|electric
+Electric eel|bolt|tentacles|3|
+Tesla coil|bolt|bolt|5|
+Electromagnetic pulse|bolt|rings|6|emp
+Static electricity|bolt|bolt|1|
+Magnet|metal|rings|3|magnetism
+Railgun|bolt|beam|7|
+Taser|bolt|bolt|2|
+Sword|metal|blades|3|blade
+Katana|metal|blades|3|
+Excalibur|metal|blades|7|master sword
+Knife|metal|blades|1|dagger
+Spear|metal|blades|2|lance
+Arrow|metal|blades|2|
+Longbow|metal|blades|3|bow
+Shuriken|metal|blades|2|ninja star
+Guillotine|metal|blades|5|
+Chainsaw|metal|blades|4|
+Cannon|metal|meteor|5|
+Bullet|metal|blades|4|gun
+Missile|metal|meteor|7|rocket
+Tank|metal|wall|7|
+Shield|metal|shield|2|
+Armour|metal|shield|4|armor
+Steel|metal|shield|4|
+Titanium|metal|shield|5|
+Faraday cage|metal|cage|3|
+Force field (technology)|light|shield|6|force field, barrier, energy shield
+Umbrella|metal|shield|1|
+Robot|metal|jaws|5|
+Nanorobotics|metal|swarm|7|nanobots
+Artificial intelligence|mind|eye|7|ai
+Forest|life|vines|5|jungle
+Tree|life|vines|3|
+Vine|life|vines|2|roots
+Venus flytrap|life|jaws|3|
+Cactus|life|vines|2|thorns
+Poison|life|smoke|4|venom, toxin
+Virus|life|swarm|5|
+Bacteria|life|swarm|3|germs
+Pandemic|life|swarm|8|plague
+Fungus|life|vines|3|mushroom
+Cordyceps|life|vines|5|zombie fungus
+Bee|life|swarm|2|bees
+Swarm behaviour|life|swarm|4|swarm
+Locust|life|swarm|4|
+Ant|life|swarm|2|ants
+Spider web|life|vines|2|web
+Immune system|life|swarm|5|antibodies
+Regeneration (biology)|life|vines|5|healing
+Dragon|beast|dragon|8|
+Chinese dragon|beast|dragon|8|
+Wyvern|beast|dragon|6|
+Lernaean Hydra|beast|dragon|8|hydra
+Phoenix (mythology)|fire|bird|7|phoenix
+Thunderbird (mythology)|bolt|bird|7|thunderbird
+Griffin|beast|bird|5|
+Eagle|beast|bird|3|
+Raven|beast|bird|2|crow
+Kraken|beast|tentacles|8|
+Octopus|beast|tentacles|3|
+Giant squid|beast|tentacles|5|squid
+Snake|beast|tentacles|2|serpent
+Basilisk|beast|tentacles|6|
+Jörmungandr|beast|tentacles|9|world serpent
+Wolf|beast|jaws|3|
+Fenrir|beast|jaws|8|
+Lion|beast|jaws|4|
+Tiger|beast|jaws|4|
+Shark|beast|jaws|4|
+Tyrannosaurus|beast|jaws|6|t-rex, dinosaur
+Godzilla|beast|jaws|10|kaiju
+Cerberus|beast|jaws|7|hellhound
+Minotaur|beast|jaws|5|
+Elephant|beast|jaws|5|
+Turtle|beast|shield|2|tortoise, shell
+Golem|earth|jaws|6|
+Titans|beast|jaws|9|titan, giant
+Ghost|mind|smoke|4|spirit
+Demon|beast|jaws|7|devil
+Angel|light|bird|7|
+Death (personification)|void|blades|9|grim reaper, death, instant death, death touch, touch of death, instant kill
+Vampire|beast|jaws|5|
+Zombie|life|swarm|4|undead
+Sound|sound|rings|2|noise
+Echo|sound|rings|2|
+Silence|sound|rings|3|quiet, mute
+Music|sound|rings|3|song
+Resonance|sound|rings|5|vibration
+Sonic boom|sound|rings|5|
+Infrasound|sound|rings|4|
+Thunder|sound|rings|4|
+Bell|sound|rings|2|
+Scream|sound|rings|2|shout
+Light|light|beam|3|
+Laser|light|beam|5|
+Mirror|light|mirror|3|reflection, reflect, reflector, deflector, bounce back
+Prism (optics)|light|mirror|3|prism
+Lens|light|mirror|2|
+Rainbow|light|beam|2|
+Aurora|light|beam|5|northern lights
+Lighthouse|light|beam|3|
+Hologram|light|mirror|4|holography, illusion
+Invisibility|light|smoke|5|invisible, hide, hiding, stealth
+Black body|void|smoke|3|
+Halo (optical phenomenon)|light|rings|3|halo
+Nightmare|mind|eye|5|
+Dream|mind|eye|4|
+Hypnosis|mind|eye|4|mind control, brainwash, brainwashing, charm spell
+Telepathy|mind|eye|5|
+Psychokinesis|mind|eye|6|telekinesis
+Fear|mind|eye|3|terror
+Paradox|mind|eye|6|
+Meditation|mind|eye|2|calm
+Medusa|mind|eye|6|petrify
+Evil eye|mind|eye|3|
+Consciousness|mind|eye|5|
+Amnesia|mind|eye|4|forget
+Labyrinth|mind|wall|4|maze
+Time|time|clock|7|
+Time travel|time|clock|8|
+Time dilation|time|clock|6|slow time
+Entropy|time|clock|8|decay
+Hourglass|time|clock|3|
+Ageing|time|clock|5|aging, rust
+Infinity|time|clock|9|
+Eternity|time|clock|8|
+Causality|time|clock|7|
+Chaos theory|time|twister|5|chaos, butterfly effect
+Eclipse|void|hole|5|
+Moon|star|meteor|7|
+
+# Anime moves: these have their own description in the last column, so Wikipedia is not asked
+Kamehameha|light|energy|8|energy wave, turtle wave, kamehame|Two cupped hands gather glowing energy at the hip, then push it forward as one enormous blue-white beam that swallows everything in front of it.
+Ki blast|light|energy|3|energy blast|A quick ball of life energy pushed out of an open palm, bright, hot and easy to throw again and again.
+Final Flash|star|energy|9||Both arms spread wide, energy piles up on each side, and the hands clap together into a blinding golden beam.
+Galick Gun|mind|energy|6||A purple beam fired from hands held side by side, loud, proud and thrown with a sneer.
+Hadouken|water|energy|4|hadoken, wave fist|A surging ball of blue force pushed from two open palms after a quarter circle of the hands.
+Hollow Purple|void|energy|10|imaginary mass|Attraction and repulsion are pressed into one another until they become a purple mass that erases whatever it touches.
+Cero|beast|energy|6||A crimson flare gathers at a fingertip and bursts out as a roaring column of spirit pressure.
+Hyper Beam|star|energy|8||Raw power fired as one wild beam, so strong that the caster has to stand still and breathe afterwards.
+Zoltraak|void|energy|5|killing magic|A thin, straight and merciless ray of magic made to pass through armour and barriers.
+Rasengan|wind|spiral|5|spiral orb, spiraling sphere|A ball of spinning energy held in one palm, turning in every direction at once and grinding into whatever it is pressed against.
+Rasenshuriken|wind|spiral|8|wind shuriken|A shrieking sphere with four spinning blades of wind around it, cutting finer than the eye can follow.
+Chidori|bolt|spiral|6|raikiri, lightning blade, thousand birds|Lightning gathered in one hand that chirps like a thousand birds while the user runs straight through the target.
+Spirit Bomb|star|spirit|10|genki dama|Every living thing lends a little energy, and it gathers in the sky into a sun-sized sphere that slowly falls.
+Death Ball|void|spirit|9||A dark sphere balanced on one finger that grows until it can swallow a planet.
+Getsuga Tensho|void|slash|7|moon fang, crescent slash|A crescent of condensed spirit energy that leaves the edge of a sword and keeps cutting through the sky.
+Bankai|void|slash|8|tensa zangetsu|The final release of a soul sword: the air grows heavy, the blade turns black and every cut arrives before its sound.
+Destructo Disc|light|slash|5|kienzan|A flat, humming disc of energy with an edge that slices through nearly anything.
+Water Breathing|water|slash|5|water surface slash|A flowing sword style in which each cut trails a painted wave and moves like a river around stone.
+Thunder Breathing|bolt|slash|6|thunderclap and flash|A crouch, one breath, a clap of thunder, and the sword has already passed through.
+Flame Breathing|fire|slash|6||A sword style of wide burning arcs that rises like a tiger made of fire.
+Sun Breathing|fire|slash|8|hinokami kagura, dance of the fire god|The oldest breathing style, an unbroken dance of circular cuts that burn like the edge of the sun.
+Dismantle|metal|slash|7|cleave|Invisible cuts spread out from a single gesture and divide everything into clean pieces.
+Moon Tiara|light|slash|4||A golden tiara thrown like a disc, shining with moonlight and turning evil to dust.
+Gatling Punch|beast|rush|5|gum gatling, ora ora, muda muda|Fists thrown so quickly that they look like hundreds, landing as one long roar.
+Star Platinum|mind|rush|7|ora ora ora|A guardian spirit with perfect aim that answers with a storm of punches faster than sight.
+Serious Punch|earth|rush|10|one punch, saitama punch, siatama punch, one punch man, serious series|One ordinary punch, thrown seriously for once, that splits the clouds from horizon to horizon.
+Detroit Smash|wind|rush|7|smash, plus ultra, united states of smash|A full-power swing whose air pressure alone changes the weather.
+Black Flash|void|rush|6||A blow and its cursed energy land within the same instant, and space itself sparks black and red.
+Shoryuken|fire|rush|4|rising dragon fist, dragon punch|A leaping uppercut that climbs like a dragon with a trail of flame.
+Hundred Crack Fist|bolt|rush|6|hokuto, kenshiro|A hundred precise strikes on hidden points, felt only a moment after they are over.
+Shadow Clones|mind|clones|4|clone, shadow clone jutsu, kage bunshin|Solid copies of the caster appear in puffs of smoke, and nobody can tell which one is real.
+Domain Expansion|void|domain|9|unlimited void, infinite void|The caster's inner world opens like a sphere around the enemy, and inside it every attack is certain to land.
+Malevolent Shrine|fire|domain|10||A shrine of bones and flame rises without walls, and everything around it is cut again and again.
+Limitless|void|domain|8|infinity barrier, infinity technique|The space in front of the caster becomes endless, so whatever approaches grows slower and never arrives.
+Reality Marble|metal|domain|8|unlimited blade works, gate of babylon|A private world laid over the real one, a red desert under turning gears where every sword ever seen stands ready.
+Magic Circle|mind|seal|4|summoning circle, spell circle|Rings, stars and old letters drawn in light, turning as they pull power from another place.
+Explosion Magic|fire|seal|9||Circle upon circle stacks into the sky over the target, a long chant ends, and one gigantic explosion answers.
+Alchemy|earth|seal|5|transmutation circle, equivalent exchange|A circle that takes matter apart and builds it again as something else of the same worth.
+Barrier Field|light|seal|6|at field, absolute terror field|A wall of glowing polygons raised by the will to keep every other heart outside.
+Forbidden Seal|time|seal|7|sealing jutsu|Written charms spread over the ground and close around the target, locking its power away.
+Super Saiyan|light|aura|7|power up, golden form, ssj, super saiyajin|Anger breaks a limit, hair turns to gold, and a roaring aura lifts stones from the ground.
+Ultra Instinct|star|aura|9||The body moves before thought does, wrapped in a calm silver flame.
+Haki|void|aura|6|conquerors haki|Pure willpower released as pressure, enough to make weaker hearts fall over.
+Cursed Energy|void|aura|5||Fear and regret burned as fuel, clinging to the body like a dark blue flame.
+Armoured Spirit|mind|aura|8|susanoo, susano|A giant ribbed warrior of burning chakra forms around its user and takes the blows meant for them.
+Amaterasu|fire|flame|7|black flames|Black fire that appears wherever the caster looks and does not go out until nothing is left.
+Sharingan|mind|eye|5|copy eye, copy ability, copy power, power mimic|A red eye with turning marks that reads each movement and hands it back as an illusion.
+Geass|mind|eye|6||A sigil in one eye that turns a spoken order into something nobody can refuse.
+The World|time|clock|8|za warudo, time stop, stop time, freeze time|Time stops for everyone but the caster, and knives wait politely in the air.
+Thunderbolt|bolt|bolt|5|thundershock, pikachu|A small cheerful creature squeezes its cheeks and lets go of ten thousand volts.
+Nine-Tailed Fox|fire|jaws|9|kurama, kyuubi|A fox as large as a mountain, with nine tails that raise storms and a grudge to match.
+Planetary Devastation|earth|meteor|9|tengai shinsei, chibaku tensei|The ground is torn up and pressed into falling moons that blot out the sky.
+The Rumbling|earth|quake|10|rumbling, colossal titan|Endless giants walk shoulder to shoulder, and the land shakes flat beneath them.
+Giant Mecha|metal|shield|7|gundam, giant robot, mech|A machine as tall as a tower with a pilot in its chest, a shield on its arm and engines on its back.
+Afterimage|wind|clones|4|dodge, evade, sidestep, teleport, teleportation, instant transmission, flash step, jump away|A step so quick that the eye keeps seeing the body where it no longer stands, and the blow lands on nothing.
+Perfect Parry|metal|slash|3|parry, counter, counterattack, block with a sword|One blade meets another at the only right moment and sends its strength past the shoulder.
+Almighty Push|void|rings|8|shinra tensei, pain technique|An open palm and a word of command, and everything around the caster is thrown outward and crushed flat.
+Eight Gates|fire|rush|9|night guy, might guy, eight inner gates|The body burns its own life for speed, steams red, and kicks with the shape of a dragon.
+Gear Fifth|light|rush|9|gear 5, gear five, sun god nika, joy boy|White hair, drums in the chest and a fist as large as an island, swung by somebody who cannot stop laughing.
+Red Hawk|fire|rush|6|fire fist, gomu gomu no red hawk|An arm stretched far behind snaps back burning and leaves an explosion on the other side of its target.
+Kaioken|beast|aura|6|kaio ken|Heart, muscle and spirit are multiplied for a moment inside a violent red aura.
+Tsukuyomi|mind|eye|8|infinite tsukuyomi, moon reading|A red moon opens like an eye, and a whole lifetime of dream passes in one blink.
+Three Sword Style|metal|slash|6|onigiri, santoryu|Two swords in the hands and one between the teeth, crossing in a single rush.
+
+# Tools of fictional heroes and villains, also with their own description
+Death Note|void|word|8|death book, notebook of death|A black notebook with one rule: the human whose name is written in it dies forty seconds later, of the heart.
+Deduction|mind|eye|5|detective, solve the case, investigation, deduce|Photos, red thread and a sweet tooth: piece by piece the truth closes in until there is nowhere left to hide.
+Heat Vision|fire|beam|7|laser eyes, eye beams|Two thin red rays leave the eyes and melt steel in the time it takes to look at it.
+Lightsaber|beast|blades|6|light saber, laser sword|A humming blade of pure plasma that cuts nearly everything and throws bolts back where they came from.
+Batarang|metal|blades|4|bat gadget|Folding throwing blades shaped like a bat, thrown from the dark to come back from a side nobody watches.
+Infinity Gauntlet|time|hole|10|infinity stones, snap, the snap|Six stones in one golden glove, and with a snap of the fingers half of everything turns to dust.
+Spin Dash|water|rush|5|spindash|Rolled into a blue ball, revving on the spot, then gone faster than its own sound.
+Mjolnir|bolt|bolt|8|thor hammer, hammer of thor|A hammer that only the worthy can lift, always followed by lightning and always coming back to the hand.
+Hulk Smash|life|rush|8||The angrier the fist gets the stronger it gets, and it starts out angry enough to break the ground.
+Disarming Charm|fire|bolt|5|expelliarmus, stupefy, wand spell, avada kedavra|A flick of the wand and a jet of red light that throws whatever the target was holding, and often the target.
+Repulsor Ray|light|energy|6|repulsor, unibeam|White rings of force fired from the palms of a flying suit, one after another and never out of ammunition.
+
+# Weapons and powers of gods, with their own description
+Divine Thunderbolt|bolt|bolt|9|master bolt, zeus bolt, vajra, thunderbolt of zeus|A weapon made of lightning itself, forged for the king of the sky and thrown only once per enemy.
+Trident|water|blades|7|trishula, trishul, poseidon trident|Three points that split the sea, shake the land and pin whatever stands between them.
+Third Eye|fire|beam|9|opening of the third eye, eye of shiva|An eye that stays closed for the good of the world, because its single glance turns what it sees to ash.
+Sudarshana Chakra|light|slash|8|sudarshan chakra, vishnu chakra, divine discus|A golden wheel of a hundred and eight edges that spins on one finger, finds its target and returns.
+Weighing of the Heart|void|eye|7|scales of judgement, judgement of anubis, judgment, judgement|A heart on one side of the scale and a feather on the other, and no lie has ever made the heart lighter.
+Gungnir|metal|blades|8|odin spear, spear of odin|A spear covered in runes that has never missed, whoever throws it and wherever the enemy runs.
+Monkey King Staff|metal|rush|7|ruyi jingu bang, golden cudgel, magic staff|An iron pillar of the sea that shrinks to a needle behind the ear and grows until it touches the sky.
+Shadow Army|void|swarm|8|arise, army of shadows, shadow soldiers|One word is spoken and the fallen stand up again as soldiers of black smoke with burning eyes.
+
+# Powers from games and shows, with their own description
+Life Drain|life|energy|6|drain life, lifesteal, life steal, energy drain, absorb life, hp drain, drain, siphon life|Red threads of life are pulled out of the enemy and flow back into the caster, who feels better already.
+Absolute Cut|void|slash|9|absolute slash, cut everything, world cutting slash, dimension slash, dimensional slash, space cut, reality cut, void slash|The blade does not cut the enemy but the space they stand in, so nothing that stands in that space can stop it.
+Soul Steal|mind|smoke|8|steal soul, soul drain, soul rip, rip soul, soul extraction, soul eater, soul reap|A cold hand reaches through the chest without a scratch and comes back holding a small shining soul.
+Curse|void|seal|5|hex, jinx, black magic, curse mark, voodoo|Black writing crawls over the skin of the target, and from then on everything goes wrong.
+Disintegration|star|beam|9|disintegrate, erase, hakai, atomize, vaporize, delete, erase from existence|A calm grey light, and piece by piece the target stops being there.
+Thousand Cuts|metal|slash|6|death by a thousand cuts, flurry, sword dance, blade dance|So many cuts in one breath that they are only seen after the sword is back in its sheath.
+Sword Rain|metal|blades|7|rain of swords, thousand swords, blade storm, raining swords|The clouds part and swords fall by the hundred, points first.
+Binding Chains|metal|cage|4|chain bind, paralysis, paralyze, bind, binding spell, soul chains|Glowing chains shoot from the ground, wrap around arms and legs and pull tight.
+Blood Magic|life|tentacles|6|blood manipulation, blood control, blood bending, bloodbending, blood spikes|Blood rises like a living thing and hardens into spears and whips.
+Reality Warp|mind|domain|9|warp reality, reality bending, bend reality, rewrite reality, alter reality|Up is sideways, the floor is a chessboard and the sky folds like paper, because the caster said so.
+Time Rewind|time|clock|7|rewind, rewind time, turn back time, reverse time, time reversal, undo|The hands of the clock run backwards and what just happened has not happened yet.
+Nullification|void|rings|5|nullify, power cancel, cancel magic, negate, negation, anti magic, antimagic, dispel|A silent grey wave passes, and every magic it touches is only air again.
+Holy Smite|light|beam|8|smite, divine judgement, divine punishment, holy light, holy beam, heavens strike|The clouds open and a pillar of white light comes down on whoever deserves it.
+Berserk Rage|beast|aura|6|berserk, berserker, rage mode, bloodlust, rampage|Pain turns into strength, thought turns into red, and nothing is held back any more.
