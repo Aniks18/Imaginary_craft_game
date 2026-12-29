@@ -99,7 +99,8 @@ input::placeholder { color: var(--dim); opacity: 1; }
 .panel:has(.aside) { background: var(--night); }
 .aside { position: absolute; inset: 0; display: grid; place-items: center; padding: 0 16px; text-align: center; color: var(--dim); }
 .choices .left { width: 100%; text-align: center; color: var(--dim); }
-.stop { right: calc(20px + 44px * var(--ui)); }
+.stop, .shaking { margin-right: calc(6px + 44px * var(--ui)); }
+.stop + .shaking { margin-right: calc(12px + 88px * var(--ui)); }
 .sheet { zoom: var(--ui); width: min(440px, 92vw); max-width: none; max-height: 96%; overflow: auto; padding: 22px 20px; border: 0; background: var(--slab); color: var(--ink); text-align: center; }
 .sheet::backdrop { background: rgb(4 2 16 / .78); }
 .sheet h2 { margin: 0; font: 400 clamp(24px, 7vw, 38px)/1.1 var(--display); color: var(--sun); }
@@ -175,7 +176,6 @@ input::placeholder { color: var(--dim); opacity: 1; }
   h1:not(.hidden) { font-size: min(3.3cqw, 40px); }
   .menu .sound { top: calc(4.4cqw + 8px); right: calc(clamp(164px, 29cqw, 330px) + 6px); }
   main:not(.menu) .sound { top: 12px; right: calc(var(--heart) * 1.24 + 26px); }
-  main:not(.menu) .stop { right: calc(var(--heart) * 1.24 + 74px); }
   .panel { height: 106px; padding-block: 4px 8px; }
   .ideas { height: 44px; }
   .line input { height: 46px; }
@@ -185,7 +185,7 @@ input::placeholder { color: var(--dim); opacity: 1; }
 /* hardly any height left, because a keyboard is open */
 @container (max-height: 300px) and (min-width: 480px) {
   h1:not(.hidden) { display: none; }
-  .menu .sound { top: 6px; }
+  .menu .sound { display: none; }
   .panel { height: 58px; }
   main:not(.menu) .sound { top: 6px; width: 36px; height: 36px; }
   .panel form { display: flex; align-items: center; gap: 12px; }

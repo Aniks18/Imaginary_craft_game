@@ -3,6 +3,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { TYPE } from '../game/draw.ts';
 import { LOOKS } from '../game/fighters.ts';
+import { BUZZ, buzz, canBuzz } from '../game/buzz.ts';
 import { Sound } from '../game/sounds.ts';
 import { type Demo, Stage } from '../game/stage.ts';
 import { WORLD_COUNT } from '../game/worlds.ts';
@@ -19,6 +20,7 @@ type Caption = Parameters<Stage['onCaption']>[0];
 
 const SAVED = 'imaginary-craft';
 const MUTED = 'imaginary-craft-muted';
+const STILL = 'imaginary-craft-still';
 /** Seconds each player may stop an online match in total, so nobody can keep the other one waiting for ever. */
 const PAUSES = 60;
 
@@ -86,6 +88,22 @@ export default function Game({ world }: { world: World }) {
     try { localStorage.setItem(MUTED, muted ? '0' : '1'); } catch { /* private window */ }
   };
 
+  /* vibration; null where the device cannot do it */
+  const [shaking, setShaking] = useState<boolean | null>(null);
+  const shakes = useRef(false);
+  useEffect(() => {
+    if (!canBuzz()) return;
+    let on = true;
+    try { on = localStorage.getItem(STILL) !== '1'; } catch { /* starts with vibration on */ }
+    setShaking(on);
+  }, []);
+  useEffect(() => { shakes.current = !!shaking; }, [shaking]);
+  const toggleShaking = () => {
+    setShaking(!shaking);
+    buzz(shaking ? [0] : BUZZ.on);
+    try { localStorage.setItem(STILL, shaking ? '1' : '0'); } catch { /* private window */ }
+  };
+
   /* iPhones lay their keyboard over the page; the game moves into the part that is still visible */
   useEffect(() => {
     const seen = window.visualViewport;
@@ -142,6 +160,7 @@ export default function Game({ world }: { world: World }) {
         stage.current = new Stage(canvas.current, font, () => covered(panel.current), library.map((c) => c.name).join('. ') + '. ', sound);
         stage.current.onFilmEnd = () => setMatch(advance);
         stage.current.onCaption = setCaption;
+        stage.current.onBuzz = (pattern) => { if (shakes.current) buzz(pattern); };
         setMatch((m) => ({ ...m }));
       } catch (e) {
         setError(e instanceof Error ? e.message : String(e));
@@ -158,6 +177,7 @@ export default function Game({ world }: { world: World }) {
   useEffect(() => {
     if (stage.current) stage.current.paused = paused;
     sound.paused = paused;
+    if (paused && shakes.current) buzz([0]);
   }, [paused, match, sound]);
 
   /* the loadout is remembered on this device */
@@ -268,6 +288,7 @@ export default function Game({ world }: { world: World }) {
   };
   const quit = () => {
     hangUp();
+    if (shakes.current) buzz([0]);
     setNews(null);
     setGone(false);
     setDuel(null);
@@ -415,6 +436,14 @@ export default function Game({ world }: { world: World }) {
       {playing && (
         <button className="sound stop" aria-label="Pause" title="Pause (Esc)" onClick={() => hold(true)}>
           <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true"><path d="M5.500 4h4.500v16H5.500zM14 4h4.500v16H14z" /></svg>
+        </button>
+      )}
+      {shaking !== null && (
+        <button className="sound shaking" aria-pressed={shaking} aria-label="Vibration" title={shaking ? 'Vibration on' : 'Vibration off'} onClick={toggleShaking}>
+          <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+            <path d="M8 4h8v16H8zM11 17h2" />
+            {shaking ? <path d="M4.500 8v8M1.500 10v4M19.500 8v8M22.500 10v4" /> : <path d="M3 3l18 18" />}
+          </svg>
         </button>
       )}
       {error && <p className="error" role="alert">{error}</p>}

@@ -22,6 +22,10 @@ npm run build      # the finished site
 
 Import the repository on [Vercel](https://vercel.com/new). It recognises Next.js by itself; no settings and no environment variables are needed. The whole game is built into static pages.
 
+## Vibration
+
+Phones vibrate when attacks launch, collide and land; the button next to the sound button turns it off. It only appears where it can work: Android browsers have it, iPhone browsers do not offer vibration to websites.
+
 ## Online play
 
 Two browsers connect directly to each other over WebRTC. The free public [PeerJS](https://peerjs.com) service only introduces them: quick match uses a shared waiting seat, a friend's game a five-letter code. Only the typed words are sent; both browsers work out the same result from them. Players with different versions of the library never meet, so nobody has to worry about an old open tab.

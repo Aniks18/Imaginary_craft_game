@@ -3,6 +3,7 @@ import { RULES } from '../lib/rules.ts';
 import type { Concept, Side, Spell } from '../lib/types.ts';
 import { drawFury, SIGNATURE } from './anime.ts';
 import { drawAttack } from './attacks.ts';
+import { BUZZ, knock, type Pattern, rumble } from './buzz.ts';
 import { drawBurst, drawContact, drawCracks, drawDust, drawLock, drawRelease, drawSkid, drawStruggle, drawWindUp, flungBy, planOf, storyTime } from './clash.ts';
 import { drawDescent, drawGlory, drawJudgement } from './divine.ts';
 import type { Env } from './flight.ts';
@@ -50,6 +51,7 @@ export class Stage {
   timeLeft = 1;
   onFilmEnd: () => void = () => {};
   onCaption: (c: Caption) => void = () => {};
+  onBuzz: (pattern: Pattern) => void = () => {};
   private mosaic: Mosaic;
   private view: View | null = null;
   private since = 0;
@@ -229,7 +231,7 @@ export class Stage {
     } else if (v.phase === 'cast' && time < 0) {
       const p = 1 + time / OPENING;
       this.once('heaven', () => { sound.scene('heaven'); sound.prepare(attack!); });
-      if (p > 0.28) this.once('down', () => sound.scene('land', 0.7));
+      if (p > 0.28) this.once('down', () => { sound.scene('land', 0.7); this.onBuzz(BUZZ.god); });
       glory[A] = ease((p - 0.3) / 0.5);
       const z = lerp(1.02, max(1.05, close * 0.74), ease((p - 0.1) / 0.9));
       cam = [ax + dir * 30 * p, min(lerp(-560, -190, ease(p / 0.5)), 300 - (tall * 0.5) / z), z];
@@ -285,7 +287,7 @@ export class Stage {
         shake = 0.12 * p;
       } else if (time < touch) {
         const flight = (time - go) / (touch - go), p = ease(flight);
-        this.once('strike', () => sound.move('strike', attack!, { len: 1.15, level: 0.95, from: ear, to: far }));
+        this.once('strike', () => { sound.move('strike', attack!, { len: 1.15, level: 0.95, from: ear, to: far }); this.onBuzz(BUZZ.launch); });
         spell.strike = 0.96 * flight ** 1.5;
         slide[A] = dir * 44 * (easeOut(flight * 4) - 0.6 * ease(flight));
         pose[D] = { guard: guarded ? 1 : 0 };
@@ -295,7 +297,7 @@ export class Stage {
       } else if (blow < 0) {
         /* neither gives way yet: the guard slides, trembles and cracks as far as it is losing */
         const p = (time - touch) / (broke - touch), lose = 1 - blocked / 100;
-        this.once('touch', () => { sound.scene(meet ? 'collide' : 'touch'); if (broke - touch > 0.3) sound.scene('grind', 0.6 + power * 0.4); });
+        this.once('touch', () => { sound.scene(meet ? 'collide' : 'touch'); if (broke - touch > 0.3) sound.scene('grind', 0.6 + power * 0.4); this.onBuzz(rumble(blocked)); });
         grind = max(0.001, p);
         spell.strike = 0.96 + sin(time * 50) * 0.008;
         pose[A] = { cast: 1 };
@@ -309,6 +311,7 @@ export class Stage {
       } else {
         this.once('hit', () => {
           this.hitAt = this.now;
+          this.onBuzz(knock(damage));
           sound.move('hit', attack!, { len: 1.4, level: guarded ? 1.05 - blocked / 200 : 1.1, from: far * 0.6 });
           if (guarded) { sound.react(v.verdict!.reaction, { level: 0.4 + blocked / 160, from: far * 0.6 }); sound.scene(plan!.result === 'held' ? 'held' : 'broken', plan!.result === 'dented' ? 0.6 : 0.9); }
         });
@@ -320,7 +323,7 @@ export class Stage {
         slide[D] = guarded ? dir * (1 - blocked / 100) * 58 * (1 - ease((blow - 1.7) / 0.6)) : 0;
         const fallen = v.hp[D] <= 0, room = fallen ? lying : max(24, wide * 0.5 - gap - 70);
         fling[D] = flungBy(plan!, blow, hard, room, fallen);
-        if (fling[D].land > 0) this.once('land', () => sound.scene('land', 0.5 + hard * 0.5));
+        if (fling[D].land > 0) this.once('land', () => { sound.scene('land', 0.5 + hard * 0.5); this.onBuzz(BUZZ.fall); });
         if (fallen) this.fell = fling[D].x;
         const again = blow - 0.45; /* the moment a returned blow reaches its caster */
         slide[A] = -dir * ((back ? min(room, 30 + back * 4) * easeOut(again / 0.4) : guarded && blocked >= 65 ? 30 * easeOut((blow - 0.2) / 0.5) : 0) * (1 - ease((blow - 1.6) / 0.6)));
@@ -330,7 +333,7 @@ export class Stage {
         const rest = 1 - ease((blow - 1.5) / 0.7);
         pose[D] = { guard: guarded && plan!.result !== 'broken' ? 1 - ease((blow - 1.4) / 0.6) : 0, hurt: max(unit(damage / 26), plan!.thrown ? 1 : 0) * rest, down: fling[D].down };
         pose[A] = { cast: 1 - ease((blow - 1) / 0.6), hurt: back ? unit(again * 9) * unit(back / 12) * rest : 0 };
-        if (back && again > 0) this.once('returned', () => sound.scene('hurt', 0.6));
+        if (back && again > 0) this.once('returned', () => { sound.scene('hurt', 0.6); this.onBuzz(BUZZ.returned); });
         /* the picture jumps back from the blow, looks at who was hit, and returns */
         const look = easeOut(blow / 0.5), out = ease((blow - 1.2) / 0.9), eye = back ? lerp(dx - dir * 60, ax * 0.3, ease((blow - 0.25) / 0.4)) : (meet ? lerp(seam * 0.5, damage >= 12 ? dx - dir * 40 : seam * 0.5, ease((blow - 0.15) / 0.5)) : dx - dir * lerp(105, 40, look)) + dir * (fling[D].x * 0.5 + fling[D].down * max(0, fling[D].x * 0.5 + 270 - wide * 0.35));
         cam = [lerp(eye, home[0], out), lerp(lerp(-150, -170, look), home[1], out), lerp(lerp(meet ? 1.55 : 1.98, meet ? 1.25 : 1.42, look), home[2], out)];
