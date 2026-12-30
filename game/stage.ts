@@ -7,7 +7,7 @@ import { BUZZ, knock, type Pattern, rumble } from './buzz.ts';
 import { drawBurst, drawContact, drawCracks, drawDust, drawLock, drawRelease, drawSkid, drawStruggle, drawWindUp, flungBy, planOf, storyTime } from './clash.ts';
 import { drawDescent, drawGlory, drawJudgement } from './divine.ts';
 import type { Env } from './flight.ts';
-import { alpha, at, type Ctx, cos, ease, easeOut, floor, glow, lerp, line, max, min, oval, PALETTE, type Palette, PI, poly, pop, ring, rnd, sin, TAU, unit } from './draw.ts';
+import { alpha, at, type Ctx, cos, ease, easeOut, floor, glow, lerp, line, max, min, oval, PALETTE, type Palette, PI, poly, pop, ring, rnd, sin, TAU, TYPE, unit } from './draw.ts';
 import { drawFighter, eyesOf, formOf, type Look, lookOf, LOOKS, type Pose } from './fighters.ts';
 import { drawGuard, drawImpact } from './guards.ts';
 import { burst } from './flight.ts';
@@ -44,7 +44,7 @@ const named = (s: Spell) => {
 const shapeOf = (c: Concept) => c.effect + (c.base ?? c.name) + (c.hero?.name ?? '');
 
 /** The same sum as --heart in app/globals.css. */
-const heartSize = (W: number, H: number) => min(max(104, H * 0.096), W * 0.23, H * 0.2);
+const heartSize = (W: number, H: number) => min(max(104, H * 0.096), W * 0.19, H * 0.2);
 
 export class Stage {
   /** Share of the turn's time that is left, set by the clock in the page. */
@@ -524,8 +524,12 @@ export class Stage {
       art.fillRect(0, 0, art.canvas.width, art.canvas.height);
     } else if (flash) { g.fillStyle = alpha('#fff4e0', 0.6 * flash); g.fillRect(0, 0, W, H); }
     if (!menu) {
-      const s = heartSize(W, H);
-      for (const k of [0, 1] as const) heart(g, k ? W - s * 0.62 - 10 : s * 0.62 + 10, s * 0.52 + 12, s, lerp(v.before[k], v.hp[k], drain) / RULES.health, t, drain > 0 && drain < 1 && v.before[k] > v.hp[k]);
+      const s = heartSize(W, H), beside = s * 0.92 + 11, room = W / 2 - s * 0.65 - 7 - beside; // between heart and stopwatch
+      for (const k of [0, 1] as const) {
+        const level = lerp(v.before[k], v.hp[k], drain) / RULES.health, hurt = drain > 0 && drain < 1 && v.before[k] > v.hp[k], from = (x: number) => (k ? W - x : x);
+        heart(g, from(s * 0.47 + 7), s * 0.52 + 12, s, level, t, hurt);
+        percent(g, from(beside), s * 0.52 + 12, min(s * 0.25, room / 3.7), level, k, hurt);
+      }
       if (who !== null) stopwatch(g, W / 2, s * 0.62 + 22, s * 0.56, this.timeLeft, t, who === A ? RULES.attackSeconds : RULES.defendSeconds);
     }
     /* colours come apart around the point of contact */
@@ -608,6 +612,20 @@ function heart(g: Ctx, x: number, y: number, s: number, level: number, t: number
     g.lineWidth = 0.1;
     g.stroke();
   });
+}
+
+/** Health as a number beside the heart; it only says 0% when the heart is empty. */
+function percent(g: Ctx, x: number, y: number, size: number, level: number, side: Side, hurt: boolean) {
+  g.font = `${size}px ${TYPE.display}`;
+  g.textAlign = side ? 'right' : 'left';
+  g.textBaseline = 'middle';
+  g.lineJoin = 'round';
+  g.lineWidth = size * 0.3;
+  g.strokeStyle = NIGHT;
+  const text = `${Math.ceil(level * 100)}%`;
+  g.strokeText(text, x, y);
+  g.fillStyle = hurt || level <= 0.25 ? '#ff6a7c' : '#fff3df';
+  g.fillText(text, x, y);
 }
 
 function stopwatch(g: Ctx, x: number, y: number, r: number, left: number, t: number, seconds: number) {
