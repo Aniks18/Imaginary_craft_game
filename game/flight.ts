@@ -16,6 +16,12 @@ export type Env = {
   pal: Palette;
   name: string;
   look?: Look; // the caster, for clones
+  roof?: number; // how tall a giant may be and still fit in the picture
+  /* for worlds behind the fighters */
+  behind?: boolean; // belongs to the defender
+  span?: number; // visible width, 1 on a wide screen
+  fire?: number; // how far the attack itself has come
+  blow?: number; // seconds since it landed
 };
 export type Draw = (g: Ctx, e: Env) => void;
 

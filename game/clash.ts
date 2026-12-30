@@ -23,7 +23,7 @@ export function planOf(v: Verdict, attack: Concept, defense: Concept | null, bol
   const ready = defense ? 1.1 : 0, go = ready + 0.42, touch = go + 0.78, burst = touch + hold;
   const thrown = (result === 'open' || result === 'broken') && v.damage >= 18;
   return {
-    meet, ready, go, touch, burst, result, thrown, end: burst + (thrown ? 2.7 : 2.4),
+    meet, ready, go, touch, burst, result, thrown, end: burst + (/Third Eye/.test(attack.base || attack.name) ? 3.4 : thrown ? 2.7 : 2.4), // the end of a universe takes a moment longer
     /* the last step before contact, a breath at contact, and the moment something breaks */
     slow: [[touch - 0.09, 0.3, 0.3], ...(hold ? [[touch + 0.01, 0.07, 0.04] as [number, number, number]] : []), [burst + 0.02, bold ? 0.17 : 0.1, 0.02], [burst + 0.03, 0.4, 0.3]],
   };

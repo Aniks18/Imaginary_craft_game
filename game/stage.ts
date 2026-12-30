@@ -8,10 +8,12 @@ import { drawBurst, drawContact, drawCracks, drawDust, drawLock, drawRelease, dr
 import { drawDescent, drawGlory, drawJudgement } from './divine.ts';
 import type { Env } from './flight.ts';
 import { alpha, at, type Ctx, cos, ease, easeOut, floor, glow, lerp, line, max, min, oval, PALETTE, type Palette, PI, poly, pop, ring, rnd, sin, TAU, TYPE, unit } from './draw.ts';
-import { drawFighter, eyesOf, formOf, type Look, lookOf, LOOKS, type Pose } from './fighters.ts';
+import { statureOf } from './bodies.ts';
+import { drawFighter, eyesOf, formOf, heightOf, type Look, lookOf, LOOKS, type Pose, TALL } from './fighters.ts';
 import { drawGuard, drawImpact } from './guards.ts';
 import { burst } from './flight.ts';
 import { Mosaic } from './mosaic.ts';
+import { drawSeam, drawShatter, endsWorlds, seamEdge, settle, worldOf } from './realms.ts';
 import { tintOf } from './skins.ts';
 import type { Sound } from './sounds.ts';
 import { drawAir, drawLayer, drawSky, WORLD_COUNT } from './worlds.ts';
@@ -191,6 +193,15 @@ export class Stage {
     const side = (s: number) => (s ? 'left' : 'right') as 'left' | 'right';
 
     const live = v.phase === 'attack' || menu ? attack : v.phase === 'defend' ? defense : null;
+    /* giants: how many times a player's size, as far as the screen allows, and how high each side reaches */
+    const roof = tall * ground - 30;
+    const sizeOf = (c: Concept) => (0.6 + c.cost * 0.055) * near;
+    const growth = (c: Concept | null) => { if (!c?.hero || menu) return 1; const h = heightOf(lookOf(c.hero.name, c.hero.look)) * SCALE * 1.06; return max(1, min(TALL[c.hero.name] ?? 1, roof / h, wide / h)); };
+    const [kA, kD] = [growth(attack), growth(defense)];
+    const reach = (c: Concept | null, k: number) => (!c || menu ? 0 : max(k > 1 ? heightOf(lookOf(c.hero!.name, c.hero!.look)) * SCALE * 1.06 * k : 0, min(roof, statureOf(moveOf(c)) * sizeOf(c))));
+    const [highA, highD] = [reach(attack, kA), reach(defense, kD)];
+    /* pulls the camera back until something this high fits, with the ground still in view */
+    const fitting = (c: Camera, high: number): Camera => { if (high < 330) return c; const z = min(c[2], (0.84 * tall) / high); return [c[0], lerp(c[1], (-0.36 * tall) / z, unit((c[2] - z) / 0.25)), z]; };
     const { sound } = this;
     const [ear, far] = [-dir * 0.55, dir * 0.55]; // attacker and defender, left and right
     const shape = live && shapeOf(live) + A + (menu && v.demo?.loud ? '!' : '');
@@ -244,6 +255,8 @@ export class Stage {
       spell.grow = shot ? lerp(0.3, 1, pop((time - 1) / 0.9)) : 0;
       pose[A] = { cast: ease(time / 0.45) };
       cam = shot ? [lerp(ax, ax * 0.3, easeOut((time - 1) / 0.35)), lerp(-150, -260, easeOut((time - 1) / 0.35)), lerp(close, 1.18, ease((time - 1) / 1.2))] : [ax + dir * 40, -145, lerp(close * 0.86, close, ease(time))];
+      /* a giant is shown from the feet up */
+      if (highA > 330) { const whole = fitting([ax * 0.75, cam[1], cam[2]], highA), p = shot ? 1 : ease(time / 0.85); cam = [lerp(cam[0], whole[0], p), lerp(-90, whole[1], p), lerp(close * 0.9, whole[2], p)]; }
       caption = { ...named(v.attack!), place: side(A) };
     } else if (v.phase === 'defend') {
       /* the attack hangs in the sky and creeps closer as the time runs out */
@@ -364,6 +377,12 @@ export class Stage {
       if (attack) pose[A] = { cast: this.forming.grow * 0.7 };
     }
 
+    if (plan) cam = fitting(cam, time < plan.ready ? highD : time < plan.go ? highA : max(highD, statureOf(moveOf(attack!)) ? highA : 0));
+    /* when two worlds collide, both have to be in the picture */
+    if (plan && time > plan.go && defense && worldOf(defense, true) && (attack!.effect === 'domain' || worldOf(attack!, false))) { const q = ease((time - plan.go) / 0.4); cam = [lerp(cam[0], dx * 0.12, q), lerp(cam[1], -210, q), lerp(cam[2], min(cam[2], 1.12), q)]; }
+    /* the end of a world is watched from far away */
+    const cosmic = !!attack && endsWorlds(attack), after = plan ? time - plan.burst : 0;
+    if (cosmic && after > 0) { const q = ease((after - 0.12) / 0.45), wideShot: Camera = [0, home[1] - 40, 0.97]; cam = [lerp(cam[0], wideShot[0], q), lerp(cam[1], wideShot[1], q), lerp(cam[2], wideShot[2], q)]; for (const [i, at] of [0.35, 0.6, 0.85].entries()) if (after > at) this.once('planet' + i, () => sound.scene('collide', 0.5 - i * 0.1)); }
     if (v.phase === 'cast' && time >= 0) glory[A] = 1;
     if (v.phase === 'defend') { glory[A] = 0.6; glory[D] = this.forming.grow * 0.6; }
     if (v.phase === 'attack' || menu) glory[A] = this.forming.grow * 0.5;
@@ -409,15 +428,18 @@ export class Stage {
     /* a summoned character steps in front of the player and does the move */
     const step = min(112, gap * 0.34);
     const [heroA, heroD] = [attack?.hero, defense?.hero];
-    const [fromX, holdX] = [ax + (heroA ? dir * step : 0) + slide[A], dx - (heroD ? dir * step : 0) + slide[D]];
+    /* a giant does not fit in front; it towers behind the player */
+    const [hugeA, hugeD] = [kA > 1.35, kD > 1.35 || (!!defense && !!statureOf(moveOf(defense)))];
+    const near2 = min(70, gap * 0.2);
+    const [fromX, holdX] = [ax + (heroA ? dir * (hugeA ? near2 : step) : 0) + slide[A], dx - (heroD ? dir * (kD > 1.35 ? near2 : step) : 0) + slide[D]];
     const body = (s: Side, c: Concept | null) => { const own = LOOKS[v.looks[s] % LOOKS.length]; return c && !c.hero ? formOf(own, moveOf(c)) : own; };
     const looks = A ? [body(0, defense), body(1, attack)] : [body(0, attack), body(1, defense)];
     const casterLook = heroA ? formOf(lookOf(heroA.name, heroA.look), moveOf(attack!)) : looks[A];
     const guardLook = heroD ? formOf(lookOf(heroD.name, heroD.look), moveOf(defense!)) : looks[D];
     const meet = plan?.meet ? [meetX(meetAt), -150] : null;
     const env: Env | null = attack && {
-      t, ...spell, x: menu ? 0 : ax * 0.36 + (heroA ? dir * step * 0.5 : 0), y: menu ? -170 : -min(400, tall * 0.42), hx: fromX + dir * 74, hy: -165, look: casterLook, tx: meet ? meet[0] : holdX - dir * 96, ty: meet ? meet[1] : -120, dir,
-      size: (0.6 + attack.cost * 0.055) * near * (menu ? 0.62 : 1), cost: attack.cost, pal: pa!, name: moveOf(attack),
+      t, ...spell, x: menu ? 0 : hugeA ? fromX + dir * 95 * kA : ax * 0.36 + (heroA ? dir * step * 0.5 : 0), y: menu ? -170 : hugeA ? -175 * kA : -min(400, tall * 0.42), hx: fromX + dir * 74 * kA, hy: -165 * kA, look: casterLook, tx: meet ? meet[0] : holdX - dir * 96 * kD, ty: meet ? meet[1] : -120 * kD, dir,
+      size: sizeOf(attack) * (menu ? 0.62 : hugeA ? 1.25 : 1), roof: menu ? 420 : roof, cost: attack.cost, pal: pa!, name: moveOf(attack),
     };
     if (env && pa) {
       const p = ease(spell.strike);
@@ -425,35 +447,63 @@ export class Stage {
       glow(art, pa[1], lerp(env.x, env.tx, p), 10, 420, 0.4 * spell.grow * (1 - spell.hit)); /* light on the ground */
       art.globalCompositeOperation = 'source-over';
     }
+    /* worlds that replace this one, from either side; two at once share the picture until one of them gives way */
+    const lost = plan ? v.verdict!.blocked < 35 : false, won = plan ? v.verdict!.blocked >= 65 : false;
+    const [worldA, worldD] = [attack && !menu && worldOf(attack, false), defense && worldOf(defense, true)];
+    const openA = cosmic ? (v.phase === 'cast' ? ease((time - 0.5) / 1.4) : plan || v.phase === 'defend' ? 1 : 0) : spell.strike;
+    const openD = v.phase === 'defend' ? 0.34 * this.forming.grow : plan ? ease(time / 0.8) : 0;
+    const [stayA, stayD] = plan ? [settle(after, false, cosmic), settle(after, lost, cosmic)] : [1, 1];
+    const scene = { span: wide / 1600, fire: spell.strike, blow: max(0, after) };
     if (env && attack?.effect === 'domain') drawAttack(art, 'domain', env);
+    if (env && worldA && openA * stayA > 0.01) worldA(art, { ...env, ...scene, strike: openA * stayA, hit: 0 });
+    if (env && pd && worldD && defense && openD * stayD > 0.01) {
+      const own: Env = { ...scene, t, grow: min(1, openD * 4), strike: openD * stayD, hit: 0, behind: true, x: holdX, y: -190, hx: holdX - dir * 74, hy: -165, tx: env.tx, ty: env.ty, dir: -dir, size: sizeOf(defense), cost: defense.cost, pal: pd, name: moveOf(defense), look: guardLook, fire: 0, blow: 0 };
+      const shared = plan && (worldA || attack!.effect === 'domain') && spell.strike > 0.12;
+      if (shared) {
+        const x = after > 0 ? dir * lerp(0, won ? -1700 : lost ? 1700 : 0, ease(after / 0.6)) : sin(t * 14) * 12 * grind;
+        art.save(); art.beginPath(); art.moveTo(dir * 2600, 1200); for (const [u, w] of seamEdge(x, t)) art.lineTo(u, w); art.lineTo(dir * 2600, -1500); art.clip();
+        worldD(art, own); art.restore();
+        drawSeam(art, x, t, pa!, pd);
+      } else worldD(art, own);
+    }
     if (env && attack?.effect === 'aura') drawFury(g, env, fromX, env.size * (menu ? 1.5 : 1), spell.grow * (1 - spell.strike * 0.6));
     if (defense && pd && ['aura', 'spirit', 'energy'].includes(defense.effect)) drawFury(g, { t, pal: pd }, holdX, 1, guard.up * (1 - guard.hit) * (defense.effect === 'energy' ? 0.5 : 1));
     if (glory[A] && pa) drawGlory(g, fromX, glory[A], near * (menu ? 0.7 : 1), pa, t);
     if (glory[D] && pd) drawGlory(g, holdX, glory[D], near, pd, t);
     if (opening && time < 0 && pa) drawDescent(g, fromX, 1 + time / OPENING, pa, t);
-    for (const s of [0, 1] as const) {
+    const shielding = () => {
+      if (!defense || !pd) return;
+      const s = { t, ...guard, size: (0.78 + defense.cost * 0.045) * min(1, near + 0.1), cost: defense.cost, pal: pd, name: moveOf(defense), look: guardLook, blocked: v.verdict?.blocked ?? 100, roof };
+      if (kD > 1) at(g, holdX, 0, 0, kD, kD, () => drawGuard(g, defense.effect, { ...s, x: 0, face: -dir }));
+      else drawGuard(g, defense.effect, { ...s, x: holdX, face: -dir });
+    };
+    if (kD <= 1.35 && hugeD && !meet) shielding();
+    const players = () => { for (const s of [0, 1] as const) {
       const light = s === A ? pa?.[1] : pd?.[1];
       const back = s ? 1 : -1; // away from the other player
       if (fling[s].x && v.phase === 'clash' && !fling[s].lift) drawSkid(g, back * gap + slide[s], back * (gap + fling[s].x) + slide[s], time - plan!.burst);
       at(g, back * (gap + fling[s].x) + slide[s], -fling[s].lift, 0, s ? -SCALE : SCALE, SCALE, () => drawFighter(g, looks[s], t + s * 1.7, { ...pose[s], light: (pose[s].cast || pose[s].guard ? light : undefined) ?? undefined }));
-    }
-    const appear = (x: number, face: number, look: Look, p: number, posed: Pose, pal: Palette, lift = 0) => {
+    } };
+    const appear = (x: number, face: number, look: Look, p: number, posed: Pose, pal: Palette, lift = 0, k = 1) => {
       if (p <= 0.02) return;
       const q = unit(p * 1.5);
       g.globalCompositeOperation = 'lighter';
-      glow(g, pal[1], x, -130, 210, 0.7 * (1 - q) + 0.18);
-      if (q < 1) for (let k = 0; k < 3; k++) { g.fillStyle = alpha(pal[1 + k], (1 - q) * 0.7); g.fillRect(x - (64 - k * 20) * (1 - q * 0.6), -900, (128 - k * 40) * (1 - q * 0.6), 905); }
+      glow(g, pal[1], x, -130 * k, 210 * k, 0.7 * (1 - q) + 0.18);
+      if (q < 1) for (let i = 0; i < 3; i++) { const w = (64 - i * 20) * (1 - q * 0.6) * k; g.fillStyle = alpha(pal[1 + i], (1 - q) * 0.7); g.fillRect(x - w, -1200, w * 2, 1205); }
       g.globalCompositeOperation = 'source-over';
       g.save();
       g.globalAlpha = q;
-      at(g, x, -lift, 0, face * SCALE * 1.06, SCALE * 1.06, () => drawFighter(g, look, t * 1.05 + 2, { ...posed, light: pal[1] }));
+      at(g, x, -lift, 0, face * SCALE * 1.06 * k, SCALE * 1.06 * k, () => drawFighter(g, look, (t * 1.05) / k + 2, { ...posed, light: pal[1] }));
       g.restore();
     };
     /* the character stays until the blow has landed */
     /* a god is never shown beaten: no flinching and no falling, whatever happens to the player */
     const poised = (c: Concept, p: Pose): Pose => (c.divine ? { cast: p.cast, guard: p.guard } : p);
-    if (heroA && pa) appear(fromX, dir, casterLook, v.phase === 'cast' ? ease((time - 0.1 + opening * 0.55) / 0.45) : v.phase === 'clash' ? 1 - ease((time - plan!.burst - 1) / 0.5) : v.phase === 'defend' ? 1 : this.forming.grow, poised(attack!, pose[A]), pa);
-    if (heroD && pd) appear(holdX + (defense!.divine ? 0 : dir * fling[D].x * 0.85), -dir, guardLook, v.phase === 'clash' ? ease(time / 0.4) * (1 - ease((time - plan!.burst - 1) / 0.5)) : this.forming.grow, poised(defense!, pose[D]), pd, defense!.divine ? 0 : fling[D].lift * 1.1);
+    const summon = (huge: boolean) => {
+    if (heroA && pa && hugeA === huge) appear(fromX, dir, casterLook, v.phase === 'cast' ? ease((time - 0.1 + opening * 0.55) / 0.45) : v.phase === 'clash' ? 1 - ease((time - plan!.burst - 1) / 0.5) : v.phase === 'defend' ? 1 : this.forming.grow, poised(attack!, pose[A]), pa, 0, kA);
+    if (heroD && pd && kD > 1.35 === huge) appear(holdX + (defense!.divine ? 0 : dir * fling[D].x * 0.85), -dir, guardLook, v.phase === 'clash' ? ease(time / 0.4) * (1 - ease((time - plan!.burst - 1) / 0.5)) : this.forming.grow, poised(defense!, pose[D]), pd, defense!.divine ? 0 : fling[D].lift * 1.1, kD);
+    };
+    summon(true); players(); summon(false);
     if (env && attack && pa && pose[A].cast) { /* power flows from the hand into the spell */
       const [hx, hy] = [env.hx, env.hy];
       g.globalCompositeOperation = 'lighter';
@@ -469,10 +519,11 @@ export class Stage {
     if (env && attack && attack.effect !== 'domain') drawAttack(g, attack.effect, env);
     if (meet && defense && pd) {
       drawAttack(g, defense.effect, {
-        t: t + 0.7, grow: guard.up, strike: spell.strike, hit: spell.hit, x: dx * 0.42 - (heroD ? dir * step * 0.5 : 0), y: -min(300, tall * 0.32), hx: holdX - dir * 74, hy: -165, look: guardLook, tx: meet[0], ty: meet[1], dir: -dir,
-        size: (0.6 + defense.cost * 0.055) * near, cost: defense.cost, pal: pd, name: moveOf(defense),
+        t: t + 0.7, grow: guard.up, strike: spell.strike, hit: spell.hit, x: dx * 0.42 - (heroD ? dir * step * 0.5 : 0), y: -min(300, tall * 0.32), hx: holdX - dir * 74 * kD, hy: -165 * kD, look: guardLook, tx: meet[0], ty: meet[1], dir: -dir,
+        size: (0.6 + defense.cost * 0.055) * near, cost: defense.cost, pal: pd, name: moveOf(defense), roof,
       });
-    } else if (defense && pd) drawGuard(g, defense.effect, { t, ...guard, x: holdX, face: -dir, size: (0.78 + defense.cost * 0.045) * min(1, near + 0.1), cost: defense.cost, pal: pd, name: moveOf(defense), look: guardLook, blocked: v.verdict?.blocked ?? 100 });
+    } else if (!hugeD || kD > 1.35) shielding();
+    if (plan && pd && worldD && lost) drawShatter(g, holdX, -200, after, pd);
     const bold = !!attack && isBold(attack);
     const printed = flash > 0.1 && bold; // the frozen picture shows bodies only, not the glare over them
     if (env && pa && plan) {

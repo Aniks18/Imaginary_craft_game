@@ -298,6 +298,18 @@ export const ANIME_GUARDS: Record<AnimeEffect, Hold> = {
     for (let i = 0; i < 4; i++) { const born = unit(s.up * 5 - i), x = s.x + s.face * (46 + (i % 2) * 54), y = i < 2 ? 0 : -112 - hitGlow(s) * 12; if (born < 1) puff(g, x, MID + y, born); if (born > 0.4) at(g, x - s.face * hitGlow(s) * 16, y, 0, s.face * 0.74, 0.74, () => drawFighter(g, s.look!, s.t + i, { guard: 1, light: s.pal[1] })); }
   },
   domain: (g, s) => {
+    if (/Malevolent/.test(s.name)) { /* whatever comes near is cut, again and again */
+      add(g, () => {
+        glow(g, '#ff2030', front(s), MID, 230, 0.45 * s.up + hitGlow(s) * 0.5);
+        for (let i = 0; i < 13; i++) { const q = frac(s.t * 2.6 + rnd(i, 1)), n = floor(s.t * 2.6 + rnd(i, 1)), a = [0.7, -0.6, 0.12, 1.35, -0.2][i % 5] + (rnd(i, n) - 0.5) * 0.5, [x, y] = [front(s, 70 + rnd(i, n + 1) * 110), MID + (rnd(i, n + 2) - 0.5) * 250], l = 125 * s.size * s.up * easeOut(q * 3); line(g, alpha('#ff3040', 0.8 * (1 - q)), 13, x - cos(a) * l, y - sin(a) * l, x + cos(a) * l, y + sin(a) * l); line(g, alpha('#ffffff', 1 - q), 5, x - cos(a) * l, y - sin(a) * l, x + cos(a) * l, y + sin(a) * l); }
+      });
+      return;
+    }
+    if (/Marble/.test(s.name)) { /* the nearest swords leave the ground and close ranks */
+      add(g, () => glow(g, '#ff9a40', front(s), MID, 220, 0.4 * s.up + hitGlow(s) * 0.6));
+      for (let i = 0; i < 11; i++) { const up = easeOut(s.up * 1.7 - i * 0.06), k = i % 2, x = front(s, 34 + i * 13) - s.face * hitGlow(s) * 18; at(g, x, lerp(60, k ? -34 : 6, up), s.face * (k ? 0.1 : -0.12) + sin(s.t * 3 + i) * 0.03, 1, 1, () => { poly(g, '#8a9ab8', -11, 0, -11, -196, 0, -226, 11, -196, 11, 0); poly(g, '#ffffff', -4, 0, -4, -196, 0, -216, 1, -196, 1, 0); line(g, '#ffc53d', 9, -24, -40, 24, -40); line(g, '#5a1c2a', 9, 0, -38, 0, -4); }); }
+      return;
+    }
     const r = 172 * s.size * ease(s.up);
     g.fillStyle = alpha('#04010e', 0.4); g.beginPath(); g.arc(s.x, MID, r, 0, TAU); g.fill();
     add(g, () => { circle(g, s.pal, s.x, MID, r, s.t, 1); ring(g, s.pal[2], 8 + hitGlow(s) * 16, s.x, MID, r); for (let i = 0; i < 30; i++) { const a = rnd(i, 1) * TAU + s.t * 0.3, d = r * (0.55 + rnd(i, 2) * 0.42); oval(g, s.pal[3], s.x + cos(a) * d, MID + sin(a) * d, 3); } });

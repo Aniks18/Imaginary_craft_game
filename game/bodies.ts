@@ -17,7 +17,7 @@ const GIANTS: Record<string, Build> = {
 };
 /** Stands with feet on the ground at x and looks along `dir`; `walk` swings the legs, `punch` throws the near fist. */
 export function giant(g: Ctx, b: Build, x: number, h: number, dir: number, t: number, walk: number, punch: number) {
-  const s = h / 300, step = sin(t * 6) * walk, hard = b.kind === 'robot' || b.kind === 'mecha', k3 = [b.dark, b.main, b.light];
+  const s = h / (b.kind === 'mecha' ? 362 : 330), low = h > 480 ? 1 : 0, step = sin(t * 6) * walk, hard = b.kind === 'robot' || b.kind === 'mecha', k3 = [b.dark, b.main, b.light];
   if (h < 6) return;
   at(g, x, -Math.abs(step) * 6 * s, 0, dir * s, s, () => {
     const limb = (w: number, far: boolean, ...p: number[]) => { g.lineCap = hard ? 'butt' : 'round'; g.lineJoin = hard ? 'miter' : 'round'; line(g, '#0a0618', w + 9, ...p); line(g, far ? k3[0] : k3[1], w, ...p); if (!far) line(g, alpha(k3[2], 0.7), w * 0.25, ...p.map((v, i) => (i % 2 ? v - w * 0.1 : v - w * 0.22))); };
@@ -41,13 +41,17 @@ export function giant(g: Ctx, b: Build, x: number, h: number, dir: number, t: nu
       add(g, () => glow(g, b.eye, 22, -292, 30, 1)); poly(g, b.eye, 6, -300, 38, -292, 12, -284);
     }
     /* near arm */
-    const [fx, fy] = [lerp(-86 + step * 30, 190, punch), lerp(-112, -205, punch)];
-    limb(44, false, -52, -226, lerp(-92, 50, punch), lerp(-168, -236, punch), fx, fy);
+    const [fx, fy] = [lerp(-86 + step * 30, low ? 168 : 190, punch), lerp(-112, low ? -62 : -205, punch)]; // somebody that tall has to strike downward
+    limb(44, false, -52, -226, lerp(-92, low ? 74 : 50, punch), lerp(-168, low ? -196 : -236, punch), fx, fy);
     if (b.kind === 'golem') rock(g, fx, fy, 38, 0.4, '#4a3828', '#c8a878'); else { oval(g, '#0a0618', fx, fy, 34); oval(g, b.kind === 'mecha' ? '#ffffff' : b.main, fx, fy, 29); for (let i = 0; i < 3; i++) line(g, b.dark, 4, fx + 12, fy - 14 + i * 13, fx + 27, fy - 14 + i * 13); }
   });
 }
+/** How tall the largest things stand, for an average spell; a player is about 230. */
+export const STATURE = { titan: 640, mecha: 600, kaiju: 580, march: 690, golem: 430 };
+const HUGE: [RegExp, number][] = [[/Titans/, STATURE.titan], [/Giant Mecha/, STATURE.mecha], [/Godzilla/, STATURE.kaiju], [/The Rumbling/, STATURE.march], [/Golem/, STATURE.golem]];
+export const statureOf = (name: string) => HUGE.find(([test]) => test.test(name))?.[1] ?? 0;
 const walker = (b: Build, tall = 370): Draw => (g, e) => {
-  const x = lerp(e.x - e.dir * 60, e.tx - e.dir * 150 * e.size, ease(e.strike * 1.25)), h = tall * e.size * easeOut(e.grow), punch = ease(unit(e.strike * 4 - 2.7));
+  const x = lerp(e.x - e.dir * 60, e.tx - e.dir * 150 * e.size, ease(e.strike * 1.25)), h = min(e.roof ?? 900, tall * e.size) * easeOut(e.grow), punch = ease(unit(e.strike * 4 - 2.7));
   add(g, () => glow(g, b.eye, x, -h * 0.6, h * 0.8, 0.35));
   if (e.grow < 1) for (let i = 0; i < 14; i++) rock(g, x + (rnd(i, 1) - 0.5) * 220, -frac(rnd(i, 2) + e.t) * 80, 12, i + e.t);
   giant(g, b, x, h, e.dir, e.t, e.strike && e.strike < 0.8 ? 1 : 0.12, punch);
@@ -56,7 +60,7 @@ const walker = (b: Build, tall = 370): Draw => (g, e) => {
 
 /** The king of monsters: whole body, glowing spines, breath. */
 const kaiju: Draw = (g, e) => {
-  const s = (330 * e.size * easeOut(e.grow)) / 300, x = lerp(e.x - e.dir * 70, e.x + e.dir * 10, ease(e.strike * 2)), hot = unit(e.strike * 3), C = ['#142018', '#2f4a38', '#5a7a5c'];
+  const s = (min(e.roof ?? 900, STATURE.kaiju * e.size) * easeOut(e.grow)) / 350, x = lerp(e.x - e.dir * 70, e.x + e.dir * 10, ease(e.strike * 2)), hot = unit(e.strike * 3), C = ['#142018', '#2f4a38', '#5a7a5c'];
   if (s < 0.02) return;
   at(g, x, 0, 0, e.dir * s, s, () => {
     for (let i = 0; i < 15; i++) { const q = i / 14; oval(g, C[0], -60 - q * 190, -44 + q * 30 + sin(e.t * 2 + q * 4) * 16 * q, 48 * (1 - q * 0.82), 40 * (1 - q * 0.82)); }
@@ -318,7 +322,7 @@ const healing: Draw = (g, e) => {
 };
 
 export const BODIES: [RegExp, Draw][] = [
-  [/Regeneration/, healing], [/Robot/, walker(GIANTS.robot)], [/Giant Mecha/, walker(GIANTS.mecha, 430)], [/Golem/, walker(GIANTS.golem)], [/Titans/, walker(GIANTS.titan, 430)], [/Minotaur/, walker(GIANTS.minotaur, 320)], [/^Demon/, walker(GIANTS.demon, 350)],
+  [/Regeneration/, healing], [/Robot/, walker(GIANTS.robot)], [/Giant Mecha/, walker(GIANTS.mecha, STATURE.mecha)], [/Golem/, walker(GIANTS.golem, STATURE.golem)], [/Titans/, walker(GIANTS.titan, STATURE.titan)], [/Minotaur/, walker(GIANTS.minotaur, 320)], [/^Demon/, walker(GIANTS.demon, 350)],
   [/Godzilla/, kaiju], [/Elephant/, elephant], [/Vampire/, vampire], [/Ghost/, ghost], [/zombie/i, zombies], [/^Ant$/, ants], [/^Bee$/, bees],
   [/^Arrow|Longbow/, arrows], [/^Bullet/, bullets], [/Chainsaw/, chainsaw], [/Excalibur/, blade('holy')], [/Katana/, blade('katana')], [/^Spear/, blade('spear')], [/^Knife/, blade('knife')], [/Guillotine/, guillotine], [/^Death$/, reaper], [/Railgun/, rail], [/Cannon/, cannon], [/^Tank/, tank],
   [/Lighthouse/, lighthouse], [/Aurora/, aurora], [/Prism|^Lens/, prism], [/Hologram/, hologram], [/^(Shield|Armour|Steel|Titanium|Umbrella|Turtle)$/, thrownShield],

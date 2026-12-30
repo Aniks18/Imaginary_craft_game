@@ -83,7 +83,7 @@ const ODD: [RegExp, Nature[] | null, Means[] | null][] = [
   [/Chidori|Thunder Breathing/, ['bolt', 'blade'], null],
   [/Rasenshuriken/, ['blade', 'wind'], null],
   [/Hollow Purple/, ['gravity', 'energy'], ['void']],
-  [/Malevolent|Reality Marble/, ['blade', 'space'], ['parry', 'field']],
+  [/Malevolent|Reality Marble/, ['blade', 'space'], ['field', 'parry']],
   [/The World/, ['time', 'blade'], ['time', 'dodge']],
   [/Sharingan/, ['mind'], ['mind', 'dodge']],
   [/Armoured Spirit/, ['blow', 'will'], ['shield', 'aura']],

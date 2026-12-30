@@ -30,13 +30,18 @@ const trident: Draw = (g, e) => {
   if (e.hit) for (let i = 0; i < 46; i++) { const q = easeOut(e.hit), a = -PI * rnd(i, 4), d = 300 * rnd(i, 5) * q; oval(g, alpha(e.pal[1 + (i % 3)], 1 - e.hit), e.tx + cos(a) * d, e.ty + 60 + sin(a) * d * 1.3 + e.hit * e.hit * 200, 16); }
 };
 const thirdEye: Draw = (g, e) => {
-  const s = 92 * e.size * e.grow, open = 0.35 + 0.65 * unit(e.strike * 5), p = unit(e.strike * 2.6 - 0.45), { x, y } = e, [tx, ty] = [lerp(x, e.tx, p), lerp(y, e.ty, p)];
+  const s = 92 * e.size * e.grow * (1 + 0.45 * ease(e.strike * 2)), open = (0.35 + 0.65 * unit(e.strike * 5)) * (1 - 0.8 * ease(e.hit * 1.6)), p = unit(e.strike * 2.6 - 0.45), { x, y } = e, [tx, ty] = [lerp(x, e.tx, p), lerp(y, e.ty, p)];
   add(g, () => {
     glow(g, '#ff5a1c', x, y, s * 3.2, 0.8);
     for (let i = 0; i < 16; i++) { const a = (i / 16) * TAU + e.t * 0.5; line(g, alpha('#ffb040', 0.35), 9, x + cos(a) * s * 1.3, y + sin(a) * s * 1.5, x + cos(a) * s * (1.9 + (i % 2) * 0.5), y + sin(a) * s * (2 + (i % 2) * 0.5)); }
-    if (p) for (const [c, w] of [['#d02008', 104], ['#ff7a1c', 66], ['#ffd060', 36], ['#ffffff', 15]] as const) line(g, alpha(c, 0.85), w * e.size * (1 + sin(e.t * 40) * 0.08), x, y, tx, ty);
+    if (p) for (const [c, w] of [['#d02008', 150], ['#ff7a1c', 96], ['#ffd060', 54], ['#ffffff', 24]] as const) line(g, alpha(c, 0.85), w * e.size * (1 - 0.7 * e.hit) * (1 + sin(e.t * 40) * 0.08), x, y, tx, ty);
   });
   if (p) { flow(e, 46, 1.6, (u, v, _, i) => oval(g, alpha(['#ff4a1c', '#ffb02e'][i % 2], 0.8), u, v, 13), 90); flames(g, { ...e, pal: ['#a81414', '#ff4a1c', '#ffb02e', '#fff2b0'] }, tx, ty, 90 * p, 44); }
+  if (e.hit) { /* everything it looked at becomes light, then ash */
+    const out = easeOut(e.hit), fade = 1 - e.hit;
+    burst(g, ['#a81414', '#ff4a1c', '#ffb02e', '#fff2b0'], e.tx, e.ty, 430 * e.size, e.hit, 6);
+    add(g, () => { glow(g, '#ffffff', e.tx, e.ty, 420 * fade, fade); for (let k = 0; k < 4; k++) ring(g, alpha(['#ffffff', '#ffd060', '#ff7a1c', '#d02008'][k], fade), 24 * fade + 3, e.tx, e.ty, out * (620 - k * 110), out * (520 - k * 100)); for (let i = 0; i < 18; i++) { const a = (i / 18) * TAU + 0.1; line(g, alpha(i % 2 ? '#ffb02e' : '#fff2b0', fade), 15 * fade, e.tx + cos(a) * out * 160, e.ty + sin(a) * out * 160, e.tx + cos(a) * out * (420 + (i % 3) * 130), e.ty + sin(a) * out * (420 + (i % 3) * 130)); } });
+  }
   /* an upright eye: two curves around a burning iris */
   const lid = (k: number) => { g.beginPath(); g.moveTo(x, y - s * k); g.quadraticCurveTo(x + s * 1.25 * open * k, y, x, y + s * k); g.quadraticCurveTo(x - s * 1.25 * open * k, y, x, y - s * k); };
   lid(1.42); g.fillStyle = '#7a1c08'; g.fill(); lid(1.28); g.fillStyle = '#ffd84d'; g.fill(); lid(1.12); g.fillStyle = '#fff8e0'; g.fill();

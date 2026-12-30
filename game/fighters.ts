@@ -46,6 +46,15 @@ function limb(g: Ctx, color: string, w: number, x0: number, y0: number, x1: numb
 }
 
 /** Feet at 0,0, about 250 units tall, facing right. Mirror it with a negative scale. */
+/** Characters who are much larger than a person. The rest are drawn at a player's size. */
+export const TALL: Record<string, number> = {
+  'Way Big': 1.95, 'Humungousaur': 1.45, 'Four Arms': 1.18, 'Gravattack': 1.15, 'Vilgax': 1.12,
+  'Big Mom': 1.65, 'Kaido': 1.55, 'Whitebeard': 1.45, 'Blackbeard': 1.25, 'Jinbe': 1.2, 'Franky': 1.15,
+  'Hulk': 1.3, 'Thanos': 1.22, 'Broly': 1.25, 'Escanor': 1.2, 'All Might': 1.15, 'Gyomei': 1.15, 'Ryuk': 1.15,
+};
+/** Height of a character at normal scale, so that a giant can be fitted to the screen. */
+export const heightOf = (look: Look) => 285 * (look.hair === 'alien' ? (ALIENS[look.extra![0]]?.size ?? 1) : 1);
+
 export function drawFighter(g: Ctx, look: Look, t: number, pose: Pose) {
   if (look.hair === 'alien') return drawAlien(g, look.extra![0], t, pose);
   const { cast = 0, guard = 0, hurt = 0, win = 0, down = 0, light } = pose;

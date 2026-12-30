@@ -19,6 +19,7 @@ export type Guard = {
   name: string;
   blocked: number;
   look?: Look;
+  roof?: number;
 };
 type Draw = (g: Ctx, s: Guard) => void;
 const MID = -120;
@@ -158,7 +159,7 @@ const OWN = /Giant Mecha|Armoured|Almighty|Limitless|Mjolnir|Lightsaber|Ultra In
 const itself = (g: Ctx, s: Guard, draw: NonNullable<ReturnType<typeof skinOf>>) => {
   add(g, () => { ring(g, alpha(s.pal[1], 0.8), 7 + flash(s) * 12, s.x, MID, 152 * s.up, 162 * s.up); glow(g, s.pal[1], s.x + s.face * FRONT, MID, 210, 0.3 * s.up + flash(s) * 0.6); });
   const e = env(s, 0.86, 20 + flash(s) * 10);
-  draw(g, { ...e, tx: s.x + s.face * 620, hx: s.x + s.face * 74, hy: -150, x: s.x + s.face * (FRONT + 26 - flash(s) * 20), cost: s.cost, look: s.look });
+  draw(g, { ...e, tx: s.x + s.face * 620, hx: s.x + s.face * 74, hy: -150, x: s.x + s.face * (FRONT + 26 - flash(s) * 20), cost: s.cost, look: s.look, roof: s.roof });
 };
 
 export function drawGuard(g: Ctx, effect: Effect, s: Guard) {
