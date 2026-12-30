@@ -1,6 +1,8 @@
+import { ALIENS, drawAlien } from './aliens.ts';
+import { badge } from './creature.ts';
 import { alpha, at, type Ctx, cos, curve, ease, glow, lerp, line, max, mix, oval, PI, poly, ring, sin } from './draw.ts';
 
-export type Look = { name: string; moves: [string, string, string]; hair: 'spiky' | 'long' | 'afro' | 'mohawk' | 'buns' | 'pony' | 'short' | 'bald'; extra?: string[]; tint: string; skin: string; eye: string; coat: string; trim: string; legs: string; boots: string };
+export type Look = { name: string; moves: [string, string, string]; hair: 'spiky' | 'long' | 'afro' | 'mohawk' | 'buns' | 'pony' | 'short' | 'bald' | 'alien'; extra?: string[]; tint: string; skin: string; eye: string; coat: string; trim: string; legs: string; boots: string };
 export const LOOKS: Look[] = [
   { name: 'Blaze', moves: ['Kamehameha', 'Phoenix', 'Force field'], hair: 'spiky', tint: '#ff7a1f', skin: '#ffcfa3', eye: '#1c8fff', coat: '#2f6fe0', trim: '#ffd23f', legs: '#39407f', boots: '#c0503a' },
   { name: 'Lyra', moves: ['Rasengan', 'Black hole', 'Mirror'], hair: 'long', tint: '#9a68ff', skin: '#f9cdb0', eye: '#10b890', coat: '#16b8a6', trim: '#ff6fa5', legs: '#53358a', boots: '#e8b040' },
@@ -10,13 +12,13 @@ export const LOOKS: Look[] = [
   { name: 'Sol', moves: ['Spirit Bomb', 'Ice dragon', 'Forest'], hair: 'pony', tint: '#f8d860', skin: '#cf9062', eye: '#2fa060', coat: '#52b843', trim: '#ffffff', legs: '#8a5630', boots: '#5a4a86' },
 ];
 
-/** A character's looks are written as "hair extras" and seven colours in data/heroes.toon. */
+/** A character's looks are written as "hair extras" and seven colours in data/heroes.toon; those with a body of their own as "alien name" and the colour of their hands. */
 const read = new Map<string, Look>();
 export function lookOf(name: string, text: string): Look {
   let look = read.get(name);
   if (!look) {
     const [hair, extra, ...c] = text.split(' ');
-    const [tint, skin, eye, coat, trim, legs, boots] = c.map((v) => '#' + v);
+    const [tint, skin, eye, coat, trim, legs, boots] = (hair === 'alien' ? Array<string>(7).fill(c[0]) : c).map((v) => '#' + v);
     read.set(name, (look = { name, moves: ['', '', ''], hair: hair as Look['hair'], extra: extra.split('+'), tint, skin, eye, coat, trim, legs, boots }));
   }
   return look;
@@ -26,7 +28,10 @@ const FORMS: [RegExp, Partial<Look>][] = [
   [/Super Saiyan/, { hair: 'spiky', tint: '#ffe23a', eye: '#20d0b0' }], [/Ultra Instinct/, { hair: 'spiky', tint: '#e4ecff', eye: '#b0c0e0' }],
   [/Kaioken|Eight Gates/, { skin: '#ff8a70', tint: '#d03a2a', eye: '#ffffff' }], [/Gear Fifth/, { tint: '#ffffff', coat: '#ffffff', eye: '#ff5a5a' }],
 ];
-export const formOf = (look: Look, move: string): Look => { const form = FORMS.find(([test]) => test.test(move))?.[1]; return form ? { ...look, ...form } : look; };
+export const formOf = (look: Look, move: string): Look => { if (look.hair === 'alien') return look; const form = FORMS.find(([test]) => test.test(move))?.[1]; return form ? { ...look, ...form } : look; };
+
+/** Where the eyes are, for the close-up. */
+export const eyesOf = (look: Look): [number, number] => { const a = look.hair === 'alien' ? ALIENS[look.extra![0]] : null, s = a?.size ?? 1; return a ? [a.eyes[0] * s, a.eyes[1] * s] : [0, -203]; };
 
 /** All values run from 0 to 1. */
 export type Pose = { cast?: number; guard?: number; hurt?: number; win?: number; down?: number; light?: string };
@@ -42,6 +47,7 @@ function limb(g: Ctx, color: string, w: number, x0: number, y0: number, x1: numb
 
 /** Feet at 0,0, about 250 units tall, facing right. Mirror it with a negative scale. */
 export function drawFighter(g: Ctx, look: Look, t: number, pose: Pose) {
+  if (look.hair === 'alien') return drawAlien(g, look.extra![0], t, pose);
   const { cast = 0, guard = 0, hurt = 0, win = 0, down = 0, light } = pose;
   const breath = sin(t * 2.2) * 1.6 * (1 - down);
   const wind = sin(t * 3.1);
@@ -123,6 +129,7 @@ export function drawFighter(g: Ctx, look: Look, t: number, pose: Pose) {
   limb(g, mix(look.coat, '#ffffff', 0.08), 21, 27, -154, lerp(lerp(41, 52, reach), 52, lift), lerp(lerp(-124, -148, reach), -192, lift), hx - 8 * reach, hy + 4);
   line(g, look.trim, 5, hx - 14 * reach - 4, hy - 9 + 10 * (1 - reach), hx - 14 * reach + 5, hy + 9);
   oval(g, look.skin, hx, hy, 9.5);
+  if (look.extra?.includes('omnitrix')) badge(g, hx - 13 * reach - 1, hy - 13 * (1 - reach), 7, tint(look.eye, 0.25));
   if (reach > 0.3) for (const a of [-0.5, 0, 0.5]) line(g, look.skin, 4, hx, hy, hx + cos(a - 0.2) * 16, hy + sin(a - 0.2) * 16);
 
   /* rim light from the spell in play */

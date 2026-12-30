@@ -147,13 +147,15 @@ const manyCuts: Draw = (g, e) => {
 };
 const min1 = (v: number) => (v > 1 ? 1 : v);
 const oneSword = (g: Ctx, x: number, y: number, s: number, turn: number, gold: boolean) => at(g, x, y, turn, s, s, () => { poly(g, '#94aed0', -0.3, -0.13, 1, -0.1, 1.3, 0, 1, 0.1, -0.3, 0.13); poly(g, '#ffffff', -0.3, -0.13, 1, -0.1, 1.3, 0, -0.3, 0); line(g, gold ? '#ffc53d' : '#5a6a90', 0.13, -0.33, -0.34, -0.33, 0.34); line(g, '#6a3a20', 0.13, -0.38, 0, -0.85, 0); });
+const shard = (g: Ctx, x: number, y: number, s: number, turn: number) => at(g, x, y, turn, s, s, () => { poly(g, '#3f9a8c', -1, -0.16, 0.5, -0.24, 1.1, 0, 0.5, 0.24, -1, 0.16); poly(g, '#8fe6d4', -1, -0.12, 0.5, -0.19, 1, 0, -0.9, 0.02); poly(g, '#e4fff8', -0.5, -0.1, 0.48, -0.14, 0.7, -0.05); });
 const swordRain: Draw = (g, e) => {
+  const gems = e.look?.name === 'Diamondhead', blade = (x: number, y: number, s: number, turn: number, big: boolean) => (gems ? shard(g, x, y, s, turn) : oneSword(g, x, y, s, turn, big)); // he throws himself
   const x0 = lerp(e.x, e.tx, ease(e.strike * 2)), y0 = -560;
   add(g, () => { glow(g, '#a0c8ff', x0, y0 + 90, 380 * e.grow, 0.6); for (let k = 0; k < 3; k++) ring(g, alpha('#c8e4ff', 0.8), 6, x0, y0 + 90, (120 + k * 75) * e.grow, (24 + k * 15) * e.grow, e.t * (k % 2 ? 2 : -2), e.t * (k % 2 ? 2 : -2) + 5); });
   for (let i = 0; i < 46; i++) {
     const wide = (rnd(i, 1) - 0.5) * 520, x = x0 + wide * e.grow * 0.8, q = (e.strike * 2.1 - 0.35 - rnd(i, 2) * 1.05) * 2.4, s = (52 + rnd(i, 3) * 26) * e.size * easeOut(e.grow * 2 - rnd(i, 4));
-    if (q <= 0) { oneSword(g, x, y0 + 90 + sin(e.t * 3 + i) * 9 + rnd(i, 5) * 40, s, PI / 2, i % 3 === 0); continue; }
-    const X = e.tx + wide * 0.75, y = lerp(y0 + 90, -s * 0.9 + rnd(i, 6) * 26, min1(q * q)); if (q < 1) add(g, () => line(g, alpha('#a0c8ff', 0.6), 7, X, y - 210, X, y)); oneSword(g, X, y, s, PI / 2 + (rnd(i, 7) - 0.5) * 0.3, i % 3 === 0);
+    if (q <= 0) { blade(x, y0 + 90 + sin(e.t * 3 + i) * 9 + rnd(i, 5) * 40, s, PI / 2, i % 3 === 0); continue; }
+    const X = e.tx + wide * 0.75, y = lerp(y0 + 90, -s * 0.9 + rnd(i, 6) * 26, min1(q * q)); if (q < 1) add(g, () => line(g, alpha('#a0c8ff', 0.6), 7, X, y - 210, X, y)); blade(X, y, s, PI / 2 + (rnd(i, 7) - 0.5) * 0.3, i % 3 === 0);
   }
 };
 const chains: Draw = (g, e) => {

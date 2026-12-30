@@ -20,7 +20,7 @@ const BIG = /\b(big|giant|huge|large|massive|enormous|mega|great|super|colossal|
 const HUGE = /\b(ultimate|infinite|universal|universe|galactic|cosmic|god|nuclear|million|billion|planet|apocalypse|legendary|final|world)\b/;
 
 /** Names of characters that are also plain words; they only count when nothing else is typed. */
-const EVERYDAY = new Set('l near link flash mob ace ash ken kira zelda set law cell ban rem todo maki aki 18 hel saber kid robin drain bind undo erase delete rama kali joseph guts jogo rei nike maruti'.split(' '));
+const EVERYDAY = new Set('l near link flash mob ace ash ken kira zelda set law cell ban rem todo maki aki 18 hel saber kid robin drain bind undo erase delete rama kali joseph guts jogo rei nike maruti surge upgrade feedback overflow clockwork ditto goop ben kevin'.split(' '));
 
 /**
  * Turns any text into a spell. Known ideas keep their Wikipedia facts; for the rest the last

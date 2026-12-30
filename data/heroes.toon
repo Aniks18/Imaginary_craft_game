@@ -1,5 +1,5 @@
 source: "Fictional characters. Descriptions and colours were written for this game, the characters belong to their creators."
-heroes[262]{name,aliases,move,guard,look,about}:
+heroes[336]{name,aliases,move,guard,look,about}:
   Goku,"son goku, kakarot",Kamehameha,Ultra Instinct,spiky - 14101c ffcfa3 14101c ff7a1c 2a50c0 ff7a1c 2a50c0,"A cheerful fighter from another planet who trains, eats and fights somebody stronger."
   Vegeta,prince vegeta,Final Flash,Super Saiyan,spiky - 14101c f4c8a0 14101c 2a4ac0 ffffff 2a4ac0 ffffff,"A proud prince who refuses to be second, least of all to his rival."
   Gohan,son gohan,Kamehameha,Super Saiyan,short - 14101c ffcfa3 14101c 7a3aa0 ff5a3a 7a3aa0 5a3a2a,A gentle student with more hidden power than anybody else in the family.
@@ -262,3 +262,77 @@ heroes[262]{name,aliases,move,guard,look,about}:
   Pikachu,"",Thunderbolt,Afterimage,bald pika ffd830 ffd830 14101c ffd830 a86a28 ffd830 ffd830,"A small electric mouse, cheerful until the cheeks begin to spark."
   Mewtwo,"",Psychokinesis,Barrier Field,bald horns d0c8e0 d8d0e8 9040d0 d8d0e8 8a50b0 8a50b0 d8d0e8,"A mind stronger than those who made it, with a few questions for them."
   King the Strongest Man,king opm,Fear,Hologram,short marks ffe890 ffe0cc 4a6a9a 1c1c28 8a90a0 3a4a7a 14101c,"The strongest man alive, as far as anybody has been told."
+  Heatblast,"pyronite, heat blast",Firestorm,Flame,alien heatblast ffd23c,A walking bonfire of rock and plasma who has to be careful with paper.
+  Four Arms,"tetramand, fourarms",Hulk Smash,Fortification,alien fourarms 232836,Twelve feet of red muscle with twice the usual number of fists.
+  XLR8,"kineceleran, xlr 8",Gatling Punch,Afterimage,alien xlr8 232836,A racer on rolling feet who has already read this sentence.
+  Diamondhead,"petrosapien, diamond head",Sword Rain,Armour,alien diamondhead 8fe6d4,A warrior of living crystal who grows back what he throws.
+  Wildmutt,"vulpimancer, wild mutt",Thousand Cuts,Berserk Rage,alien wildmutt f07a1c,An orange beast without eyes who smells you thinking.
+  Stinkfly,"lepidopterran, stink fly",Acid,Wind,alien stinkfly 7d8a3c,A flying insect with four eyes on stalks and slime for every occasion.
+  Ripjaws,"piscciss volann, rip jaws",Shark,Water,alien ripjaws e8c840,A deep sea hunter with a lamp on his head and jaws that open steel.
+  Upgrade,galvanic mechamorph,Laser,Nanorobotics,alien upgrade 232836,Living metal that slips into any machine and makes it better.
+  Grey Matter,"galvan alien, gray matter",Deduction,Force field,alien greymatter 9a9c94,Six inches tall and usually the smartest one in the room.
+  Ghostfreak,"ectonurite, ghost freak",Fear,Invisibility,alien ghostfreak c4ccd4,A phantom who walks through walls and should never be left alone.
+  Cannonbolt,"arburian pelarota, cannon bolt",Spin Dash,Armour,alien cannonbolt 232836,He curls up into an armoured ball and rolls over the problem.
+  Wildvine,"florauna, wild vine",Vine,Tree,alien wildvine 2c6a26,A climbing plant with one big eye and exploding fruit.
+  Blitzwolfer,"benwolf, loboan",Sonic boom,Echo,alien blitzwolfer 7c8498,A werewolf from space whose howl arrives as a shock wave.
+  Snare-oh,"benmummy, snareoh, thep khufan",Binding Chains,Regeneration,alien snareoh dccba2,An alien mummy whose bandages reach further than anybody expects.
+  Frankenstrike,"benvicktor, benviktor, transylian",Lightning,Magnet,alien frankenstrike b9b088,"Stitched together, bolted down and charged with a storm."
+  Upchuck,"gourmand, perk upchuck",Cannon,Nullification,alien upchuck 3f7a1c,He eats whatever you throw at him and returns it with interest.
+  Ditto,splixson,Shadow Clones,Shadow Clones,alien ditto eef2ee,"One small alien who becomes a crowd, and every one of them has an opinion."
+  Way Big,"to'kustar, waybig",Gamma-ray burst,Force field,alien waybig eef2ee,"As tall as a tower, with a cosmic ray for anybody who still argues."
+  Eye Guy,opticoid,Heat Vision,Evil eye,alien eyeguy ecd09a,"Eyes on his arms, chest and back, and a different ray in each of them."
+  Buzzshock,"nosedeenian, megawhatt",Ball lightning,Static electricity,alien buzzshock 3c4254,A giggling battery who treats every socket as a door.
+  Spitter,spheroid alien,Acid,Bubble,alien spitter 8c9040,"Mostly mouth, and nobody wants to stand in front of it."
+  Arctiguana,polar manzardill,Blizzard,Ice,alien arctiguana 38b0e8,"A cold lizard in the truest sense, whose breath stops rivers."
+  Swampfire,"methanosian, swamp fire",Firestorm,Regeneration,alien swampfire f8b830,"Half plant and half fire, with a smell that does the rest."
+  Echo Echo,sonorosian,Resonance,Shadow Clones,alien echoecho e8ecee,A tiny walking loudspeaker who sings best together with himself.
+  Humungousaur,vaxasaurian,Earthquake,Armour,alien humungousaur 96602e,A dinosaur who grows when he is angry and was big to begin with.
+  Jetray,"aerophibian, jet ray",Laser,Afterimage,alien jetray d0262e,A flying ray who shoots from his eyes and overtakes the sound of it.
+  Big Chill,"necrofriggian, bigchill",Absolute zero,Ghost,alien bigchill 232836,A ghostly moth with a cloak of wings and breath like deep space.
+  Chromastone,"crystalsapien, chroma stone",Hyper Beam,Force field,alien chromastone f0389a,Light goes in and comes out as a rainbow with a grudge.
+  Brainstorm,"cerebrocrustacean, brain storm",Thunderbolt,Force field,alien brainstorm cf5a20,An electric crab with excellent manners and an open mind.
+  Spidermonkey,"arachnichimp, spider monkey",Spider web,Afterimage,alien spidermonkey 3f74dc,"Four arms, one tail and a web that comes out of it."
+  Goop,polymorph alien,Acid,Regeneration,alien goop 86e02c,Living slime who follows his little flying saucer around.
+  Alien X,"celestialsapien, alienx",Reality Warp,Universe,alien alienx eef2ee,"He can do anything at all, once the two voices in his head agree."
+  Lodestar,biosovortian,Magnet,Magnetar,alien lodestar f0a828,A living magnet whose head floats where a head should be.
+  Rath,appoplexian,Tiger,Berserk Rage,alien rath eef2ee,"LET ME TELL YOU SOMETHING: Rath is a tiger and angry about it."
+  Nanomech,nanochip alien,Laser,Invisibility,alien nanomech 9aa6b0,Smaller than a grain of rice and already inside your armour.
+  Water Hazard,"orishan, waterhazard",Flood,Armour,alien waterhazard e4cfa4,Red armour and a fire hose in each palm.
+  Terraspin,"geochelone aerio, terra spin",Tornado,Turtle,alien terraspin 9cb054,A turtle who turns himself into a fan and blows the enemy away.
+  NRG,prypiatosian,Nuclear explosion,Titanium,alien nrg 5a7a6c,Pure radiation in a suit that is there to protect everybody else.
+  Armodrillo,talpaedan,Earthquake,Steel,alien armodrillo 7c8694,A yellow digger with jackhammers for arms and no quiet setting.
+  AmpFibian,"amperi, amp fibian",Electricity,Ghost,alien ampfibian 4aa4f4,An electric jellyfish who swims through air and also through you.
+  Fasttrack,"citrakayah, fast track",Hundred Crack Fist,Afterimage,alien fasttrack 4488ec,A blue runner who hits a hundred times and is polite about it once.
+  Clockwork,chronosapien,Ageing,Time Rewind,alien clockwork d09a2c,A golden clock on legs who decides what time it is for you.
+  ChamAlien,"merlinisapien, cham alien",Dismantle,Invisibility,alien chamalien a49cdc,"You did not see him, and that was the plan."
+  Eatle,oryctini,Laser,Nullification,alien eatle 98a4ac,A beetle who eats the scenery and fires it back from his horn.
+  Juryrigg,"planchakule, jury rigg, juryrig",Dynamite,Faraday cage,alien juryrigg d83450,"A small red gremlin who can build anything, but would rather break it."
+  Feedback,conductoid,Railgun,Nullification,alien feedback e8b050,He plugs into your attack and plays it back louder.
+  Bloxx,segmentasapien,Cannon,Wall,alien bloxx d83434,An ape made of building bricks who hurts more than stepping on one.
+  Gravattack,galilean alien,Planetary Devastation,Gravity,alien gravattack a04a2a,A small planet with a big mouth and moons of his own.
+  Crashhopper,"orthopterran, crash hopper",Shock wave,Afterimage,alien crashhopper 9aaa38,He jumps first and looks for a place to land later.
+  Ball Weevil,"terroranchula ball, ballweevil",Explosion,Bubble,alien ballweevil e4b434,A little bug who rolls a ball of slime that is best not touched.
+  Walkatrout,ickthyperambuloid,Bubble,Water,alien walkatrout 4c98d0,"A fish with legs, and that is the whole idea, but he is proud of it."
+  Pesky Dust,nemuina,Dream,Hypnosis,alien peskydust eef2ee,A fairy whose glitter puts armies to bed.
+  Mole-Stache,"molestache, mole stache",Hundred Crack Fist,Perfect Parry,alien molestache f0cc5a,A gentleman mole whose moustache does the fighting.
+  The Worst,atrocian,Rock,Regeneration,alien theworst e0a81c,"Not good at anything, except that nothing seems to hurt him much."
+  Kickin Hawk,"kickin' hawk, kicking hawk",Shoryuken,Perfect Parry,alien kickinhawk f4b424,"Part rooster, part hawk and entirely ready for a fight."
+  Toepick,toe pick,Nightmare,Fear,alien toepick a8a024,Nobody describes the face behind the cage twice.
+  Astrodactyl,"pterodactyl alien, astro dactyl",Hyper Beam,Wind,alien astrodactyl 3fb82e,A red flyer with a jet on his back and a whip of light.
+  Bullfrag,"incursean, bull frag",Hypnosis,Afterimage,alien bullfrag c4ce90,"A frog in a suit, smoother than anybody in the pond."
+  Atomix,atomic alien,Supernova,Sun,alien atomix dfe8e0,A walking reactor who shouts the name of every attack.
+  Gutrot,gut rot,Poison,Smoke,alien gutrot 6a60a8,"He brews any gas you can think of, and some you would rather not."
+  Whampire,vladat,Vampire,Hypnosis,alien whampire 3fb82e,A vampire from another planet who hates sunlight and loves an entrance.
+  Shocksquatch,"gimlinopithecus, shock squatch",Thunderbolt,Electricity,alien shocksquatch 8a94a0,A polite yeti with thunder in his fists.
+  Squidstrictor,squid strictor,Giant squid,Smoke,alien squidstrictor f0903a,A squid with more arms than any argument could ever need.
+  Overflow,cascan,Tsunami,Water,alien overflow d8322c,A red suit of armour with a river inside.
+  Shock Rock,"fulmini, shockrock",Plasma,Force field,alien shockrock 48e4ff,Lightning that has put on stones as clothes.
+  Slapback,slap back,Shadow Clones,Steel,alien slapback 4cc048,"Hit him and there are two of him, each one heavier than before."
+  Surge,surge alien,Electromagnetic pulse,Electricity,alien surge 9a28c0,"A purple cross of current with one eye, at home in any cable."
+  Bashmouth,bash mouth,Gatling Punch,Armour,alien bashmouth 7a8290,"A husky with iron fists, loud and loyal."
+  Vilgax,"chimera sui generis, lord vilgax",Absolute Cut,Fortification,alien vilgax 7c9a5c,"The conqueror of ten worlds, still looking for one watch."
+  Ben Tennyson,"ben 10, ben ten, omnitrix, ben",Plasma,Force field,short omnitrix 7a4a24 ffd4ac 3fb84a 2f9a3a ffffff 4a6aa0 1c1c24,"A boy with a strange watch, ten heroes on his wrist and never the one he asked for."
+  Gwen Tennyson,"gwen, anodite, lucky girl",Psychokinesis,Magic Circle,long - f0702a ffdcc4 3fb84a 2a4a9a ff6ac8 2a2a3a 1c1c24,"Ben's cousin, who read the book of magic and also the instructions."
+  Kevin Levin,"kevin 11, kevin, osmosian",Gatling Punch,Steel,long - 1c1a24 f4d4bc 5a3a20 1c1c24 8a8a98 2f4478 14141c,"He touches steel and becomes it, and he knows what your car is worth."
+  Max Tennyson,"grandpa max, magister max",Cannon,Shield,short - ccd0d8 f0c4a0 5a4030 d83a2a ffe0a0 3a5aa0 6a4028,"A retired space plumber with a rusty camper, a big heart and terrible recipes."
+  Albedo,"negative ben, albedo galvan",Plasma,Ghost,short omnitrix eef0f8 f6e0d0 e02838 c82430 14101c 4a4a58 14101c,"The other Ben, in red, who insists that he is the original."

@@ -8,7 +8,7 @@ import { drawBurst, drawContact, drawCracks, drawDust, drawLock, drawRelease, dr
 import { drawDescent, drawGlory, drawJudgement } from './divine.ts';
 import type { Env } from './flight.ts';
 import { alpha, at, type Ctx, cos, ease, easeOut, floor, glow, lerp, line, max, min, oval, PALETTE, type Palette, PI, poly, pop, ring, rnd, sin, TAU, unit } from './draw.ts';
-import { drawFighter, formOf, type Look, lookOf, LOOKS, type Pose } from './fighters.ts';
+import { drawFighter, eyesOf, formOf, type Look, lookOf, LOOKS, type Pose } from './fighters.ts';
 import { drawGuard, drawImpact } from './guards.ts';
 import { burst } from './flight.ts';
 import { Mosaic } from './mosaic.ts';
@@ -573,7 +573,8 @@ function cutIn(g: Ctx, W: number, H: number, time: number, who: Side, look: Look
   g.fillStyle = pal[0];
   g.fillRect(0, 0, W, H);
   for (let i = 0; i < 40; i++) { const x = ((rnd(i, 1) - t * 2.4 * face * (0.6 + rnd(i, 2))) % 1 + 1) % 1; g.fillStyle = alpha(pal[1 + (i % 3)], 0.65); g.fillRect(x * W * 1.4 - W * 0.2, y - h + rnd(i, 3) * h * 2, W * (0.1 + rnd(i, 4) * 0.25), 2 + rnd(i, 5) * 5); }
-  at(g, W * (who ? 0.62 : 0.38) + face * lerp(-60, 0, show), y + 203 * s, 0, face * s, s, () => drawFighter(g, look, t, { cast: calm ? 0.3 : 1 }));
+  const [ex, ey] = eyesOf(look);
+  at(g, W * (who ? 0.62 : 0.38) + face * (lerp(-60, 0, show) - ex * s), y - ey * s, 0, face * s, s, () => drawFighter(g, look, t, { cast: calm ? 0.3 : 1 }));
   g.restore();
   for (const k of [-1, 1]) line(g, pal[3], 5, 0, y + h * k + tilt, W, y + h * k - tilt);
 }
