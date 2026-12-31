@@ -46,10 +46,10 @@ export function spellOf(imagine: Imaginer['imagine'], said: string | null, m: Ma
 /** Two players who picked the same fighter could not be told apart. */
 export const pairOf = (host: number, guest: number, fighters: number): [number, number] => [host, guest === host ? (guest + 1) % fighters : guest];
 
-/** Players only meet when their pages hold the same library and rules; raise the number when the rules change. */
+/** Players only meet when their pages hold the same library and rules; raise the number when the rules or the way to connect change. */
 export function editionOf(world: World): string {
   let h = 2166136261;
-  for (const c of JSON.stringify(['1', world])) h = Math.imul(h ^ c.charCodeAt(0), 16777619);
+  for (const c of JSON.stringify(['2', world])) h = Math.imul(h ^ c.charCodeAt(0), 16777619);
   return (h >>> 0).toString(36);
 }
 

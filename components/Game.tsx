@@ -332,7 +332,7 @@ export default function Game({ world }: { world: World }) {
     quit();
     const call = (seeking.current = new AbortController()), { signal } = call;
     const code = whom ? undefined : newCode();
-    setNews({ title: whom === 'any' ? 'Finding a match' : whom ? 'Joining' : 'Your code', text: code ? 'Your friend picks Online, types this code and presses Join.' : whom === 'any' ? 'Waiting for another player...' : undefined, code, busy: true });
+    setNews({ title: whom === 'any' ? 'Finding a match' : whom ? 'Joining' : 'Your code', text: code ? 'Your friend picks Online, types this code and presses Join. After sending it, come back to this page.' : whom === 'any' ? 'Waiting for another player...' : 'Looking for your friend. Their page with the code has to stay open.', code, busy: true });
     /* the part that talks to other browsers is only loaded when somebody wants it */
     const online = await import('../lib/online.ts').catch(() => null);
     try {

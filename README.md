@@ -28,9 +28,9 @@ Phones vibrate when attacks launch, collide and land; the button next to the sou
 
 ## Online play
 
-Two browsers connect directly to each other over WebRTC. The free public [PeerJS](https://peerjs.com) service only introduces them: quick match uses a shared waiting seat, a friend's game a five-letter code. Only the typed words are sent; both browsers work out the same result from them. Players with different versions of the library never meet, so nobody has to worry about an old open tab.
+Two browsers connect directly to each other over WebRTC. Where their networks do not allow that, common between mobile and home internet, the words travel encrypted through two free public message brokers ([EMQX](https://www.emqx.com/en/mqtt/public-mqtt5-broker) and [HiveMQ](https://www.hivemq.com/mqtt/public-mqtt-broker/)) instead. The free public [PeerJS](https://peerjs.com) service only introduces them: quick match uses a shared waiting seat, a friend's game a five-letter code. Only the typed words are sent; both browsers work out the same result from them. Players with different versions of the library never meet, so nobody has to worry about an old open tab.
 
-Things to know: the other player's browser learns your IP address, as with any direct connection; strangers see the words you cast; and some strict company or mobile networks block direct connections.
+Things to know: the other player's browser learns your IP address, as with any direct connection; strangers see the words you cast; and the free services behind online play come without any guarantee.
 
 ## Where things are
 
