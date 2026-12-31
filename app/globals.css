@@ -22,7 +22,9 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--sun); outline-o
 .sound svg { width: 60%; height: 60%; }
 .sound:hover { color: var(--sun); }
 .sound[aria-pressed=false] { color: var(--dim); }
+a.sound { color: inherit; }
 .menu .sound { top: 14px; }
+.sound.about { right: auto; left: 14px; width: auto; padding: 0 10px; font-size: calc(15px * var(--ui)); }
 .seconds { position: absolute; top: calc(var(--heart) * .74 + 22px); left: 50%; translate: -50% 0; font-size: clamp(12px, var(--heart) * .21, 30px); line-height: 1; text-shadow: 0 0 6px var(--night), 0 0 6px var(--night); }
 
 .caption { position: absolute; top: 30%; max-width: 46%; padding: 0 .3em; font-family: var(--display); font-weight: 400; font-size: clamp(26px, min(5.4cqw, 13cqh), 110px); line-height: 1.12; overflow-wrap: anywhere; -webkit-text-stroke: .16em var(--night); paint-order: stroke fill; z-index: 1; animation: arrive .25s ease-out; }
@@ -116,7 +118,10 @@ input::placeholder { color: var(--dim); opacity: 1; }
 
 .credits { height: 100%; overflow-y: auto; padding: 24px max(16px, calc(50% - 400px)); }
 .credits h2 { margin: 0; font: 400 32px/1.2 var(--display); color: var(--sun); }
+.credits h3 { margin: 32px 0 0; font: 400 20px/1.2 var(--display); }
 .credits p { margin: 16px 0; }
+.credits summary { width: fit-content; padding: 8px 0; color: var(--dim); cursor: pointer; }
+.credits pre { margin: 0 0 16px; padding: 16px; background: var(--slab); font: inherit; font-size: 14px; white-space: pre-wrap; overflow-wrap: anywhere; }
 .credits ul { columns: 180px; padding-left: 20px; }
 .credits a { color: var(--two); }
 
@@ -175,6 +180,7 @@ input::placeholder { color: var(--dim); opacity: 1; }
   .fight { height: 48px; font-size: 28px; }
   h1:not(.hidden) { font-size: min(3.3cqw, 40px); }
   .menu .sound { top: calc(4.4cqw + 8px); right: calc(clamp(164px, 29cqw, 330px) + 6px); }
+  .sound.about { right: auto; left: calc(clamp(164px, 29cqw, 330px) + 6px); }
   main:not(.menu) .sound { --ui: .9; top: 12px; right: calc(var(--heart) * 1.8 + 20px); } /* past the heart and its number */
   .panel { height: 106px; padding-block: 4px 8px; }
   .ideas { height: 44px; }

@@ -446,6 +446,7 @@ export default function Game({ world }: { world: World }) {
           </svg>
         </button>
       )}
+      {match.phase === 'menu' && <a className="sound about" href="/credits">Credits</a>}
       {error && <p className="error" role="alert">{error}</p>}
 
       {match.phase !== 'menu' && (
